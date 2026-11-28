@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T19:02:12Z",
+  "updated": "2026-11-28T17:36:28Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -31297,6 +31297,225 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-27T19:02:08Z"
+    },
+    {
+      "id": "X4tn1oPQqbs",
+      "title": "Big City Greens Full Episode! 💚✨ | S5 E1 | Gloria Green / Daddy Ditty | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 1354,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-11-28T17:34:30Z"
+    },
+    {
+      "id": "ER7l6CEk9RU",
+      "title": "This Cold Gas Giant Is Twice The Size of Jupiter! | KLT",
+      "channel_id": "UC7EFWpvc1wYuUwrtZ_BLi9A",
+      "channel_title": "KLT",
+      "duration_seconds": 121,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-11-28T17:35:14Z"
+    },
+    {
+      "id": "Tm5sTxB6JmU",
+      "title": "Can You Find Kevin? Winter Holiday Edition! | Scratch Garden",
+      "channel_id": "UC8NFs-VWUsyuq4zaYVVMgCQ",
+      "channel_title": "Scratch Garden",
+      "duration_seconds": 0,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-11-28T17:35:14Z"
+    },
+    {
+      "id": "47ywBN1LmME",
+      "title": "Bluey at Macy’s 2026 🎈💙 | Inflation Day | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 74,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-11-28T17:35:14Z"
+    },
+    {
+      "id": "NA26ELnmj60",
+      "title": "Reindeer Story Time! 🦌📖 | Dasher | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 72,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-11-28T17:35:14Z"
+    },
+    {
+      "id": "vXePNJInnmw",
+      "title": "\"Jingle Bells\" From Mickey's Home Alone Full Special! 🔔🎶 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 28,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-11-28T17:35:14Z"
+    },
+    {
+      "id": "dM6AtIy60gQ",
+      "title": "Machines for Kids - Simple and Complex Machines",
+      "channel_id": "UCxoDMG0tvaYO5Xobvtqw5nw",
+      "channel_title": "Smile and Learn - English",
+      "duration_seconds": 303,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-11-28T17:35:14Z"
+    },
+    {
+      "id": "q1Fe-2i7W8M",
+      "title": "Construction Trucks & Road Building Projects 1 🚧 Heavy Machines Truck Simulation",
+      "channel_id": "UCfxNXZJyzRwte4fK-MUYxrQ",
+      "channel_title": "TinoKidsTV",
+      "duration_seconds": 656,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-11-28T17:35:14Z"
+    },
+    {
+      "id": "ge6BW6fcJMY",
+      "title": "Transformers: CYBERWORLD | SEASON 2 E1-E9 | FULL EPISODE COMPILATION!",
+      "channel_id": "UCx7b66RpQRLuOXvItxy0Wxg",
+      "channel_title": "TRANSFORMERS HQ",
+      "duration_seconds": 2702,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a 45-minute compilation of Transformers: Cyberworld with extreme, game-like challenges and a 'level up' premise, which leans toward banned gaming and challenge themes, and it is an uploader-marked kids video from an unvetted-style channel with no educational content. The description and tags are a loose keyword mix, so I cannot confirm the episodes avoid frantic or intense material.",
+      "educational_score": 1,
+      "topics": [
+        "transformers",
+        "robots"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-28T17:35:43Z"
+    },
+    {
+      "id": "faAqmADph7s",
+      "title": "Make Pizza with Cookie Monster & Gonger! 🍕Sesame Street: My Neighborhood | Netflix Playground",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 248,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a promotional clip for a Netflix Playground mobile game, built around an interactive pizza-making game with tags centered on apps and games. Gaming is a banned topic, and it reads as an app promotion rather than a clear teaching video, so I reject it.",
+      "educational_score": 3,
+      "topics": [
+        "gaming",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-28T17:35:55Z"
+    },
+    {
+      "id": "OQbxWrbMX0U",
+      "title": "3 Rescue Dogs Find Families to Be Thankful For 🐶💖 | Roman to the Rescue Compilation | Nat Geo Kids",
+      "channel_id": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channel_title": "Nat Geo Kids",
+      "duration_seconds": 4044,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm Nat Geo Kids compilation about rescue dogs finding homes, with kind, family-friendly content and animal facts from a trusted channel. It is mostly about animals with some incidental learning about rescue and care, though it is not a strong science or math lesson.",
+      "educational_score": 6,
+      "topics": [
+        "animals",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-28T17:35:59Z"
+    },
+    {
+      "id": "Dbg9W3qQ5Ic",
+      "title": "25 Mighty Construction Vehicles 🚜 | Big Machines at Work for Kids! | STEM Learning Fun",
+      "channel_id": "UCu9vtwTFlGDguQ6INoahGVQ",
+      "channel_title": "Smart Explorer Kids",
+      "duration_seconds": 410,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search from an unknown channel, and the description is generic keyword-stuffed boilerplate with no evidence of calm, clear narration or substantive teaching. Construction machines do fit the child's interest in how machines work, but the information is too thin to confirm educational value, so I'm rejecting it.",
+      "educational_score": 5,
+      "topics": [
+        "vehicles",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-28T17:36:10Z"
+    },
+    {
+      "id": "-H8_-i6DgOQ",
+      "title": "Big Construction Vehicle Adventure 🚜 | Advik & Anshika Explore Amazing Machines | Kids Video",
+      "channel_id": "UCrJvRmI7WyjVVLpRBTmQ5hQ",
+      "channel_title": "Benew Kidz",
+      "duration_seconds": 499,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by YouTube search from an unvetted channel, with thin information: the description is generic boilerplate and promotional, with no transcript to confirm calm narration or real educational content. Its toddler-oriented framing and subscribe-focused hype suggest it may not meet the parent's standard for this child, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "machines"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-28T17:36:12Z"
+    },
+    {
+      "id": "r7rBvIAMljs",
+      "title": "Machines for Kids with Blippi | Learn About Vacuum Trucks",
+      "channel_id": "UC-Gm4EN7nNNR3k67J8ywF4g",
+      "channel_title": "Blippi Playtime",
+      "duration_seconds": 664,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 5 is below the minimum of 7. AI said: A Blippi video about how vacuum trucks work that suits a child who loves machines, but it was found by search and is a bit thin, with much of it given to songs and dancing. Its educational value is modest, so I scored it 5, though it is not mainly an advertisement and has no banned content.",
+      "educational_score": 5,
+      "topics": [
+        "machines"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-28T17:36:13Z"
+    },
+    {
+      "id": "PENcpiqa0ys",
+      "title": "LEARN WORK VEHICLES FOR KIDS! 🚜🚛 | Construction Trucks & Big Machines for Toddlers",
+      "channel_id": "UCLt-OYHI1qGOZLA1b_oQxrw",
+      "channel_title": "Toy Action World",
+      "duration_seconds": 298,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: Found by search from an unvetted channel, this video is a calm toy-vehicle tour naming 10 work machines and what they do, which fits the parent's interest in how machines work and has some incidental learning. It is mostly toy play rather than a sales pitch, but its topic list is better set to the closest wanted topic, science, than animals, which it does not cover; the score is held to 6 so it is not counted as a strong learning video.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-28T17:36:23Z"
     }
   ]
 }
