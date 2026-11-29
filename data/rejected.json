@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:36:28Z",
+  "updated": "2026-11-29T17:55:14Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -31516,6 +31516,65 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-28T17:36:23Z"
+    },
+    {
+      "id": "iVl3SjCoMvE",
+      "title": "\"Ho-Ho-Home for Christmas Reprise\" Song From Mickey's Home Alone Full Special! 🎄🎶 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 48,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-11-29T17:54:26Z"
+    },
+    {
+      "id": "aNDZUUIzsyw",
+      "title": "Hudson Hornet is Back for Lightning McQueen! 🥹❤️ | Pixar Cars | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 102,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.7 min; the minimum is 3 min.",
+      "screened_at": "2026-11-29T17:54:26Z"
+    },
+    {
+      "id": "b5gxok7TVTM",
+      "title": "Simple Machines Explained for Kids | Levers, Pulleys, Inclined Planes & Efficiency",
+      "channel_id": "UCqPHBRGmzGsHTaGeg0kiWrg",
+      "channel_title": "Learn with Mike",
+      "duration_seconds": 510,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Description targets middle school and homeschool students rather than a 6-year-old, and the metadata is spammy: tags and hashtags cover unrelated topics like human tissues, periodic table, and biology, so it is unclear what the video actually contains. Found via unvetted YouTube search, the thin and inconsistent information means I cannot confirm it is suitable, so I reject it.",
+      "educational_score": 6,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-29T17:55:10Z"
+    },
+    {
+      "id": "0jp7UISgfZs",
+      "title": "Simple and Compound Machines - The Six Types of Simple Machines",
+      "channel_id": "UC6XTIVq86zJPKNeiPay1czQ",
+      "channel_title": "Miacademy & MiaPrep Learning Channel",
+      "duration_seconds": 525,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Accurate, calm physics lesson on simple machines that fits the parent's interest in how machines work, but it is explicitly a high school level lesson, found by search from an unvetted channel, and it promotes a paid course with a discount link, so I am rejecting it given the uncertainty about fit for a 6-year-old.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "machines"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-29T17:55:13Z"
     }
   ]
 }
