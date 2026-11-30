@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:55:14Z",
+  "updated": "2026-11-30T22:40:05Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -31575,6 +31575,292 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-29T17:55:13Z"
+    },
+    {
+      "id": "3CkeJtyhMEw",
+      "title": "The Cheshire Cat Helps the Princesses with His Magic! ✨ 💗 | LEGO Disney Princess | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 64,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-11-30T22:39:08Z"
+    },
+    {
+      "id": "UOsyyX9qyj4",
+      "title": "DIY Trash Truck Cleanup Bin 🚛♻️ Cardboard Crafts for Kids | Trash Truck | Netflix Jr",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 157,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.6 min; the minimum is 3 min.",
+      "screened_at": "2026-11-30T22:39:08Z"
+    },
+    {
+      "id": "fM1r67nyaxk",
+      "title": "Phineas and Ferb \"Doofenclaus and the Curse of the Pirate Santa\" Clip 🎄😈 | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 63,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-11-30T22:39:08Z"
+    },
+    {
+      "id": "Pr-C2RgtJBQ",
+      "title": "Types of Engineers for Kids | STEM Learning Song",
+      "channel_id": "UC2T5avuZSQuggtKUkWAUUEg",
+      "channel_title": "Smart Kids Masti Mind",
+      "duration_seconds": 288,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-11-30T22:39:08Z"
+    },
+    {
+      "id": "Mt4srJxjMsw",
+      "title": "Clifford the Big Red Dog FULL EP | Walkin' In a Clifford Wonderland / Bye Bye, Big Bluey! | PBS KIDS",
+      "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+      "channel_title": "PBS KIDS",
+      "duration_seconds": 1432,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A trusted PBS KIDS channel with a gentle, kind episode about a big red dog and winter play, but Clifford is not on the parent's named cartoon list and the episode is a gentle show rather than a calm science, reading, or math video, so the approval rule does not clearly cover it and its educational value is only moderate.",
+      "educational_score": 5,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:14Z"
+    },
+    {
+      "id": "QB39-GXheFc",
+      "title": "Lilo & Stitch: The Series Marathon 🏄📺 | 90 Minutes Of Full Episodes! | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 5444,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Fun-channel compilation of Lilo & Stitch episodes, but the episode list includes 'Spooky' and 'Phantasmo' and the content is unverified, with thin information and no checkable detail about frightening or grown-up material. Rejected under the rule to reject when unsure.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:21Z"
+    },
+    {
+      "id": "Q-HVuWOH-P8",
+      "title": "Cricket and Tilly Get Too Much Christmas?! 😱🎁 |  Big City Greens | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 291,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a short clip from the animated show Big City Greens, a fun-channel pick, but the title's frantic framing and the episode's premise of repeating Christmas do not offer educational value or match the calm, enriching content the parent wants, and the thin description and missing transcript leave too little to confirm it is suitable.",
+      "educational_score": 2,
+      "topics": [
+        "christmas"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:27Z"
+    },
+    {
+      "id": "nZLt1hi3tQs",
+      "title": "Jingle Bells 🎄 Where Is Santa Claus? 🎅 Christmas Carols for Kids",
+      "channel_id": "UCxoDMG0tvaYO5Xobvtqw5nw",
+      "channel_title": "Smile and Learn - English",
+      "duration_seconds": 194,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A trusted-channel Christmas carol with a seek-and-find game; it is calm and kid-appropriate, but it is mostly a song with little educational substance for a 6-year-old and does not clearly match the parent's wanted topics, so it falls below the score-7 bar.",
+      "educational_score": 4,
+      "topics": [
+        "animals",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:33Z"
+    },
+    {
+      "id": "vhxLKbnJ0A4",
+      "title": "Otto's Tales: Let's Meet an Engineer | PragerU Kids",
+      "channel_id": "UChijzGy18QVAsDukb3Qu6EA",
+      "channel_title": "PragerU Kids",
+      "duration_seconds": 772,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This animated storytime video teaches engineering ideas like planning and precision, which fits the parent's science interest, but it comes from an unvetted YouTube search result and promotes a political agenda with a plea to parents to protect children from leftist indoctrination, and it is heavily tied to selling a book, so it is not safe to show without review.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:43Z"
+    },
+    {
+      "id": "2I1A_KUqIok",
+      "title": "Daddy Engineer: Backyard Water Table | Design Squad",
+      "channel_id": "UCAgIIvpEGwYe6YBxpq_GAhg",
+      "channel_title": "Design Squad ",
+      "duration_seconds": 384,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found via unvetted YouTube search, so a stricter standard applies. The video is an engineering build about how a circulating water table works, which has some learning value and no violence or banned content, but the educational value is modest and the description offers no detail on narration or pacing to confirm it suits a 6-year-old, so I'm rejecting it under the uncertainty rule.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:48Z"
+    },
+    {
+      "id": "Tki9LJ4i2lU",
+      "title": "\"The iPad Kids Are In College Now...\" Engineering Teacher Says They Are Clueless, Failing Classes",
+      "channel_id": "UCdT-CwbU6tTvR2PC6i8fGfw",
+      "channel_title": "Anton Daniels",
+      "duration_seconds": 647,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by open search from an unvetted commentary channel; the title and tag list point to adult political and social commentary (migrants, arrests, cheating, a breakup), not a calm, child-appropriate educational video about science, reading, math, animals, or art. Rejected as thin and likely unsuitable for a 6-year-old.",
+      "educational_score": 2,
+      "topics": [
+        "education"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:51Z"
+    },
+    {
+      "id": "16LuvR2CARA",
+      "title": "Inside Disney’s Secret Engineering Lab",
+      "channel_id": "UC513PdAP2-jWkJunTh5kXRw",
+      "channel_title": "CrunchLabs",
+      "duration_seconds": 725,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The channel is unvetted and the description is dominated by promotional calls to buy a CrunchLabs Build Box and a sweepstakes, so it reads as a sales pitch for a product rather than a calm educational video. Although the physics and Disney engineering subject has some learning value, the heavy advertising and unknown channel mean it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:54Z"
+    },
+    {
+      "id": "Twn_4AW0M6U",
+      "title": "My Rock, Paper, Scissors Robot Never Loses (+9 Other Inventions)",
+      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
+      "channel_title": "Mark Rober",
+      "duration_seconds": 1157,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Mark Rober's inventions video from a channel the parent has not vetted has some science and engineering value, but the description is heavy with sponsor and product promotion (CrunchLabs boxes and toys) and sweepstakes text aimed at adults, so it reads as partly an advertisement and falls short of the approval bar for a 6-year-old.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:57Z"
+    },
+    {
+      "id": "Zg1Pz0WUMW4",
+      "title": "Pyramid Catapult - Easy and Powerful DIY STEM Project for Kids",
+      "channel_id": "UC8l_UPHzp27NZuEF6CHyaZA",
+      "channel_title": "STEM Inventions",
+      "duration_seconds": 290,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A DIY catapult build for kids with real STEM content about how pyramid shapes are strong, but it is from an unvetted search-found channel, the description is thin, and no transcript was available to confirm calm narration or that the video is not mainly a sales pitch for the channel's materials and lesson plans. Its educational score is below the approval threshold of 7.",
+      "educational_score": 6,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:39:59Z"
+    },
+    {
+      "id": "t4GJ0KzoGRI",
+      "title": "Turning Kids Drawings Into Real Toys",
+      "channel_id": "UC513PdAP2-jWkJunTh5kXRw",
+      "channel_title": "CrunchLabs",
+      "duration_seconds": 512,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a CrunchLabs video from an unvetted YouTube search result, and its description is dominated by promotion: a discount code, a sweepstakes, and a push to buy the company's kits. It leans toward a product showcase with only modest physics content, so it is not clearly educational enough to approve.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:40:01Z"
+    },
+    {
+      "id": "D3s14gpmea4",
+      "title": "Mark Rober Reacts to Kids Genius Inventions",
+      "channel_id": "UC513PdAP2-jWkJunTh5kXRw",
+      "channel_title": "CrunchLabs",
+      "duration_seconds": 594,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel; the description is heavy with promotional links, a sweepstakes, and calls to buy a CrunchLabs box, suggesting a sales pitch rather than mainly teaching. The physics and invention content is a plus, but the mostly commercial framing and thin detail on what the video shows make it unsafe to approve.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:40:02Z"
+    },
+    {
+      "id": "3sbYbckT1VY",
+      "title": "Engineers vs Pumpkin Carving 2.0",
+      "channel_id": "UC513PdAP2-jWkJunTh5kXRw",
+      "channel_title": "CrunchLabs",
+      "duration_seconds": 696,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel, and the description is heavy with product links, free-box offers, and a sweepstakes, so it reads as a product promotion for a subscription kit. The title suggests a playful pumpkin-carving stunt with little clear educational substance, and the details are too thin to confirm it is calm and appropriate for a 6-year-old.",
+      "educational_score": 3,
+      "topics": [
+        "science",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-11-30T22:40:04Z"
     }
   ]
 }
