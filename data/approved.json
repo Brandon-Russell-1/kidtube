@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:40:05Z",
+  "updated": "2026-12-02T06:59:01Z",
   "videos": [
     {
       "id": "4VinwOQkHGg",
@@ -660,8 +660,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:03:03Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "6PIMATLRo_U",
@@ -704,8 +704,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:03:06Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "TaqsdQADC6s",
@@ -1066,8 +1066,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:03:53Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "23ZgofVpGpQ",
@@ -1089,8 +1089,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:03:56Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "SxephKrRftA",
@@ -1385,8 +1385,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:04:23Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "NjTxzaHDsyw",
@@ -1432,8 +1432,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:04:31Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "3SNJrKdxDvE",
@@ -2457,8 +2457,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:06:26Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "8ZjpI6fgYSY",
@@ -2480,8 +2480,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:06:30Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "3w9lOwRi_cA",
@@ -2503,8 +2503,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:06:53Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "HhXnRfyUbeQ",
@@ -4876,8 +4876,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:38:20Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "ueoRsifithY",
@@ -4969,8 +4969,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:38:31Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "zta2y7cAMDk",
@@ -5296,8 +5296,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:47:45Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "2CgFSp4Fm0k",
@@ -5968,8 +5968,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:48:45Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "XBRl9hT2Oic",
@@ -6086,8 +6086,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:48:54Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "ZrN4y4zyJ1c",
@@ -6251,8 +6251,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:49:07Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "ULLh9Cg9MK0",
@@ -6557,8 +6557,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:49:31Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "Hocfvp5QItE",
@@ -6651,8 +6651,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:49:40Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "gW4_9tVFf5Q",
@@ -7024,8 +7024,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:50:10Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "c0dbpeSUBd8",
@@ -8026,8 +8026,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:51:44Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "7BoI4fF-PyY",
@@ -8073,8 +8073,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:51:47Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "CUEOL3_Wm3Y",
@@ -8118,8 +8118,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:51:52Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "aa34knICGg0",
@@ -8302,8 +8302,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:26:52Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "PtmEYsn4ndg",
@@ -8944,29 +8944,6 @@
       "shown_count": 0
     },
     {
-      "id": "Da9NrdkVHno",
-      "title": "Dino Doubles (FULL EPISODE) | Limited Time Special Episode! 🦖 | | PAW Patrol",
-      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
-      "channel_title": "PAW Patrol Official & Friends",
-      "duration_seconds": 1391,
-      "published_at": "2026-11-17T16:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/Da9NrdkVHno/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is a full PAW Patrol episode from the parent's chosen fun channel, a calm, kid-friendly cartoon about rescue pups with no banned content visible. It is entertainment with little educational value, but as a fun-channel video it meets the safety and appropriateness conditions.",
-      "educational_score": 3,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T18:27:38Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
-    },
-    {
       "id": "RBJ6wiBzCog",
       "title": "Mickey+ Disney Characters Compilation! 🤗✨ | Bluey, Spidey & More | Disney Jr.",
       "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
@@ -9100,8 +9077,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:27:47Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "gntQJMtSjyk",
@@ -9262,8 +9239,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:27:58Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "D6IdXKEAGkY",
@@ -9285,8 +9262,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:28:01Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "-_-zxj81ieY",
@@ -9637,8 +9614,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:28:27Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "XLs5Ohx2A3I",
@@ -9662,8 +9639,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:28:28Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "4IYCTKxCy5U",
@@ -9856,8 +9833,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:28:40Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "HnlJzWhsNnw",
@@ -10440,8 +10417,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:29:28Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "76Xx1yvHh30",
@@ -10533,8 +10510,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:29:36Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "-k5R0haCa6o",
@@ -10722,8 +10699,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:29:47Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "8VCMKLkMl_Y",
@@ -11218,8 +11195,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:30:25Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "D3zlMlOK8Ow",
@@ -11289,8 +11266,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:30:31Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "G_jI65AStHo",
@@ -11663,8 +11640,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:37:17Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "eSbBM_TW03A",
@@ -12222,8 +12199,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:37:52Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "D7xfG4S-qRc",
@@ -12642,8 +12619,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:38:20Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "lj19YFs_0T0",
@@ -12928,8 +12905,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:38:36Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "2wUsdsae0ro",
@@ -13113,8 +13090,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:38:48Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "TxQ8haK5u6Q",
@@ -14002,8 +13979,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:39:40Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "O-SmMATvoKE",
@@ -14775,8 +14752,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:49:07Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "G9BU8vJf8gQ",
@@ -14915,8 +14892,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:49:15Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "X0qR-o5aUFA",
@@ -15776,8 +15753,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:50:17Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "ca4Pne18klU",
@@ -15848,8 +15825,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:50:22Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "9YUIbyPR_ZQ",
@@ -16389,8 +16366,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:50:57Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "F2ssgLF2IVk",
@@ -16950,8 +16927,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:51:38Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "r1lxwPqsZJA",
@@ -17472,8 +17449,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:52:10Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "w-9zPdv5fuc",
@@ -19891,29 +19868,6 @@
       "shown_count": 1
     },
     {
-      "id": "sVopiBvDDX0",
-      "title": "The Smurfs Season 1 Compilation! | The Smurfs 3D | Cartoon movies",
-      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
-      "channel_title": "The Smurfs • Official Channel!",
-      "duration_seconds": 4567,
-      "published_at": "2026-11-10T14:43:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/sVopiBvDDX0/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is a fun-channel compilation of The Smurfs, a named cartoon the parent approved, with a gentle village-adventure premise and Gargamel's schemes falling within the allowed cartoon action. It has little educational content, but it is good-quality family entertainment, not a product showcase.",
-      "educational_score": 3,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T19:09:01Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
-    },
-    {
       "id": "1sG0u2QGhQ0",
       "title": "Aang’s Greatest Book 2 Moments! 🌪️🔥 | 90 Minutes | Avatar: The Last Airbender",
       "channel_id": "UC5UxQbRoUOSlDfE6PXpIz0g",
@@ -20359,8 +20313,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:09:30Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "ic-jqvtNdzc",
@@ -21396,8 +21350,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:17:26Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "XKL37Swop88",
@@ -21562,8 +21516,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:17:38Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "4o_maDx1oQs",
@@ -22049,8 +22003,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:18:17Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "Bq5Ahis6yv0",
@@ -24118,8 +24072,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:20:46Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "nv6wTMWg6u8",
@@ -24236,8 +24190,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:20:54Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "FVRwP3FmUeI",
@@ -24450,8 +24404,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:23:44Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "wZFiRar-_sg",
@@ -24782,29 +24736,6 @@
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:24:06Z",
       "last_shown": "2026-11-28",
-      "shown_count": 1
-    },
-    {
-      "id": "xu3BqT1vTc0",
-      "title": "Sofia the First Halloween Full Episodes Compilation! 🎃👑 | Disney Jr.",
-      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
-      "channel_title": "Disney Jr. ",
-      "duration_seconds": 2776,
-      "published_at": "2026-10-24T16:45:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/xu3BqT1vTc0/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "A fun-channel compilation of Disney Jr.'s Sofia the First, a gentle princess show with no evident violence, scary content, or banned topics. It is entertainment with little learning value, but it is suitable for this child to watch.",
-      "educational_score": 3,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T19:24:08Z",
-      "last_shown": "2026-11-30",
       "shown_count": 1
     },
     {
@@ -25345,8 +25276,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:24:55Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "NHNK1B17Mvo",
@@ -27201,29 +27132,6 @@
       "shown_count": 1
     },
     {
-      "id": "rwvjT4MjNTA",
-      "title": "Ogres Eat Chef! • The Smurfs 3D • Cartoon movies",
-      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
-      "channel_title": "The Smurfs • Official Channel!",
-      "duration_seconds": 653,
-      "published_at": "2026-10-11T15:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/rwvjT4MjNTA/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is an official Smurfs cartoon episode from a channel the parent picked for fun, with a gentle plot about teamwork and rescue; the ogres threatening Chef Smurf is standard cartoon peril that the parent's guidance allows. It has little educational value, but it is good-quality entertainment and not an advertisement.",
-      "educational_score": 2,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T19:27:07Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
-    },
-    {
       "id": "A98lXgeHhug",
       "title": "Every Avatar Battle RANKED! 💧⛰️🔥💨 | Avatar: The Last Airbender",
       "channel_id": "UC5UxQbRoUOSlDfE6PXpIz0g",
@@ -27360,8 +27268,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:27:17Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "0TJuJTFEBbs",
@@ -27430,8 +27338,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:47:07Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "lSdaf8_Mr8E",
@@ -28022,8 +27930,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:47:46Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "zWIIw93tNIk",
@@ -28138,31 +28046,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:47:57Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
-    },
-    {
-      "id": "xjmfN68YZmQ",
-      "title": "Baby Sitting Chaos! • The Smurfs 3D • Cartoon movies",
-      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
-      "channel_title": "The Smurfs • Official Channel!",
-      "duration_seconds": 653,
-      "published_at": "2026-10-10T15:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/xjmfN68YZmQ/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "An official Smurfs cartoon episode from a channel the parent picked for fun, about gentle babysitting slapstick with no violence or frightening content. It is entertainment with little to learn, but it is appropriate and approved for fun.",
-      "educational_score": 3,
-      "topics": [
-        "animation",
-        "friendship"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T19:47:58Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "OXfQUjpo4WA",
@@ -28703,8 +28588,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:48:39Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "4Q0Q4V-ZXB4",
@@ -29009,8 +28894,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:48:58Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "X_G8J2AglxQ",
@@ -29171,29 +29056,6 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:49:11Z",
-      "last_shown": null,
-      "shown_count": 0
-    },
-    {
-      "id": "J4utoVYERJ8",
-      "title": "Smurfboard Chaos! • The Smurfs 3D • Cartoon movies",
-      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
-      "channel_title": "The Smurfs • Official Channel!",
-      "duration_seconds": 653,
-      "published_at": "2026-10-09T15:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/J4utoVYERJ8/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is an official Smurfs cartoon from a channel the parent chose for fun, about Smurfs racing smurfboards while Brainy tries to teach road safety; it is a lighthearted cartoon with mild slapstick and no banned topics, ads, or frightening content.",
-      "educational_score": 3,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T19:49:13Z",
       "last_shown": null,
       "shown_count": 0
     },
@@ -30206,29 +30068,6 @@
       "shown_count": 1
     },
     {
-      "id": "3fLmAx5yH8U",
-      "title": "Gargamel's Body Swap! • The Smurfs 3D • Cartoon movies",
-      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
-      "channel_title": "The Smurfs • Official Channel!",
-      "duration_seconds": 653,
-      "published_at": "2026-10-07T15:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/3fLmAx5yH8U/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "Official Smurfs channel episode, a fun-channel pick, with cartoon villain scheming and slapstick-style adventure that the parent's guidance allows for The Smurfs; no gore, banned topics, or frightening content is described, and the description is standard channel boilerplate.",
-      "educational_score": 3,
-      "topics": [
-        "animation",
-        "adventure"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T19:50:25Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
-    },
-    {
       "id": "owppK-GHPTU",
       "title": "Four Seasons [Kids Vocab] Spring, Summer, Fall, Winter 🌸☀️🍂❄️ 4 Seasons Words",
       "channel_id": "UCGwA4GjY4nGMIYvaJiA0EGA",
@@ -30249,8 +30088,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:50:26Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "QweyFFeqTgA",
@@ -30273,8 +30112,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:50:28Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "-ls9dBsiv0A",
@@ -30297,8 +30136,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:50:29Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "FEPU7va9phs",
@@ -30320,8 +30159,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:50:30Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "P9abGg_gF1s",
@@ -30344,8 +30183,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:50:35Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "GSmBYqmz4Y4",
@@ -30579,8 +30418,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:32:20Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "_LpKhNGwau4",
@@ -30649,8 +30488,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:32:24Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "bMwp0iCI01U",
@@ -31117,29 +30956,6 @@
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:32:55Z",
       "last_shown": "2026-11-22",
-      "shown_count": 1
-    },
-    {
-      "id": "96J6y0gbWRY",
-      "title": "Wild News Chaos! • The Smurfs 3D • Cartoon movies",
-      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
-      "channel_title": "The Smurfs • Official Channel!",
-      "duration_seconds": 653,
-      "published_at": "2026-10-06T15:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/96J6y0gbWRY/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is an official Smurfs cartoon episode from a channel the parent picked for fun, about Jokey's rumor causing village chaos and a lesson on honesty; the Smurfs cartoon action is allowed by the parent's guidance and the video is not an ad. It has some incidental learning about truth and newspapers but is mainly entertainment.",
-      "educational_score": 4,
-      "topics": [
-        "animals",
-        "reading"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T23:32:57Z",
-      "last_shown": "2026-11-18",
       "shown_count": 1
     },
     {
@@ -31959,8 +31775,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:33:54Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "R_dGiHasJac",
@@ -32170,29 +31986,6 @@
       "shown_count": 0
     },
     {
-      "id": "cvJsqtxLs8A",
-      "title": "Mean World Swap! • The Smurfs 3D • Cartoon movies",
-      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
-      "channel_title": "The Smurfs • Official Channel!",
-      "duration_seconds": 653,
-      "published_at": "2026-10-05T15:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/cvJsqtxLs8A/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is an official Smurfs cartoon episode from a channel the parent picked for fun, and the Smurfs are a named approved show with cartoon adventure and villain schemes that fit the guidance. It has little educational value, but as a fun-channel video it is safe, gentle entertainment that is not mainly an advertisement.",
-      "educational_score": 2,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T23:34:11Z",
-      "last_shown": null,
-      "shown_count": 0
-    },
-    {
       "id": "hYhzgnESqT8",
       "title": "1 Hour of Katara Saving Aang's Life! 💧 | Avatar: The Last Airbender",
       "channel_id": "UC5UxQbRoUOSlDfE6PXpIz0g",
@@ -32356,8 +32149,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:34:22Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "pSc7ZDXWArU",
@@ -33201,8 +32994,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:35:17Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "DmqbHqP0xIg",
@@ -33388,8 +33181,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:35:31Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "uZKEQoFrGBA",
@@ -33695,8 +33488,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:35:49Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "0EMkfy72Pyc",
@@ -34165,8 +33958,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:36:18Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "NnwuK9kERDI",
@@ -35007,8 +34800,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:37:19Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "yR9IkZUgXus",
@@ -35492,8 +35285,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:37:54Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "yEUegcpbgh0",
@@ -36175,8 +35968,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:38:38Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "gNds8GRA-d4",
@@ -36198,29 +35991,6 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:38:39Z",
-      "last_shown": null,
-      "shown_count": 0
-    },
-    {
-      "id": "diBwwdFiQuo",
-      "title": "Iron Man Full Episode! \"Iron Friends Trick or Treats! / Leaping Into Fall\" 🎃🍬 | Disney Jr.",
-      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
-      "channel_title": "Disney Jr. ",
-      "duration_seconds": 1446,
-      "published_at": "2026-10-07T16:45:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/diBwwdFiQuo/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is an official Disney Jr. episode of Iron Man and his Awesome Friends, a superhero cartoon with mild action, kind humor, and no frightening or gross content, so it fits the fun-channel standard. It has little educational substance, and its topics are only loosely tied to the parent's list, so it scores low.",
-      "educational_score": 3,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T23:38:41Z",
       "last_shown": null,
       "shown_count": 0
     },
@@ -36924,8 +36694,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:39:28Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "4Z15r7aTRBg",
@@ -37188,8 +36958,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:39:45Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "1WyBEQ5Od2M",
@@ -37585,8 +37355,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:40:17Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "z1ot9yyUnJU",
@@ -37753,8 +37523,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:40:27Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "6E3SXl_yciM",
@@ -37845,8 +37615,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:40:33Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "lLAyDRLHKXY",
@@ -38270,8 +38040,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:40:59Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "To07TjBnrNY",
@@ -39443,29 +39213,6 @@
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:42:21Z",
       "last_shown": "2026-11-18",
-      "shown_count": 1
-    },
-    {
-      "id": "C4iV9BTnIg0",
-      "title": "Sofia the First: Royal Magic Full Episode! \"Hallow's Eve Hijinks/Costume Clash\" 🎃👑 | Disney Jr.",
-      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
-      "channel_title": "Disney Jr. ",
-      "duration_seconds": 1444,
-      "published_at": "2026-10-02T12:45:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/C4iV9BTnIg0/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is a fun-channel full episode of Disney Jr.'s Sofia the First: Royal Magic, a gentle, kid-friendly princess show with a mild Halloween costume plot and no violence, banned topics, or crude content. It has little educational value, but it is good-quality entertainment for a 6-year-old from a channel the parent picked.",
-      "educational_score": 3,
-      "topics": [
-        "animals",
-        "art"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-17T23:42:24Z",
-      "last_shown": "2026-11-23",
       "shown_count": 1
     },
     {
@@ -40867,8 +40614,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:43:57Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "C2Jefmfs5y0",
@@ -41619,8 +41366,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:07:54Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "sDVr9C1g460",
@@ -41828,8 +41575,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:08:11Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "LZ28hVyTXq8",
@@ -42271,8 +42018,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:08:43Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "u-KJ8SqgXzg",
@@ -44168,8 +43915,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:11:08Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "ka-_U-Wyl8c",
@@ -44875,31 +44622,6 @@
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:12:01Z",
       "last_shown": "2026-11-24",
-      "shown_count": 1
-    },
-    {
-      "id": "3n_Y-KbBhd8",
-      "title": "SuperKitties Halloween Full Episode! 🐱🎃 | Howl-o-ween Charm |  Disney Jr.",
-      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
-      "channel_title": "Disney Jr. ",
-      "duration_seconds": 1416,
-      "published_at": "2026-09-29T12:45:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/3n_Y-KbBhd8/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is a Disney Jr. SuperKitties full episode from a fun channel the parent picked, with superhero cartoon action, a villain scheme, and a kind empathy theme, and nothing frightening, banned, or advertising-heavy is indicated. Its educational value is low, but the fun-channel rule does not require it.",
-      "educational_score": 3,
-      "topics": [
-        "superheroes",
-        "halloween",
-        "animals",
-        "empathy"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-18T18:12:03Z",
-      "last_shown": "2026-11-18",
       "shown_count": 1
     },
     {
@@ -45924,8 +45646,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:13:24Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "WXXY4vueS9U",
@@ -46691,8 +46413,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:14:24Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "DkJLbCCI6Zs",
@@ -46740,8 +46462,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:14:27Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "7Tng78PaCqA",
@@ -46927,8 +46649,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:14:43Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "X9mF0J71Zeg",
@@ -47659,8 +47381,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:15:41Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "4XnvB6jT-ag",
@@ -49427,8 +49149,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:18:06Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "0M-Emo4DKGQ",
@@ -50296,8 +50018,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:19:18Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "IFQ3di5u0yc",
@@ -50734,8 +50456,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:19:57Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "UWF13Un-RHE",
@@ -50827,8 +50549,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:20:05Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "liJAwPodnXo",
@@ -51471,8 +51193,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:20:56Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "W55-QiHCYGA",
@@ -51495,8 +51217,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:20:59Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "Rr44uPjVCXc",
@@ -51519,8 +51241,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:21:01Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "Im1XVz7Iu_o",
@@ -51543,8 +51265,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:21:05Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "9eu1bbOy5xw",
@@ -51566,8 +51288,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:21:06Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "T5S8rO3AmWI",
@@ -51590,8 +51312,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:21:10Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "VFwaDrjo0gc",
@@ -51614,8 +51336,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:21:17Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "4Bp4MgmT0Co",
@@ -52598,8 +52320,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:01Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "WGDQkMBQjds",
@@ -52734,8 +52456,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:14Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "5JXqvOntcc4",
@@ -52989,8 +52711,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:33Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "AAY1bsazcgM",
@@ -53101,8 +52823,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:39Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "loMk6bnK1FQ",
@@ -53480,8 +53202,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:59Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "q2QPpmMNfTk",
@@ -56446,8 +56168,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:23:31Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "owthY5l76w0",
@@ -58159,8 +57881,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:25:00Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "UYROQW9IDIg",
@@ -59946,8 +59668,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:26:32Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "NJo0NX20ovc",
@@ -60238,8 +59960,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:26:49Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "kZOnY-2y0AE",
@@ -61173,8 +60895,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:27:40Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "Wk72TKBef9U",
@@ -61329,8 +61051,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:27:47Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "ubLe26x_2pI",
@@ -61584,8 +61306,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:28:00Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "RFRgv9Vuxlo",
@@ -61971,8 +61693,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:28:19Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "h7DoMXHG6yo",
@@ -61993,8 +61715,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:28:21Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-02",
+      "shown_count": 2
     },
     {
       "id": "KaWCDihlK5Y",
@@ -63571,8 +63293,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:21:38Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "UczxQzeOlMc",
@@ -63617,8 +63339,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:21:41Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "Z-8hkq-ghm4",
@@ -64294,8 +64016,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:22:36Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "WiRQ84_ACrA",
@@ -64748,8 +64470,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:23:10Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "m5HTETdoUwQ",
@@ -65629,8 +65351,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:24:18Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "KGMf314LUc0",
@@ -66986,8 +66708,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:26:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "exoNXFp1Drw",
@@ -68709,8 +68431,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:28:02Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "3pFagJrZuz4",
@@ -73538,8 +73260,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:52:47Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "jHAhLF-dCVQ",
@@ -73671,8 +73393,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:52:58Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "kpwXlc0XBRo",
@@ -75859,8 +75581,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:55:45Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "f3lQYZ7OSFA",
@@ -78250,8 +77972,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:57:50Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "2krw7slhS9k",
@@ -78501,8 +78223,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:58:01Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "sfQuBSp0MbA",
@@ -81684,8 +81406,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T18:00:43Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "rNPkWNmloe4",
@@ -85526,8 +85248,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:52:43Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "b_I9NgXKtC8",
@@ -85954,8 +85676,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:53:13Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "03xnbXH5bPA",
@@ -86521,8 +86243,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:53:57Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "mAvuom42NyY",
@@ -86908,8 +86630,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:54:25Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "vD1-voV7hrI",
@@ -88145,8 +87867,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:56:00Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "iLV4IlXBKPQ",
@@ -89364,8 +89086,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:57:23Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "JKf7XUbdacE",
@@ -89433,8 +89155,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:57:28Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "0XkX3tch1XI",
@@ -89570,8 +89292,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:57:36Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "FgwmxMEiJ2U",
@@ -90562,8 +90284,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:58:52Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "O9iotlHmt2k",
@@ -90810,8 +90532,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:59:09Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "X8tdD7sFnYg",
@@ -90966,8 +90688,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:59:21Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "SkAhB-8CtZg",
@@ -91600,8 +91322,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T17:00:03Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "hC6WKAtul2o",
@@ -91691,8 +91413,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T17:00:13Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "NcYBipkXEcQ",
@@ -93295,8 +93017,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:12:40Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "b7hm1405pLk",
@@ -94405,8 +94127,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:14:11Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "nyrYTB-uih8",
@@ -95236,8 +94958,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:15:14Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "UGjNnjK9BQ0",
@@ -95847,8 +95569,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:16:02Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "OlvDESsI7ho",
@@ -96975,8 +96697,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:17:21Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "vOHS72_mnMc",
@@ -98152,8 +97874,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:18:41Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "i-Pcw3U8mHM",
@@ -98359,8 +98081,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:18:54Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "7wp-Wz09sJw",
@@ -99710,8 +99432,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:20:25Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "d4PKjUFyyoM",
@@ -101629,28 +101351,6 @@
       "screened_at": "2026-11-22T17:22:27Z",
       "last_shown": "2026-11-29",
       "shown_count": 1
-    },
-    {
-      "id": "DwgCDphvFzM",
-      "title": "The Holocrons of Fate | Star Wars Rebels S3 E3 | Full Episode | @StarWarsKids",
-      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
-      "channel_title": "Star Wars Kids",
-      "duration_seconds": 1329,
-      "published_at": "2026-05-30T13:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/DwgCDphvFzM/maxresdefault.jpg",
-      "made_for_kids": true,
-      "kind": "fun",
-      "reason": "This is a full episode of Star Wars Rebels, a fun-channel pick with lightsaber and villain action typical of the animated shows and no gore or grown-up themes. It has little educational value but is acceptable entertainment for a fun channel.",
-      "educational_score": 3,
-      "topics": [
-        "animals"
-      ],
-      "used_transcript": false,
-      "source": "fun",
-      "model": "claude-haiku-5-5",
-      "screened_at": "2026-11-22T17:22:29Z",
-      "last_shown": null,
-      "shown_count": 0
     },
     {
       "id": "oZdPLkOybus",
@@ -104114,8 +103814,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:29:46Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "Zfuph8W5wT4",
@@ -107202,8 +106902,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:33:07Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "vDzqA-g_7mQ",
@@ -107407,8 +107107,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:33:19Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "nfsg6LpCWWA",
@@ -108070,8 +107770,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:34:03Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "c2txJgjP838",
@@ -109671,8 +109371,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:35:48Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "yU98qpmmaOM",
@@ -111006,8 +110706,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:37:14Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "zbs4_OL2zOM",
@@ -111029,8 +110729,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:37:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "47dAexjt4Dw",
@@ -112188,8 +111888,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:38:34Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "WDsatC0aRls",
@@ -113349,8 +113049,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:12:12Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "sVCCkkfX5rM",
@@ -113641,8 +113341,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:12:36Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "IpwcwiP2T4s",
@@ -113780,8 +113480,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:12:47Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "hBryWubdsj4",
@@ -115323,8 +115023,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:14:38Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "f2h6kLCuVtY",
@@ -116092,8 +115792,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:15:27Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "uEmk_a094uI",
@@ -116184,8 +115884,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:15:33Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "aUbH-oH1EEA",
@@ -116790,8 +116490,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:16:09Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "wlRoQUDu2CY",
@@ -119654,8 +119354,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:19:17Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "vJl8DIIL-Pc",
@@ -122563,8 +122263,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:22:33Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "XX4WQo3WlmA",
@@ -123985,8 +123685,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:20:17Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "H5EoWlWm2cs",
@@ -124348,8 +124048,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:20:48Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "L_z7gRz8oTQ",
@@ -125277,8 +124977,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:21:53Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "ef0xRdTmNEA",
@@ -125529,8 +125229,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:22:12Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "oqabmBARTIw",
@@ -125932,8 +125632,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:22:42Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "5ChNb6S0KGQ",
@@ -127821,8 +127521,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:24:56Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "3ZAQDkCRsdc",
@@ -128786,8 +128486,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:26:05Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "2qbDIH_zHtw",
@@ -128991,8 +128691,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:26:20Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "FeBum1A418I",
@@ -129419,8 +129119,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:26:54Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "dSUtn2z6KMY",
@@ -131309,8 +131009,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:29:14Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "yZrNUYVFPlE",
@@ -132328,8 +132028,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:30:34Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "6uYfv0Q5TvU",
@@ -133526,8 +133226,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:03:04Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "i83hrHMxQmE",
@@ -133753,8 +133453,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:03:20Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "CA_RCiI-h38",
@@ -133820,8 +133520,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:03:26Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "e9eP5HE4qUI",
@@ -133955,8 +133655,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:03:35Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "8dVhJHkxs3U",
@@ -136174,8 +135874,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:06:09Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "gN7pGlk2ezM",
@@ -136575,8 +136275,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:06:37Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "KL_E-Be_L7M",
@@ -138812,8 +138512,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-28T17:35:49Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "c3W937dORLI",
@@ -139833,8 +139533,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:11Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "AILPonCjCQg",
@@ -139992,8 +139692,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:29Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-02",
+      "shown_count": 1
     },
     {
       "id": "0dwkGhRPQW4",
@@ -140271,6 +139971,1031 @@
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:56Z",
       "last_shown": "2026-11-30",
+      "shown_count": 1
+    },
+    {
+      "id": "Q-cngszNqKk",
+      "title": "What If Earth Had Two Moons? 🌕| What Would Happen to Earth? | Science Explained | Dr. Binocs Show",
+      "channel_id": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channel_title": "Peekaboo Kidz",
+      "duration_seconds": 386,
+      "published_at": "2026-12-01T12:30:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q-cngszNqKk/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A trusted kids channel's calm science explainer on how a second moon would affect tides, nights, and seasons, matching the parent's priority for science and space. Its links to other videos and its channel boilerplate are normal, and nothing in the details suggests frightening or inappropriate content.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "space",
+        "tides",
+        "seasons"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:43Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "EsEkEEEOLqo",
+      "title": "Santa is Stuck | Santa read aloud | Funny Christmas Story | Interactive Book for Kids",
+      "channel_id": "UCEPsNDUhUm-7yZhUjQQNqwQ",
+      "channel_title": "KidTimeStoryTime",
+      "duration_seconds": 482,
+      "published_at": "2026-12-01T13:30:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/EsEkEEEOLqo/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm read-aloud of the picture book Santa Is Stuck from a trusted channel, with a gentle, funny Christmas story suitable for a 6-year-old. It supports the parent's reading priority, though the channel's shop and affiliate links are only boilerplate.",
+      "educational_score": 7,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:46Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "8g_6BC_MgZ0",
+      "title": "How To Draw A Christmas Teddy Bear",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 768,
+      "published_at": "2026-12-01T16:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/8g_6BC_MgZ0/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, step-by-step drawing tutorial from a trusted channel teaching a Christmas teddy bear with marker techniques. The product links and shop mentions are standard channel boilerplate, not a sales pitch, and it fits the parent's priority on art.",
+      "educational_score": 7,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:48Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "RhQ_TWK9gFM",
+      "title": "Pups Save Christmas (FULL EPISODE) | Limited Time Special Episode! 🎅🏻 | PAW Patrol",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 1391,
+      "published_at": "2026-12-01T16:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/RhQ_TWK9gFM/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a PAW Patrol holiday episode from the official channel the parent picked for fun, with gentle rescue adventures and no banned content. It is mostly entertainment with little to learn, but it is a fun-channel video that is appropriate for a 6-year-old.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:49Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "hqG23vjj2kI",
+      "title": "Pupstruction Season 3 Songs Compilation! 🐶🔧 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 1363,
+      "published_at": "2026-12-01T16:45:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/hqG23vjj2kI/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A Disney Junior Pupstruction songs compilation from a fun channel, calm and kid-friendly with construction-themed songs and no banned content. It has only incidental learning (a science song and some construction themes), so it scores low but is approved as entertainment.",
+      "educational_score": 4,
+      "topics": [
+        "reading",
+        "art",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:51Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "bbLjfisPLc8",
+      "title": "Hanukkah with the Iron Friends 🕎 🕯️ | Full Episode | Iron Man and His Awesome Friends | @MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 776,
+      "published_at": "2026-12-01T11:45:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/bbLjfisPLc8/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "Fun-channel episode of a kids' animated superhero series with cartoon villain action (Ultron) and no frightening or adult content; it is entertainment with little to learn, but it meets the fun-channel standard and the topics are not banned.",
+      "educational_score": 2,
+      "topics": [
+        "superhero",
+        "holidays"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:53Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "lx-SzmzMMPs",
+      "title": "Mermaid Rescues w/ Mer-Pup Chase! | PAW Patrol Underwater Adventures! 🧜‍♀️ | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 611,
+      "published_at": "2026-12-01T13:59:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/lx-SzmzMMPs/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A fun-channel PAW Patrol mermaid compilation with gentle cartoon rescues and no frightening or crude content, though it is mostly entertainment with little to learn and includes app and store promotion links typical of the channel. Approved as good-quality fun for the child, scored low for educational value.",
+      "educational_score": 2,
+      "topics": [
+        "animals",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:54Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "Pd7kbdpiusc",
+      "title": "A Christmas Carol with a Looney Twist 🎄 | Looney Tunes | @wbkids",
+      "channel_id": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channel_title": "WB Kids",
+      "duration_seconds": 2173,
+      "published_at": "2026-12-01T12:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/Pd7kbdpiusc/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A fun-channel Looney Tunes cartoon adaptation of A Christmas Carol with classic slapstick and cartoon action, which the parent has named as acceptable; it is entertainment with little to learn, not an advertisement, and nothing in the details suggests gore or grown-up content.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:56Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "mToktAjhLvI",
+      "title": "Wild Board Race Chaos! | The Smurfs 3D | Cartoon movies",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 653,
+      "published_at": "2026-12-01T16:12:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/mToktAjhLvI/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "An official Smurfs cartoon episode from a channel the parent picked for fun, with cartoon action (smurfboard race chaos) and a safety-rules theme that fits the parent's allowed cartoon list. It has little educational value, but it is good-quality entertainment with no frightening or crude content; the description's app and social links are routine boilerplate.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:58Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "lRffjyXb0Pw",
+      "title": "Chrysalis Hunts for Ladybug’s Secret Identity! 🎭😈 | Miraculous Ladybug | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 309,
+      "published_at": "2026-12-01T17:45:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/lRffjyXb0Pw/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a 5-minute clip from the animated series Miraculous: Tales of Ladybug and Cat Noir, a made-for-kids superhero show with villain-scheme action and no gore or banned topics, and it comes from a channel the parent chose for fun. It offers little learning, but it is appropriate entertainment, so it is approved.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:57:59Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "fObYUyyE4Ak",
+      "title": "Apollo Space Missions for Kids | Learn about Apollo 11, Apollo 13, and more!",
+      "channel_id": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channel_title": "Learn Bright",
+      "duration_seconds": 327,
+      "published_at": "2025-05-06T15:01:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/fObYUyyE4Ak/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, narrated educational video from a trusted channel about NASA's Apollo missions, including Apollo 11 and Apollo 13, that clearly teaches space facts suited to a 6-year-old. The description's links and website promotion are ordinary boilerplate and the video is not mainly an advertisement.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "history"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:01Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "jhD8GFwy734",
+      "title": "What Do Astronauts Do?",
+      "channel_id": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "channel_title": "SciShow Kids",
+      "duration_seconds": 282,
+      "published_at": "2016-08-09T20:55:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/jhD8GFwy734/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, clearly narrated SciShow Kids explainer from a trusted channel about what astronauts do and how they train, matching the parent's interest in space and science. The description is mostly standard channel boilerplate and links, with no banned content or product pitch.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "space"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:02Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "Ae8w0qFyQ0Q",
+      "title": "Curious George in Space 🐵 Curious George 🐵Kids Cartoon 🐵 Kids Movies 🐵Videos for Kids",
+      "channel_id": "UCu7IDy0y-ZA0qaG51wrQY6w",
+      "channel_title": "Curious George Official",
+      "duration_seconds": 1105,
+      "published_at": "2021-09-25T11:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ae8w0qFyQ0Q/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A trusted-channel Curious George episode about space, a calm, gentle show that introduces simple science, technology and math concepts with no frightening or crude content. The description's shop and streaming links are standard boilerplate and do not make it an advertisement.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "reading",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:04Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "8Sl8m5-Tutk",
+      "title": "Journey Into Space 🪐 | Spaced Out FULL Compilation | Nat Geo Kids Compilation | Nat Geo Kids",
+      "channel_id": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channel_title": "Nat Geo Kids",
+      "duration_seconds": 865,
+      "published_at": "2023-05-26T12:45:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/8Sl8m5-Tutk/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A trusted Nat Geo Kids compilation of calm, educational episodes about the Milky Way, the Hubble Space Telescope, and how it works, with no banned content or frantic editing. It clearly teaches space science at a child's level.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "space"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:05Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "eJWkgyhE4YQ",
+      "title": "A StoryBots Space Adventure FULL EPISODE | Netflix Jr",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 780,
+      "published_at": "2021-09-15T13:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/eJWkgyhE4YQ/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A fun-channel episode of StoryBots that answers kids' questions about space with real astronauts from the Inspiration4 mission, which is calm and kid-friendly. The description is mostly channel boilerplate, not a product pitch, and the topic is space, a parent-favored subject.{",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:07Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "hXaDQpbl_7E",
+      "title": "Learn Korean for Kids | Food, Activities & Animals | Rock N Learn",
+      "channel_id": "UCExx109KH5msQR0n52ZzyAw",
+      "channel_title": "Rock 'N Learn",
+      "duration_seconds": 2077,
+      "published_at": "2026-12-01T16:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/hXaDQpbl_7E/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "learning",
+      "reason": "A trusted Rock 'N Learn video teaching Korean vocabulary through calm, gentle scenes of food, nature, picnics, and animals, with no banned content or hard sell. It fits the parent's animal and language interests, though its topic is mainly language learning.}",
+      "educational_score": 8,
+      "topics": [
+        "animals",
+        "reading",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:08Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "raN5VLEro1w",
+      "title": "The Story of Apollo 11 and the First Men on the Moon: the Moon Landing for Kids - FreeSchool",
+      "channel_id": "UCebMFnw6WxozGmqGekJHOJg",
+      "channel_title": "Free School",
+      "duration_seconds": 896,
+      "published_at": "2015-02-27T00:58:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/raN5VLEro1w/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "learning",
+      "reason": "A trusted channel's calm, narrated historical documentary on the Apollo 11 moon landing using NASA archival footage, clearly teaching space and how the mission worked at a child's level. Its description's Patreon and social links are normal boilerplate, and it is not an advertisement.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:09Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "CnMo25ZgPt8",
+      "title": "VOWEL Sounds 🗣️ A E I O U 🗣️ Vowels for Kids",
+      "channel_id": "UCxoDMG0tvaYO5Xobvtqw5nw",
+      "channel_title": "Smile and Learn - English",
+      "duration_seconds": 528,
+      "published_at": "2026-12-01T16:30:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/CnMo25ZgPt8/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A trusted educational channel teaching the sounds of the vowels A, E, I, O and U to young children through listening and repetition, which fits the parent's priority on reading. The description is mostly channel boilerplate and the video is calm, instructional content.",
+      "educational_score": 8,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:10Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "EpjlRIQjTOM",
+      "title": "Letter V | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel_id": "UCVcQH8A634mauPrGbWs7QlQ",
+      "channel_title": "Jack Hartmann Kids Music Channel",
+      "duration_seconds": 214,
+      "published_at": "2026-12-02T00:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/EpjlRIQjTOM/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, clearly narrated alphabet song from a trusted channel teaching the letter V, letter sounds, and handwriting, with no banned content. It fits the parent's reading priority and is appropriate for a 6-year-old.",
+      "educational_score": 8,
+      "topics": [
+        "reading",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:11Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "q8ozzxrBOzQ",
+      "title": "Megan and Cupcake: Ready For Preschool Compilation! 🧁❤️ | Learn & Play | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 4716,
+      "published_at": "2026-12-01T14:45:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/q8ozzxrBOzQ/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A 78-minute compilation of Disney Jr. preschool episodes from a trusted-for-fun channel, covering shapes, letters, counting, colors, and patterns with calm, gentle content and no banned topics. It is a fun-channel video, so approval rests on being gentle, age-appropriate entertainment rather than strong educational value.",
+      "educational_score": 6,
+      "topics": [
+        "reading",
+        "math",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:15Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "w0LLIPFWn0Y",
+      "title": "Monster Smurfs! 🎃 • Smurfs • Halloween For Kids",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 8115,
+      "published_at": "2024-10-23T16:01:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/w0LLIPFWn0Y/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a 135-minute compilation of Smurfs cartoon episodes from the official channel, a show the parent named as allowed, with the usual gentle adventure and villain schemes. It is entertainment with little to learn, but it is fun-channel content and appropriate for a 6-year-old.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:16Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "HgrUKTWEnS0",
+      "title": "What Is Photosynthesis? | Learn how plants make food as producers",
+      "channel_id": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channel_title": "Learn Bright",
+      "duration_seconds": 226,
+      "published_at": "2026-12-01T16:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/HgrUKTWEnS0/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, clearly narrated kids' science explainer from a trusted channel that teaches what photosynthesis is and how plants make their own food. The description is mostly standard links and lesson-plan boilerplate, not a sales pitch.",
+      "educational_score": 8,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:18Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "L1UiaMNK614",
+      "title": "The Farthest We've Ever Gone in Space",
+      "channel_id": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "channel_title": "SciShow Kids",
+      "duration_seconds": 262,
+      "published_at": "2017-12-12T22:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/L1UiaMNK614/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, clearly narrated SciShow Kids video from a trusted channel explaining how the Voyager 1 probe travels deeper into space than any other spacecraft, which fits the parent's space interest. The description is only standard channel boilerplate and does not make it an advertisement.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "space"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:19Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "whSAgISrGME",
+      "title": "George goes to space 🚀 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+      "channel_id": "UCu7IDy0y-ZA0qaG51wrQY6w",
+      "channel_title": "Curious George Official",
+      "duration_seconds": 1105,
+      "published_at": "2023-08-01T14:00:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/whSAgISrGME/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A Curious George episode from a trusted channel about rockets and space, a calm, gentle preschool show that teaches science and technology. Its description is mostly boilerplate store and streaming links, not a sales pitch, and nothing in it is frightening or inappropriate.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:21Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "_gyiQ5wxNAQ",
+      "title": "Letter U | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel_id": "UCVcQH8A634mauPrGbWs7QlQ",
+      "channel_title": "Jack Hartmann Kids Music Channel",
+      "duration_seconds": 287,
+      "published_at": "2026-12-01T00:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/_gyiQ5wxNAQ/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, clearly narrated phonics song from a trusted channel teaching the letter U, its long and short vowel sounds, and handwriting. It has no banned content and no product-focused pitch, and the handwriting practice fits the art priority.",
+      "educational_score": 8,
+      "topics": [
+        "reading",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:23Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "IagxIpCvMl4",
+      "title": "What Is A Space Station? | SPACE STATION | Dr Binocs Show | Peekaboo Kidz",
+      "channel_id": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channel_title": "Peekaboo Kidz",
+      "duration_seconds": 378,
+      "published_at": "2020-09-15T12:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/IagxIpCvMl4/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "Dr Binocs explains what a space station is in a kid-friendly, educational format from a channel the parent trusts, with no banned content evident. The description is standard channel boilerplate and the video appears to be a learning episode about space, a priority topic.",
+      "educational_score": 7,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:25Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "goK0TGXDfiA",
+      "title": "Iron Man and his Awesome Friends Christmas and Hanukkah Full Episode 🎅🕎 | Disney Jr. ​",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 1446,
+      "published_at": "2026-12-01T12:45:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/goK0TGXDfiA/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A Disney Jr. full episode of Iron Man and his Awesome Friends, a superhero cartoon in the same vein as the parent's approved shows, with mild cartoon villain mischief and no gore or grown-up themes. It is entertainment with little learning value, but the channel was picked for fun, so it is approved.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:27Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "VbBBtWPDIpU",
+      "title": "The Smurf In The Stone 🗡️• Smurfs • Halloween 🎃 Episodes for Kids",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 7638,
+      "published_at": "2024-10-17T13:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/VbBBtWPDIpU/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "Official Smurfs channel, a fun-channel pick, showing a classic Smurfs episode with mild cartoon villain antics from Gargamel, which the parent allows. The Halloween title suggests some spooky theme, but the description describes a peaceful village cartoon with no gore or frightening material, so it is approved as fun entertainment with little learning value.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:28Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "dozsaCvtbDY",
+      "title": "George's New Wriggly Worm Friend🪱 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+      "channel_id": "UCu7IDy0y-ZA0qaG51wrQY6w",
+      "channel_title": "Curious George Official",
+      "duration_seconds": 5796,
+      "published_at": "2026-12-01T15:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/dozsaCvtbDY/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A trusted-channel Curious George episode about a worm race and a pet worm, a gentle show that teaches simple science, engineering, and math concepts with calm narration and no banned content. The description is mostly show boilerplate, not a sales pitch.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "math",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:30Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "7jCBRVW3q6k",
+      "title": "Letter U (UFLI) | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel_id": "UCVcQH8A634mauPrGbWs7QlQ",
+      "channel_title": "Jack Hartmann Kids Music Channel",
+      "duration_seconds": 287,
+      "published_at": "2026-12-01T00:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/7jCBRVW3q6k/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, educational alphabet song from a trusted channel that teaches the letter U, its long and short vowel sounds, and handwriting, which fits the parent's reading priority. Handwriting practice is a light art-adjacent element, and nothing in the description suggests frantic editing, shouting, or commercial pitching.",
+      "educational_score": 8,
+      "topics": [
+        "reading",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:32Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "BXDp4V3R3DE",
+      "title": "What If You Went To Space Without A Spacesuit? | Space Video | The Dr Binocs Show | Peekaboo Kidz",
+      "channel_id": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channel_title": "Peekaboo Kidz",
+      "duration_seconds": 322,
+      "published_at": "2021-12-28T12:30:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/BXDp4V3R3DE/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm educational kids' video from a trusted channel explaining what happens to the body in space without a spacesuit, matching the parent's space and science interests. No banned content or hard-sell product focus is evident from the details provided.",
+      "educational_score": 8,
+      "topics": [
+        "space",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:34Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "U_5-PCHbpaM",
+      "title": "A Smurfy Spooky Special 🎃 • The Smurfs 3D • Halloween Cartoons for Kids",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 4610,
+      "published_at": "2024-10-15T12:00:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/U_5-PCHbpaM/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A fun-channel compilation of Smurfs cartoon episodes with Halloween-themed mischief, villain Gargamel and cartoon action within the parent's named cartoon allowance, marked made for kids. Little educational value, but it is good-quality entertainment with nothing frightening or gory in the description.",
+      "educational_score": 3,
+      "topics": [
+        "animation"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:35Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "Y6gxoYKFNQU",
+      "title": "Baby Smurf is here! • Smurfs • Cartoons for Kids @TheSmurfsEnglish",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 7762,
+      "published_at": "2024-10-10T12:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/Y6gxoYKFNQU/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "An official Smurfs channel compilation of the classic cartoon, which the parent has named as fine, with mild cartoon adventure and Gargamel's schemes. It is a fun channel, so low educational value is acceptable, and the description is only ordinary channel boilerplate.",
+      "educational_score": 3,
+      "topics": [
+        "animation"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:37Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "YkzEwztYspU",
+      "title": "The Red Halloween 🎃 • Smurfs • Cartoons for Kids • Scary Episodes @TheSmurfsEnglish",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 3820,
+      "published_at": "2024-10-08T12:00:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/YkzEwztYspU/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a Smurfs cartoon episode from the parent's named shows, about Gargamel's mischief and a Halloween party with gentle cartoon adventure and no gore or frightening content. The title's 'scary' wording is cartoon-style, so it fits the parent's allowance for cartoon action, though it is entertainment with little learning.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:39Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "o9gUv-kkpLI",
+      "title": "Breaking Gargamel's Spooky Curse @TheSmurfsEnglish",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 7631,
+      "published_at": "2024-10-03T12:01:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/o9gUv-kkpLI/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "Official Smurfs channel the parent picked for fun; a 2-hour cartoon episode about the Smurfs outwitting Gargamel, with cartoon villainy and mild slapstick the parent allows for this show. Little learning value, but it is good-quality entertainment with no banned content, and the description is just standard channel boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "animation"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:41Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "iuxKlYg0-SE",
+      "title": "A Magical New Smurf @TheSmurfsEnglish",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 3819,
+      "published_at": "2024-10-01T12:00:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/iuxKlYg0-SE/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "Official Smurfs channel episode, a long cartoon with gentle adventure and villain Gargamel whose schemes match the parent's approved cartoon-action allowance; no visible violence, gore, or banned content, though it offers little learning value, which is acceptable for a fun channel.",
+      "educational_score": 3,
+      "topics": [
+        "animation"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:42Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "u2UDa-cXn5g",
+      "title": "Meet a Real NASA Astronaut! | KidVision Space Adventures | Virtual Field Trip",
+      "channel_id": "UCyhPKRdzGskJekibUnJiZyQ",
+      "channel_title": "South Florida PBS",
+      "duration_seconds": 360,
+      "published_at": "2026-03-01T19:36:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/u2UDa-cXn5g/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A PBS Kids-style virtual field trip meeting a real NASA astronaut to explain orbits, zero gravity, spacewalks, and temperature, with a simple craft activity; it is clearly educational, calm, and not a product pitch. Found by search from an unvetted channel, but the content is wholesome and suited to a 6-year-old interested in space.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:44Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "9wV8yw7iV8w",
+      "title": "If I Were an Astronaut (Dream Big!)",
+      "channel_id": "UCpotjVqWv3KfGHjWztjPKgg",
+      "channel_title": "Story Time From Space",
+      "duration_seconds": 460,
+      "published_at": "2020-02-19T02:41:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/9wV8yw7iV8w/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm picture-book style read-aloud about being an astronaut and the International Space Station, read by a real astronaut, fitting the parent's love of space and wanted science and reading topics. Found by search from an unvetted channel, but the description shows no scary, gory, or commercial content, so it is approved with a modest educational score.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:47Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "wleXec1xAsk",
+      "title": "Blippi's Out Of This World Space Trip 🚀 STEM Learning | Kids TV Show | Educational Videos for Kids",
+      "channel_id": "UC1VCt1ecU8In4va9F27ElbQ",
+      "channel_title": "Blippi World",
+      "duration_seconds": 1110,
+      "published_at": "2025-01-12T11:01:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/wleXec1xAsk/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A Blippi STEM video about a NASA space center visit, learning about space missions, spacecraft, space rocks and astronaut food, which fits the parent's space and science interests. It is calm, child-appropriate, and from a found-by-search channel, but the description is heavy with shop and link boilerplate; the educational content still clearly leads, so it is approved with a moderate score.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:50Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "AJ1UD6xw8cI",
+      "title": "स्पेस स्टेशन | What Is A Space Station In Hindi | How Astronauts Live In Space? | Binocs Ki Duniya",
+      "channel_id": "UCGdnxe0jXfxnqaKXMOtuJyA",
+      "channel_title": "Binocs Ki Duniya",
+      "duration_seconds": 377,
+      "published_at": "2023-08-23T12:30:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/AJ1UD6xw8cI/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A 6-minute Hindi kids video explaining what a space station is and how astronauts eat, sleep and live in space, which fits the parent's science priority. Found by search from an unvetted channel, but nothing in the metadata suggests gore, shouting, banned content, or a product pitch; the metadata is thin, so this is a modest approval.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:51Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "-2X_FC3e9-c",
+      "title": "Space Exploration | KS1/KS2 History and Science | STEM and Beyond",
+      "channel_id": "UC8y45o8FIiF6ocxtHcl821g",
+      "channel_title": "Explore Planet English",
+      "duration_seconds": 252,
+      "published_at": "2024-04-01T12:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/-2X_FC3e9-c/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, narrated, educational explainer on space exploration history covering Sputnik, Apollo 11, and the planets, with no violence, scary content, or heavy ads. Found by search from an unvetted channel, but the content is clearly instructional and suits a 6-year-old's interest in space.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "space",
+        "history"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:53Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "SS0S2bTo5QU",
+      "title": "Space Travel for Kids 🚀 | How Astronauts Explore Space | Rockets, Zero Gravity & Orbit the Owl",
+      "channel_id": "UCuk5yWP5MEEMk8sCC_z93lw",
+      "channel_title": "Happy Explorers Kids",
+      "duration_seconds": 462,
+      "published_at": "2026-01-28T14:23:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/SS0S2bTo5QU/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A kid-friendly space video from an unvetted search result that explains rockets, space suits, zero gravity and the ISS calmly, with no banned content, scary material, or product pitch. The description is heavy on tags and keyword stuffing, so it is only a modest pass, but the content appears to be genuine space education.",
+      "educational_score": 7,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:55Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "xJNQmHDTVSk",
+      "title": "Astronauts | All About Astronauts for Kids | Learn About Astronauts for Children | Space Exploration",
+      "channel_id": "UChf8N851gx8IKW4TZYhSfQg",
+      "channel_title": "World Trends",
+      "duration_seconds": 391,
+      "published_at": "2025-01-04T12:31:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/xJNQmHDTVSk/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "learning",
+      "reason": "An educational YouTube search find on astronauts, the ISS, training, and daily life in space, matching the parent's science priority and space interest. The channel is unvetted and the description is generic, with no transcript to confirm calm narration, but nothing in the details suggests frightening content, banned topics, or a sales pitch.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "space"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:57Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "8dHwQq0GrAA",
+      "title": "To the Moon and Back: The Journey of Artemis I",
+      "channel_id": "UC9SM7V7J1pAhPabOUST01fw",
+      "channel_title": "Learn With NASA",
+      "duration_seconds": 368,
+      "published_at": "2022-12-09T16:10:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/8dHwQq0GrAA/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "learning",
+      "reason": "A calm NASA educational video explaining the parts and functions of the Artemis I rocket and Orion spacecraft, matching the child's interest in space and how machines work. It is found by search from an unvetted channel, but the description shows no banned content, no sales pitch, and the only links are standard social and resource boilerplate.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "how machines work"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:58:59Z",
+      "last_shown": "2026-12-02",
+      "shown_count": 1
+    },
+    {
+      "id": "n5UfzHxIeRw",
+      "title": "Let's Go to Space! | KidVision Space Adventures",
+      "channel_id": "UCyhPKRdzGskJekibUnJiZyQ",
+      "channel_title": "South Florida PBS",
+      "duration_seconds": 299,
+      "published_at": "2026-02-18T15:08:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/n5UfzHxIeRw/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A PBS Kids-style educational video from a channel the parent has not vetted, covering rockets, astronauts, gravity, and space exploration at a Kennedy Space Center visit, with calm narration and no banned content or hard-sell advertising. Topics are listed as science since space is a science subject; the description's links are routine boilerplate.",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-02T06:59:00Z",
+      "last_shown": "2026-12-02",
       "shown_count": 1
     }
   ]
