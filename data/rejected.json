@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:59:01Z",
+  "updated": "2026-12-03T11:40:44Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -32136,6 +32136,166 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-02T06:58:49Z"
+    },
+    {
+      "id": "FrYEI_fNRo4",
+      "title": "🟣 THE LITTLE POLKA DOT - Read Aloud with the Author | Brightly Storytime",
+      "channel_id": "UCvQagFNHMrGgQpYunk4rHXg",
+      "channel_title": "Brightly Storytime",
+      "duration_seconds": 117,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-03T11:39:41Z"
+    },
+    {
+      "id": "3b8xB1uOEcE",
+      "title": "Bluey's Balloon Highlights from 100th Macy's Parade 2026 💙 🎄 | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 102,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-03T11:39:41Z"
+    },
+    {
+      "id": "gwK3_fr2JNk",
+      "title": "\"This'll Do the Trick\" Song from Mickey Mouse Clubhouse+! 🎵💙 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 65,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-03T11:39:41Z"
+    },
+    {
+      "id": "-g_2Olfl720",
+      "title": "AD | Playing a Princess Inspired Hide and Seek! | Disney Princess | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 81,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.4 min; the minimum is 3 min.",
+      "screened_at": "2026-12-03T11:39:41Z"
+    },
+    {
+      "id": "ZaznpWbrpy4",
+      "title": "DIY No-Bake Puppy Pops! 🐶🍭 Doozie's Doghouse | Netflix Jr",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 125,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-03T11:39:41Z"
+    },
+    {
+      "id": "jhjiUDFuVcU",
+      "title": "Dinosaur Facts and Myths for Kids | Baba Blast: Dinosaur Fact or Fake?",
+      "channel_id": "UC6X4scOCUwpKFZUsCwv4mfw",
+      "channel_title": "Baba Blast! Animal & Dinosaur Videos for Kids",
+      "duration_seconds": 301,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-03T11:39:41Z"
+    },
+    {
+      "id": "gKJCh5T3khA",
+      "title": "20 Minutes of DINOSAUR FACTS! Test Your Prehistoric Knowledge! | JURASSIC WORLD",
+      "channel_id": "UCUwl2SRoZWtUSGOUX86sB9A",
+      "channel_title": "Jurassic World Kids",
+      "duration_seconds": 1176,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search and the description is mostly franchise and promotional boilerplate for a movie brand with no transcript to confirm the content is calm, clearly narrated dinosaur facts. Given the uncertainty and the sales-oriented framing, it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-03T11:40:23Z"
+    },
+    {
+      "id": "akl_WODJPck",
+      "title": "Mosasaurs Facts for Kids | All about the Mosasaurs!",
+      "channel_id": "UCQWs0-tkvCavRc1L5d2_IDw",
+      "channel_title": "Rexy Rhymes",
+      "duration_seconds": 275,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search and the description is mostly hype and channel boilerplate with little detail on what the video actually teaches; the content looks like a prehistoric-animal facts video, but with no transcript or clear narration evidence I cannot confirm it is calm, substantive, and free of frantic or sensational editing, so I reject it.",
+      "educational_score": 5,
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-03T11:40:30Z"
+    },
+    {
+      "id": "u-f4eYAXLlE",
+      "title": "DINOSAURS FOR KIDS | Dinosaur Name | Dinosaur Facts for Kids and Toddlers | English Vocabulary",
+      "channel_id": "UCD3bwepnHLJLhfXnnlV7wqw",
+      "channel_title": "Happy Toddler Learning with Miss Kaye",
+      "duration_seconds": 364,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by YouTube search from an unvetted channel; the description is thin and the tags mix in unrelated fruit-puzzle and speech-therapy terms, so the content is unclear. It is a short vocabulary video about dinosaur names with some incidental learning, but the uncertainty about what it actually contains means it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "dinosaurs",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-03T11:40:33Z"
+    },
+    {
+      "id": "rLfjB2TKvYY",
+      "title": "7 FUN FACTS ABOUT DINOSAURS! DINOSAUR FACTS FOR KIDS! Learning Colors! Raptor! T Rex! Sock Puppet!",
+      "channel_id": "UCyusGvNShpzjDNabFtEzfFw",
+      "channel_title": "Facts For Kids",
+      "duration_seconds": 733,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A 12-minute, kid-marked video of dinosaur fun facts delivered by a sock puppet, found through search from an unvetted channel. Dinosaurs and facts fit the parent's interests and the content looks calm and kid-friendly, but the description is generic filler and the educational depth is thin, so the score is modest.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-03T11:40:34Z"
+    },
+    {
+      "id": "L3W4MVx2UUI",
+      "title": "Every Dinosaur Explained in 15 Minutes",
+      "channel_id": "UCexls3bdo5ZVsspaVG6_Izg",
+      "channel_title": "Wildlife Professor",
+      "duration_seconds": 879,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Dinosaur overview from an unvetted search-found channel with a generic description and no transcript, so the content and narration style cannot be confirmed as calm or accurate; the parent's threshold is 7 and this is too thin to approve, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-03T11:40:41Z"
     }
   ]
 }
