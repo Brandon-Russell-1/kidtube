@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:40:44Z",
+  "updated": "2026-12-04T18:03:03Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -32296,6 +32296,432 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-03T11:40:41Z"
+    },
+    {
+      "id": "QNd63U3_GRA",
+      "title": "Spidey and The Avengers: Halloween Team-Up Full Episode! 🕷️💪 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 1554,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-04T18:00:32Z"
+    },
+    {
+      "id": "N8UZ1OtYQew",
+      "title": "Flying Hen Rescue! | PAW Patrol",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 721,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-04T18:00:32Z"
+    },
+    {
+      "id": "psQhnDWmiyE",
+      "title": "When Will Winter Begin?",
+      "channel_id": "UCfPyVJEBD7Di1YYjTdS2v8g",
+      "channel_title": "Homeschool Pop",
+      "duration_seconds": 177,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 3.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "frWjo8Vx-fM",
+      "title": "Making a Christmas Heeler House Cake! 🎄 💙 🍰 | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 120,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "n8-qBdL6kJo",
+      "title": "\"Peace and Joy\" Song From Sofia the First: Royal Magic! ☺️🎶 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 133,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "EgQgxwINMl0",
+      "title": "\"Iron Friends, It's Christmas\" Song from Iron Man and his Awesome Friends! 🎄🎶 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 58,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "dKp0dtPoRWw",
+      "title": "To Fitness and Beyond | Pixar Popcorn S1 E1 | Full Episode | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 101,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "ahm57n8OMR0",
+      "title": "The Avengers' Dinosaur Chase 🦖 | Marvel’s Doctor Doom vs. The Avengers | @MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 135,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "xwrkPgfkwj0",
+      "title": "Sea Animals For Kids | Soso Goes On A Submarine to Explore Some Sea Animals!",
+      "channel_id": "UCa-DzW9nwHzIyjAM15RPSkA",
+      "channel_title": "Fun Time With Soso",
+      "duration_seconds": 275,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "DqsM4uod4yM",
+      "title": "Kids Learn | Sea Animals with toys & real ocean animals | Ocean Animals Names & home Learn Preschool",
+      "channel_id": "UCQD4PlTHnXDjE3v-qInxiSQ",
+      "channel_title": "EPIC GIANT KIDS SONGS ",
+      "duration_seconds": 621,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-04T18:01:32Z"
+    },
+    {
+      "id": "UfKfb1kcoE8",
+      "title": "Salem Witch Trials | Learn some history of Massachusetts Bay Colony in 1692",
+      "channel_id": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channel_title": "Learn Bright",
+      "duration_seconds": 243,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The channel is trusted and the video is calm and educational, but its subject is the Salem witch trials, which involve accusations, fear, and executions that the description does not show being handled gently for a 6-year-old. Because it is unclear how frightening the content gets, I rejected it.",
+      "educational_score": 6,
+      "topics": [
+        "history",
+        "social studies"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:29Z"
+    },
+    {
+      "id": "_rEgc-WZOSM",
+      "title": "100 Ocean Animals for Kids | Learn the Different Creatures under the Sea",
+      "channel_id": "UCi58_aTn9ZlgOb7j1zAYNug",
+      "channel_title": "Little Explorers Club",
+      "duration_seconds": 850,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The video is an unvetted search find about ocean animals that appears educational, but the description is thin and generic with no detail on narration quality or how the 100 creatures are presented, and it is a long compilation with sound effects and an emoji-heavy, hook-style presentation. Under the stricter standard for unvetted channels, the information is too thin to confirm it is calm and substantive, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:34Z"
+    },
+    {
+      "id": "FqIjHUvFzDA",
+      "title": "Ocean Creatures Fun Facts! Learn with Toy Animals for Kids 🐠",
+      "channel_id": "UCwlSCPl0s37ztpYZH6E6qrA",
+      "channel_title": "Megan's World",
+      "duration_seconds": 260,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: Found by search from an unvetted channel, this video is about ocean animals with toy figures and short fun facts, with no banned content or frightening material. It leans toward toy play and light learning rather than a strong science lesson, so it scores moderately and is approved as an acceptable animal video with toy play.",
+      "educational_score": 6,
+      "topics": [
+        "animals",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:36Z"
+    },
+    {
+      "id": "gc0XkB_jH0k",
+      "title": "Learn Sea Animal Names - Ocean Animal Videos - Sea Animal Puzzle for Kids",
+      "channel_id": "UCRaC_9WVNkT7D4XJrK713Mw",
+      "channel_title": "Kiddos World TV",
+      "duration_seconds": 860,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search, and the description is thin: it describes a puzzle-matching game with a bonus pile of clips, with no clear narration or calm presentation to judge. Animals is a parent-wanted topic, but the video's educational substance can't be confirmed, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:37Z"
+    },
+    {
+      "id": "Po0bvHkWjBY",
+      "title": "Meet the Amazing Ocean Animals | Let's Build an Underwater Diorama!",
+      "channel_id": "UCLxcIE3QQjJNkNbmYz1Rdcg",
+      "channel_title": "Tudor Totz - Learning Videos for Kids!",
+      "duration_seconds": 802,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel; the video is a toy-based diorama build with heavy product linking and a commission-earned Amazon shop, making it closer to a product showcase than real animal teaching. Educational value is modest (a chapter list of sea animals), so it falls below the approval bar.",
+      "educational_score": 4,
+      "topics": [
+        "animals",
+        "art",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:38Z"
+    },
+    {
+      "id": "LCVl6umyIz0",
+      "title": "Meet marine animals-Learn Sea animals names and build a huge ocean diorama for preschool",
+      "channel_id": "UCbvl5Wx9xhpHBWeSWBESXQA",
+      "channel_title": "Fairy Pen for kids",
+      "duration_seconds": 735,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Unvetted channel found by search with a thin description; the title suggests a learning video about sea animals and diorama building, but the description is minimal and the content cannot be confirmed as calm, clearly narrated, or free of a product or hook-driven format, so it is rejected under the uncertainty rule.",
+      "educational_score": 5,
+      "topics": [
+        "animals",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:40Z"
+    },
+    {
+      "id": "nj93ajFfYjU",
+      "title": "Blippi Ocean Animals Song! | Kids Songs & Nursery Rhymes | Educational Videos for Toddlers",
+      "channel_id": "UC-cqh4Vn_MtV_wbuK2PtS4Q",
+      "channel_title": "Blippi Songs",
+      "duration_seconds": 257,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by open YouTube search from an unvetted channel; it is a generic toddler nursery-rhyme song video with a loud, sales-style description, thin substance, and no sign of the calm narration the parent prefers. It is also aimed at much younger children, so I can't confirm it is worth this 6-year-old's time.",
+      "educational_score": 4,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:41Z"
+    },
+    {
+      "id": "pt2BTSjniGU",
+      "title": "Biggest Sea Creatures Adventure in Mud 🦈 🐬 Wild Shark Blue Whale Friendly Dolphin Ocean Animals",
+      "channel_id": "UCodCRlnplH-hrGK7D-Emu9A",
+      "channel_title": "Dino Island Park",
+      "duration_seconds": 504,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel; the title, tags and description describe toy animals being stuck in mud and cleaned with a generic, keyword-stuffed listing and little real teaching content. It offers only shallow animal-cleaning fun with no clear narration or learning substance, so it is rejected under the strict standard for unvetted search results.",
+      "educational_score": 3,
+      "topics": [
+        "animals",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:43Z"
+    },
+    {
+      "id": "bblEHsCkCLo",
+      "title": "Educational Sea Animals for Kids|Ocean Animals in the House | Soren & Nikan's Magical Bath Adventure",
+      "channel_id": "UCj_g3TZCVGxe9ulchIh5wYw",
+      "channel_title": "Atrin and Soren with Nikan",
+      "duration_seconds": 375,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by open search from an unvetted channel; it is a pretend-play story about sea animal toys coming to life in a flooding house, with little real teaching despite the 'educational' title. Its low educational value and keyword-stuffed tags make it a poor fit, so it is rejected.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:48Z"
+    },
+    {
+      "id": "3NxAVFWoCL8",
+      "title": "Sea Animals Song 🌊 Ten Little Ocean Animals🦈🐬 Learn Colors, Numbers & Fun Animal Sounds for Toddlers",
+      "channel_id": "UCxRACbuEb7wutAAiPJ4ikHg",
+      "channel_title": "Greensands Edu",
+      "duration_seconds": 1151,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A counting song about sea animals aimed at toddlers, found through an unvetted search; it is mainly a basic counting song with little real learning for a 6-year-old, and the description is heavy on generic keyword and subscribe boilerplate, so it is rejected as too thin to be worth his time.",
+      "educational_score": 4,
+      "topics": [
+        "animals",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:51Z"
+    },
+    {
+      "id": "j_mFxmzFs20",
+      "title": "50 Sea Animals for Kids | Learn Sea Animals Names | Types of Sea Animals",
+      "channel_id": "UCOX-sGSV5Rhzd8l3CYxrqnA",
+      "channel_title": "abc Learning Lane",
+      "duration_seconds": 742,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm, made-for-kids flashcard-style video naming 50 sea animals, with no violence, scary content, or banned topics; it is found by search from an unvetted channel and is generic and keyword-heavy, so its learning value is modest, but it is mainly about animals, a parent-wanted topic. Approved for animals at a moderate educational score.",
+      "educational_score": 6,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:53Z"
+    },
+    {
+      "id": "xso8TU1TUNU",
+      "title": "Ocean Animals Collection In the pool! Learn Names Sharks, Fish, and more for kids",
+      "channel_id": "UCflzSlsTHu_ChzC39SlUEmQ",
+      "channel_title": "Jeremy Does",
+      "duration_seconds": 260,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm, kid-friendly pool play video naming ocean animals such as sharks, octopus, and starfish, with no banned content or obvious advertising. It is a found-by-search channel, so I scored it modestly for incidental learning rather than clear teaching.",
+      "educational_score": 6,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:54Z"
+    },
+    {
+      "id": "yyCJonodn5w",
+      "title": "Sea Animals | Learn sea animals names in English | Kids vocabulary | English Educational Video",
+      "channel_id": "UCR4ptcF922rTrd_KI0MHtzw",
+      "channel_title": "Shining Brains",
+      "duration_seconds": 375,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a vocabulary flashcard-style video from an unvetted YouTube search result, with a list of sea animal names and sounds that offers little beyond naming and some incidental learning. It is also heavy with keyword-stuffed tags and promotional links, so it does not clearly meet the bar of a 7 or higher for an unvetted channel.",
+      "educational_score": 4,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:55Z"
+    },
+    {
+      "id": "dVYdIKJri70",
+      "title": "Animals Under the Sea - Book Version - Whale, Lobster, Octopus & More - The Kids' Picture Show",
+      "channel_id": "UCERmUv0brIpW1JEBbEtNGdw",
+      "channel_title": "The Kids' Picture Show",
+      "duration_seconds": 300,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found through open YouTube search from an unvetted channel, and the description is dominated by book and merchandise sales links, making it a product-driven promotion. The content is a static picture-book style list of sea animals with little substance to show it teaches much beyond naming creatures, so it does not clearly meet the bar for a 7 or higher.",
+      "educational_score": 4,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:57Z"
+    },
+    {
+      "id": "hLACi8IvuKE",
+      "title": "100 Ocean and Sea Animals | Learn Animal Names | Ocean Vocabulary",
+      "channel_id": "UCi58_aTn9ZlgOb7j1zAYNug",
+      "channel_title": "Little Explorers Club",
+      "duration_seconds": 1111,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a vocabulary video about sea animals with names repeated, which teaches a little, but it comes from an unvetted YouTube search result and the channel name conflicts with the 'Little Steps Big Minds Learning' sign-off in the description. With no transcript and only generic detail, I can't confirm the content is calm and substantive enough to meet the parent's standard.",
+      "educational_score": 6,
+      "topics": [
+        "animals",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:02:59Z"
+    },
+    {
+      "id": "XQ6Ho8SEEs8",
+      "title": "River Play: Learn Sea Animal Names for Kids | Fun Water Toy Adventure",
+      "channel_id": "UCwlSCPl0s37ztpYZH6E6qrA",
+      "channel_title": "Megan's World",
+      "duration_seconds": 286,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel; the title and tags centre on water toy play with little substance beyond naming sea animals, so it reads as a toy-play showcase rather than a clear teaching video. Without a transcript or real detail on narration or content, there is too little to confirm it is calm and educational, so it is rejected.",
+      "educational_score": 4,
+      "topics": [
+        "animals",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:03:01Z"
+    },
+    {
+      "id": "-tIMVG7izk0",
+      "title": "New Meet Sea Animals video- Learn Marine animals names and build ocean Diprama-Preschool  education",
+      "channel_id": "UCbvl5Wx9xhpHBWeSWBESXQA",
+      "channel_title": "Fairy Pen for kids",
+      "duration_seconds": 750,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search with an empty description, no tags, and no transcript, so there is too little information to confirm its content or quality. The title suggests a marine animal learning video, but I cannot verify it is calm, clearly narrated, and free of frantic editing or ads.",
+      "educational_score": 5,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-04T18:03:02Z"
     }
   ]
 }

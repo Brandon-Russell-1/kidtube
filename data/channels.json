@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:40:44Z",
+  "updated": "2026-12-04T18:03:03Z",
   "channels": {
     "UC0iBxbTB-vIfoSOp6th5l_w": {
       "title": "Miss Linky",
@@ -795,6 +795,16 @@
       "title": "KidsKonnect",
       "icon": "https://yt3.ggpht.com/ytc/AIdro_kNBxisvEGaH5pbtAYBk_u0lJ3dJT1tthYgEV0ATdksNw=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-03"
+    },
+    "UCFU1IubzLAHnoPA8uRt-SMA": {
+      "title": "Kiddopedia",
+      "icon": "https://yt3.ggpht.com/ytc/AIdro_l1hRZ09Yv-mgWphyvhD_A1u93djeG8BCwUil2oKtY6e1I=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-04"
+    },
+    "UCTl91e4cxOjpphrLuNXVQ2A": {
+      "title": "Lingokids Official Channel",
+      "icon": "https://yt3.ggpht.com/P59kYLMSudXKQO9eysKsPjVhNWXt7OadxTZFSjvpwTHkDgAi3d1lVKOtsnENKcqw1dGpmRAeMA=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-04"
     }
   }
 }
