@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:03:03Z",
+  "updated": "2026-12-05T18:02:49Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -32722,6 +32722,112 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-04T18:03:02Z"
+    },
+    {
+      "id": "6y2NbtAU1Tw",
+      "title": "RoboGobo Season 2 Holiday Songs Compilation! 🎄🎃🦃 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 171,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-05T18:01:46Z"
+    },
+    {
+      "id": "Us1Xi0Szj6k",
+      "title": "Mando and Grogu Get a Surprise Party! 😲🎉 | LEGO Star Wars: The Mandalorian",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 110,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.8 min; the minimum is 3 min.",
+      "screened_at": "2026-12-05T18:01:46Z"
+    },
+    {
+      "id": "t5o64qkislU",
+      "title": "Star Turns the \"Tunnel of Love\" Into a Thrill Ride! 🤩💕 | Chibi Tiny Tales | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 71,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-05T18:01:46Z"
+    },
+    {
+      "id": "-10MRJ1O6mM",
+      "title": "LEGO Star Wars: Jedi & Sith Team-Up Against Darth Dev! 😇😈 | Rebuild the Galaxy",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 201,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a short promotional clip for a Disney+ LEGO Star Wars series with a sales link and no clear educational content. Although it is a fun-channel video, it is mainly a promotion for a streaming service and the description gives too little substance to confirm it is safe and calm for a 6-year-old.",
+      "educational_score": 2,
+      "topics": [
+        "animation",
+        "superhero"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-05T18:02:03Z"
+    },
+    {
+      "id": "fFAROzbfOhk",
+      "title": "Bumblebee's DANGEROUS Power Surge! | S02 | E10 | Transformers: CYBERWORLD",
+      "channel_id": "UCx7b66RpQRLuOXvItxy0Wxg",
+      "channel_title": "TRANSFORMERS HQ",
+      "duration_seconds": 2717,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Transformers Cyberworld episode about a dangerous power surge and game-like extreme challenges, which is action-heavy with no real learning value, and it sits in a tags list that is mostly SEO padding rather than a clear kids' show. Because it is found on a fun channel but the content is a loosely identified action episode with unverified cartoon fit, I am rejecting it for safety and lack of substance.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-05T18:02:15Z"
+    },
+    {
+      "id": "M6GH85FVFFs",
+      "title": "Holiday Games with Elf on a Shelf: Scout Elf Squad! 🎁🎄 Netflix Playground",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 498,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a promotion for a Netflix Playground game, and its main subject is playing a mobile game, which falls under the banned gaming topic. It also has little educational substance beyond holiday play.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-05T18:02:38Z"
+    },
+    {
+      "id": "Nptzw5ToBlk",
+      "title": "Seasons for Kids | Seasons of the year | Different Seasons | Five Seasons | Season for Kids",
+      "channel_id": "UCE74sqOLqGbGoQgImjxzgTA",
+      "channel_title": "Kids Study Zone",
+      "duration_seconds": 704,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by open search from an unvetted channel, and the description contains factual errors (it claims five seasons including a rainy season) with no transcript or other detail to confirm its quality. Given the stricter standard for search-found videos, it is rejected as too thin to verify.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-05T18:02:47Z"
     }
   ]
 }
