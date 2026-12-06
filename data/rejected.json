@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:02:49Z",
+  "updated": "2026-12-06T17:55:16Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -32828,6 +32828,95 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-05T18:02:47Z"
+    },
+    {
+      "id": "3bPChosBrAs",
+      "title": "Lightning Mcqueen Helps The King Cross the Finish Line 🥹🏁 | Pixar Cars | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 123,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-06T17:54:26Z"
+    },
+    {
+      "id": "g-UGodLeeN4",
+      "title": "Darth Vader vs. Ahsoka Tano: Awesome Lightsaber Duel ⚔️ | Star Wars Rebels",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 95,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.6 min; the minimum is 3 min.",
+      "screened_at": "2026-12-06T17:54:26Z"
+    },
+    {
+      "id": "ZI9-IopAdYY",
+      "title": "Darth Maul’s Coolest Lightsaber Fights! 🔴⚔️ | Star Wars: The Clone Wars",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 130,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-06T17:54:26Z"
+    },
+    {
+      "id": "2c9kaKcyvEc",
+      "title": "The Ninja Turtles' STRONGEST Moments for 60 Minutes 💪 | TMNT (2012) | TMNT",
+      "channel_id": "UCTsgmnXbWotzbR36vU0YPrA",
+      "channel_title": "Teenage Mutant Ninja Turtles",
+      "duration_seconds": 3758,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a 60-minute compilation of fight scenes from TMNT (2012), a show the parent did not name, and the guidance favors calm videos over frantic editing and constant sound effects. Given the uncertainty about this action-heavy content, it is rejected.",
+      "educational_score": 2,
+      "topics": [
+        "cartoon action"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-06T17:54:46Z"
+    },
+    {
+      "id": "tXbIG2hs4Pk",
+      "title": "Zoey Becomes a Detective! 🕵️‍♀️🔎 | ZOMBIES: The Re-Animated Series Season 2 | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 214,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a clip from ZOMBIES: The Re-Animated Series, a show not on the parent's list, with a description mentioning a carnivorous plant monster and a horrifying mega-cricket and heavy promotion of a concert tour and streaming service. It is entertainment with little learning value, and the parent's rules call for rejecting doubtful content.",
+      "educational_score": 3,
+      "topics": [
+        "animated series",
+        "detectives"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-06T17:54:48Z"
+    },
+    {
+      "id": "AUvmnAo203Y",
+      "title": "Human Body Parts Puzzle For Kids | Learn Every Layer Inside Human Body | Internal Organs For Toddler",
+      "channel_id": "UClqyG0R--AbtjnELW1oBz4A",
+      "channel_title": "Preschool Genius - Educational Videos For Kids",
+      "duration_seconds": 481,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel; the description is keyword-stuffed and the timestamps suggest a mix of skeleton, organs, muscles, skin and a 'Putting Clothes' segment, with no clear sign of calm narration or substantive teaching. Too thin to confirm it is well-made, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-06T17:55:14Z"
     }
   ]
 }
