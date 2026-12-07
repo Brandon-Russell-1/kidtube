@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:55:16Z",
+  "updated": "2026-12-07T22:55:23Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -32917,6 +32917,197 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-06T17:55:14Z"
+    },
+    {
+      "id": "ZpsRa-QgjnU",
+      "title": "LEGO Frozen: Operation Puffins | Full Special | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 971,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-07T22:53:54Z"
+    },
+    {
+      "id": "vofdoF9eTak",
+      "title": "The Antilles Extraction | Star Wars Rebels S3 E4 | Full Episode | @StarWarsKids",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 1329,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-07T22:53:54Z"
+    },
+    {
+      "id": "rIU7I3K90nA",
+      "title": "TURKEYS IN DISGUISE read aloud - A Funny Thanksgiving Kids Picture Book read along | Kindergarten",
+      "channel_id": "UCH8ZkpFzTu1Ofnns1bo583w",
+      "channel_title": "Mrs. K's Book Worm Adventures",
+      "duration_seconds": 317,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-07T22:53:54Z"
+    },
+    {
+      "id": "Z2NlQk6ZO9k",
+      "title": "I Still Call Australia Home 🇦🇺 | Bluey and @Qantas",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 91,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-07T22:54:30Z"
+    },
+    {
+      "id": "KnQEAYo0RU4",
+      "title": "\"Queen Clarabelle's Morning Song\" Song from Mickey Mouse Clubhouse+! 🐮🎶 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 81,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.4 min; the minimum is 3 min.",
+      "screened_at": "2026-12-07T22:54:30Z"
+    },
+    {
+      "id": "xjr1OP1UzZg",
+      "title": "AD | The Princess Holiday Delivery Service! 💌 | Disney Princess | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 89,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-07T22:54:30Z"
+    },
+    {
+      "id": "OCYwXWgjZ7w",
+      "title": "Rapunzel’s Spooky Night at The Snuggly Duckling! 👻🏰 | Rapunzel's Tangled Adventure | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 177,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 3.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-07T22:54:30Z"
+    },
+    {
+      "id": "JvDWswoxHss",
+      "title": "Black Panther Confronts Red Ghost 👻💥 | LEGO Marvel Avengers: Code Red | @MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 70,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-07T22:54:30Z"
+    },
+    {
+      "id": "u52BOh4ddWo",
+      "title": "Learn all the Countries of the World!",
+      "channel_id": "UCPQGOikY-8FMVrg9Wte7kRA",
+      "channel_title": "Learning Planet",
+      "duration_seconds": 316,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-07T22:54:30Z"
+    },
+    {
+      "id": "fOGiP8SlBcc",
+      "title": "The Arthur Podcast COMPILATION | Season 5! 🎉 The Snowball Mystery & More Stories! | PBS KIDS",
+      "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+      "channel_title": "PBS KIDS",
+      "duration_seconds": 4329,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 5 is below the minimum of 7. AI said: A trusted PBS KIDS compilation of gentle, narrated Arthur Podcast stories about saving money, a teacher visiting home, and a snowball mystery, with no violence, banned topics, or heavy advertising. Its educational value is modest, mostly incidental storytelling, so it scores 5, but it is approved as a fun, calm, age-appropriate show from a trusted channel.",
+      "educational_score": 5,
+      "topics": [
+        "reading",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-07T22:54:36Z"
+    },
+    {
+      "id": "AGOwyVC3IA4",
+      "title": "Country Size Comparison and Universe Size Comparison",
+      "channel_id": "UC7EFWpvc1wYuUwrtZ_BLi9A",
+      "channel_title": "KLT",
+      "duration_seconds": 493,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The title and description suggest a comparison of country and universe sizes that could be educational, but the content is unseen (no transcript) and the description is dominated by shop, membership and app promotion, leaving too little information to confirm it is calm, age-appropriate and not an advertisement.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-07T22:55:13Z"
+    },
+    {
+      "id": "wYYakyS_HOg",
+      "title": "Seven Continents of the world - Seven continents video for kids",
+      "channel_id": "UCkuJJrqFRjR_8VD_fpX7L6g",
+      "channel_title": "learning junction",
+      "duration_seconds": 241,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The video is a short, found-by-search clip from an unvetted channel about the seven continents, a plausible learning topic. However, with no transcript and only a generic description and keyword-stuffed tags, there is too little detail to confirm calm narration, appropriate content, or real educational substance, so I reject it under the uncertainty rule.",
+      "educational_score": 6,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-07T22:55:16Z"
+    },
+    {
+      "id": "5Ba2X1OTdYs",
+      "title": "Milo Learns Country Flags! 🌎 Fun Flags Song for Kids | Learn Countries & Colors",
+      "channel_id": "UCNL1ne2PUoMI_wCJDN-WwZw",
+      "channel_title": "Milo Kids TV",
+      "duration_seconds": 284,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by YouTube search from an unvetted channel, so the stricter standard applies. The video teaches flags and countries in a short song format, which is only moderate learning value, and the description is generic keyword-style text with thin substance, so I can't confirm it meets the calm, clearly narrated bar.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-07T22:55:18Z"
+    },
+    {
+      "id": "aLy7COQ0yGY",
+      "title": "FLAGS of the World for Kids - Guess Country Flags Trivia Quiz",
+      "channel_id": "UCv54XSkZdz_kyiBLwGKFOcQ",
+      "channel_title": "Happy Okapi",
+      "duration_seconds": 525,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search and is a quiz-style flag trivia video with no transcript, so the content cannot be verified beyond a title and description. Flags are only loosely related to the parent's wanted topics, and the description's heavy promotion of more videos and the hype-style ('Take our super fun Flag Quiz now!!!!') make it hard to confirm it is calm and substantive.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-07T22:55:20Z"
     }
   ]
 }
