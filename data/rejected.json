@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:55:23Z",
+  "updated": "2026-12-08T21:25:18Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -33108,6 +33108,97 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-07T22:55:20Z"
+    },
+    {
+      "id": "zOyqYla_0qY",
+      "title": "AD | Hunt for Buried Treasure with a Metal Detector Starter Kit ✨ | Nat Geo Kids",
+      "channel_id": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channel_title": "Nat Geo Kids",
+      "duration_seconds": 113,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-08T21:24:37Z"
+    },
+    {
+      "id": "s0Z6Fy3Tx2A",
+      "title": "Announcement!",
+      "channel_id": "UCBuMwlP7kHkNxdPAqtFSJTw",
+      "channel_title": "mathantics",
+      "duration_seconds": 92,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-08T21:24:37Z"
+    },
+    {
+      "id": "1Bvr2OHXhf0",
+      "title": "\"Pete's Big Birthday Dream\" Song from Mickey Mouse Clubhouse+! 🎂🎶 |  Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 91,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-08T21:24:37Z"
+    },
+    {
+      "id": "WaoF4WnbSyw",
+      "title": "Luke Skywalker Saves Mando and Grogu! 🥳 | LEGO Star Wars: The Mandalorian | @StarWarsKids",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 124,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-08T21:24:37Z"
+    },
+    {
+      "id": "IvKfnQiDwlM",
+      "title": "Marinette & Adrien Try to Move On from Their Breakup 🥲💔 | Miraculous Ladybug | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 65,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-08T21:24:37Z"
+    },
+    {
+      "id": "X4veT09-m94",
+      "title": "Math. Addition for 1st and 2nd grade.",
+      "channel_id": "UCR3GF5ws3CkrkvaCRSDzRcw",
+      "channel_title": "LUCKYTURIST",
+      "duration_seconds": 445,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A math addition flashcard video from an unvetted search channel; the title and tags fit the parent's math interest, but the description offers almost no detail about the content and the links suggest a commercial site, so the information is too thin to confirm it is calm, narrated, and worth the child's time.",
+      "educational_score": 6,
+      "topics": [
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-08T21:25:13Z"
+    },
+    {
+      "id": "GhWLgABsq9o",
+      "title": "Math Quiz Bee for Grade 1 | Quiz 1 | Quiz by brainYs",
+      "channel_id": "UCayvSVAvJJW6feCjppYw24g",
+      "channel_title": "brainYs",
+      "duration_seconds": 616,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is an unvetted YouTube search result, a 10-minute math quiz with a generic, keyword-stuffed description and no transcript to confirm its narration or pacing. A quiz format with a competitive 'challenge' framing is also not clearly calm or well-narrated, so the information is too thin to approve.",
+      "educational_score": 5,
+      "topics": [
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-08T21:25:17Z"
     }
   ]
 }

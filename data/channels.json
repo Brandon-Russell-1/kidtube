@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:55:23Z",
+  "updated": "2026-12-08T21:25:18Z",
   "channels": {
     "UC0iBxbTB-vIfoSOp6th5l_w": {
       "title": "Miss Linky",
@@ -825,6 +825,16 @@
       "title": "National Geographic",
       "icon": "https://yt3.ggpht.com/4o29ZduZnGmxuRtqNf50bJtzmUtWaeh4W4cYuEXvQBz887R75UMRboX4zbNe71EO4hGgwwnr=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-06"
+    },
+    "UCAVI_id4Mgpios4WPGKRhpw": {
+      "title": "Emily Education",
+      "icon": "https://yt3.ggpht.com/wkjUrK3-2zaP9JLJPes31jAKcCrULMfNlPRmTDPH9dgm4peOei43pNthUfz-w-krOUhgeSL5=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-08"
+    },
+    "UCVNzTZaZx7oymdqx8CtRMng": {
+      "title": "Play & Learn with Gabriel ",
+      "icon": "https://yt3.ggpht.com/TO0GcOCsOPXETF4tUyYJISwTy1hwfjH-ASLoEjDsXs2lJWXKjmEwxysaocdRJJJnTkUyPTBn=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-08"
     }
   }
 }
