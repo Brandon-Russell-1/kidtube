@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:09:41Z",
+  "updated": "2026-12-11T02:41:07Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -33486,6 +33486,120 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-10T00:09:40Z"
+    },
+    {
+      "id": "tYOXlPbKrt8",
+      "title": "Woody Gets Fixed Up ❤️‍🩹🛠️ | Pixar's Toy Story 2 | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 135,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-11T02:40:08Z"
+    },
+    {
+      "id": "frWkn_b1Edg",
+      "title": "Phineas and Ferb Controls Candace from Inside her Stomach! 😆🥪 | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 119,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-11T02:40:08Z"
+    },
+    {
+      "id": "wy2-3BxdtYY",
+      "title": "How To Draw A Shark Folding Surprise Puppet",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 446,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted art channel's calm drawing tutorial on a shark folding puppet fits the parent's art and animals interests with no frightening or crude content. The description is mostly standard channel boilerplate, not a product pitch, and it scores moderately for learning since it teaches a drawing project.",
+      "educational_score": 6,
+      "topics": [
+        "art",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-11T02:40:47Z"
+    },
+    {
+      "id": "j7CjkMtWJrw",
+      "title": "How To Draw A Dachshund",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 402,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm step-by-step drawing tutorial from a trusted channel teaching children to draw a dachshund; the description is mostly standard channel links, not an advertisement. Art is a priority-1 topic and animals priority-2, though the lesson is simple and mainly incidental learning.",
+      "educational_score": 6,
+      "topics": [
+        "art",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-11T02:40:54Z"
+    },
+    {
+      "id": "4O4hHK_uRNM",
+      "title": "How To Draw A Squishmallows Axolotl",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 343,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A step-by-step drawing lesson from a trusted channel, calm and appropriate for a child, with incidental art learning; the Squishmallows and shop links are boilerplate and it is not mainly an advertisement.",
+      "educational_score": 6,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-11T02:40:57Z"
+    },
+    {
+      "id": "rznC52oPBuY",
+      "title": "How To Draw A Cute Cat Unicorn",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 437,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm step-by-step drawing lesson for kids from a trusted channel, with only standard shop and social links in the description. It teaches basic drawing, though the lesson is simple and the score reflects that.",
+      "educational_score": 6,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-11T02:41:00Z"
+    },
+    {
+      "id": "aVmlAbhZ0Po",
+      "title": "How To Draw A Spring Tree House for Kids and Beginners",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 792,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm, kid-directed step-by-step drawing tutorial from a trusted channel, with no violence or banned content. It teaches basic drawing skills, though the product links are only boilerplate and the lesson is mostly light instruction, so the educational score is moderate.",
+      "educational_score": 6,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-11T02:41:05Z"
     }
   ]
 }
