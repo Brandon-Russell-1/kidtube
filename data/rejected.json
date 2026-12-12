@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:41:07Z",
+  "updated": "2026-12-12T02:32:59Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -33600,6 +33600,116 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-11T02:41:05Z"
+    },
+    {
+      "id": "mm_iqchpB4c",
+      "title": "ASL Butterfly Life Cycle Song",
+      "channel_id": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channel_title": "Learn Bright",
+      "duration_seconds": 89,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-12T02:31:37Z"
+    },
+    {
+      "id": "Fjcr02If1Ng",
+      "title": "The Magicampers Guide the Pixsqueaks Home! 🏠✨ | Get Along Little Pixsqueaks | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 58,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-12T02:31:37Z"
+    },
+    {
+      "id": "WJvWmLO8IK8",
+      "title": "How To Be A Hero Like Mater 🛻 🦸 | Hero Camp",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 165,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.8 min; the minimum is 3 min.",
+      "screened_at": "2026-12-12T02:31:37Z"
+    },
+    {
+      "id": "un1xQhAJGJs",
+      "title": "Hulk & Thor’s Doombot Battle! 🤖💥 | Marvel’s Doctor Doom vs. The Avengers | @MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 63,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-12T02:31:37Z"
+    },
+    {
+      "id": "JxwSt76RUVI",
+      "title": "All Garfield Wants Is CHURROS 🎶😋 | Nicktoons",
+      "channel_id": "UC74bcC7aGRNz4KoRpJsJNEw",
+      "channel_title": "Nicktoons",
+      "duration_seconds": 69,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-12T02:31:37Z"
+    },
+    {
+      "id": "t8PAPyxxdKE",
+      "title": "Curious George: A Very Monkey Christmas 🎄 Curious George 🎅 Kids Cartoon 🐵 Kids Movies",
+      "channel_id": "UCu7IDy0y-ZA0qaG51wrQY6w",
+      "channel_title": "Curious George Official",
+      "duration_seconds": 3442,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted-channel Curious George holiday episode about gift giving and generosity, with gentle, kind content and no violence or banned topics. It has some incidental learning (curiosity, simple science and problem solving) but is mainly a story, so the score is moderate.",
+      "educational_score": 6,
+      "topics": [
+        "animals",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-12T02:32:07Z"
+    },
+    {
+      "id": "LAdYBEc61AA",
+      "title": "ASL Historical Events in February",
+      "channel_id": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channel_title": "Learn Bright",
+      "duration_seconds": 227,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a history-of-February fact video aimed at students, with a 'Social Studies' lesson-plan focus and mostly adult-oriented content such as the 13th Amendment and a monarch's reign. Its educational value for a 6-year-old is limited and the parent's wanted topics are not clearly covered, so it falls short of the 7 score needed from a trusted channel's learning video, and the transcript is unavailable to confirm the narration.",
+      "educational_score": 5,
+      "topics": [
+        "history"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-12T02:32:38Z"
+    },
+    {
+      "id": "h84dh_mThkQ",
+      "title": "ASL September 11",
+      "channel_id": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channel_title": "Learn Bright",
+      "duration_seconds": 470,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The video is explicitly not made for kids and contains real footage and photos from the 9/11 attacks, which is frightening, disturbing material unsuitable for a 6-year-old. It is also a history lesson on terrorism that does not fit the parent's guidance.",
+      "educational_score": 6,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-12T02:32:51Z"
     }
   ]
 }
