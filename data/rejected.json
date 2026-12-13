@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:32:59Z",
+  "updated": "2026-12-13T01:13:31Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -33710,6 +33710,159 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-12T02:32:51Z"
+    },
+    {
+      "id": "Bh9CiVuFFmA",
+      "title": "Wildest Animals of America's National Parks! 🦬🐊 Animal Facts for Kids | Nat Geo Kids",
+      "channel_id": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channel_title": "Nat Geo Kids",
+      "duration_seconds": 178,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 3.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-13T01:12:40Z"
+    },
+    {
+      "id": "hsXahTZzpUg",
+      "title": "This Super-Neptune Exoplanet Is Warm and Puffy! | KLT",
+      "channel_id": "UC7EFWpvc1wYuUwrtZ_BLi9A",
+      "channel_title": "KLT",
+      "duration_seconds": 122,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-13T01:12:40Z"
+    },
+    {
+      "id": "GUt7xzPggH0",
+      "title": "Dasher Learns to Fly! 🦌✨ | Dasher | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 81,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.4 min; the minimum is 3 min.",
+      "screened_at": "2026-12-13T01:12:40Z"
+    },
+    {
+      "id": "XNweqaXJvcA",
+      "title": "Percy Jackson Fights Monsters on an Animator's Desk! 🔱 ✍️ | How Not To Draw | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 131,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-13T01:12:40Z"
+    },
+    {
+      "id": "LPVPq6rYxpY",
+      "title": "Odd Squad Gaming Unit COMPILATION | Winter Games from Wild Kratts & More! 🎮❄️ | PBS KIDS",
+      "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+      "channel_title": "PBS KIDS",
+      "duration_seconds": 1225,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This trusted PBS KIDS compilation of browser-style mini-games and show clips is calm and kid-appropriate, but it is mainly a sampler of games and promotions for PBS KIDS apps and channels, with only light learning (snowboarding, cooking, wildlife) and no clear teaching focus, so it falls below the 7-point bar for this parent's approvals.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-13T01:12:48Z"
+    },
+    {
+      "id": "1DXlYZEnmCY",
+      "title": "Captain Perfect's Best Moments from The Thundermans: Undercover 🦸 | 15 Minutes | Nickelodeon",
+      "channel_id": "UC5M_h2S8Ldoc9M6f7B-_m6A",
+      "channel_title": "Nickelodeon",
+      "duration_seconds": 1011,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a fun-channel compilation of The Thundermans: Undercover, a superhero sitcom with supervillain battles that is not on the parent's named cartoon list, and it is mainly a generic promotional clip with heavy channel link boilerplate and little educational value. Since the description is thin and the show's content is unverified for this child, I am rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "superhero action"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-13T01:12:58Z"
+    },
+    {
+      "id": "cQZq0hto1oI",
+      "title": "☃️ Sneezy the Snowman 😂 Kids Book Winter Christmas Funny Silly Frosty Short Story Read Aloud",
+      "channel_id": "UC1qIynjLtUv2PI-K4lpbxpA",
+      "channel_title": "Read Aloud with Mr. Paul",
+      "duration_seconds": 386,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 5 is below the minimum of 7. AI said: A calm read-aloud of a gentle, humorous picture book for early readers, with no frightening, violent, or commercial content. It has modest reading value, but it is a found-by-search channel and the description is thin, so the score stays moderate.",
+      "educational_score": 5,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-13T01:13:18Z"
+    },
+    {
+      "id": "URjK36Qr0IU",
+      "title": "Kids Book Read Aloud: Santa's Underwear / Children’s Books Read Aloud / Christmas Kids Read Aloud ￼",
+      "channel_id": "UCaCsZv1gzIXHaX500BlFOzA",
+      "channel_title": "Educational Videos For Kids ",
+      "duration_seconds": 314,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A read-aloud of a picture book from an unvetted YouTube search result with no transcript and thin substance; it offers some reading value but I cannot confirm it is calm, clearly narrated, or free of crude humor about underwear, so I reject it to be safe.",
+      "educational_score": 4,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-13T01:13:21Z"
+    },
+    {
+      "id": "TOnuVm4OrCc",
+      "title": "The Rainbow Fish by Marcus Pfister | A Story of Humility, Friendship, Sharing and True Happiness",
+      "channel_id": "UCywSRz6TqM9ZQl03gK6lbYg",
+      "channel_title": "My Bedtime Stories",
+      "duration_seconds": 456,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm read-aloud of the classic picture book The Rainbow Fish about friendship and sharing, with no violence, scares, or banned content; it is a found-by-search channel, but the story is gentle and suitable. Educational value is moderate, centered on reading and a simple moral lesson.",
+      "educational_score": 6,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-13T01:13:26Z"
+    },
+    {
+      "id": "MD4Y7iu0UDc",
+      "title": "😄 How to Catch Santa Claus 🎅🏻 Kids Book Christmas Read Aloud Story",
+      "channel_id": "UC1qIynjLtUv2PI-K4lpbxpA",
+      "channel_title": "Read Aloud with Mr. Paul",
+      "duration_seconds": 638,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A found-by-search channel the parent has not vetted, reading a holiday picture book with a playful trap-setting premise and no verifiable detail on narration or content; the educational value is thin and the description is mostly keyword padding, so it is rejected under the cautious standard.",
+      "educational_score": 3,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-13T01:13:28Z"
     }
   ]
 }
