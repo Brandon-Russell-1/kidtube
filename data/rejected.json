@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:13:31Z",
+  "updated": "2026-12-14T00:57:52Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -33863,6 +33863,107 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-13T01:13:28Z"
+    },
+    {
+      "id": "Z08s0dgHJ20",
+      "title": "Rapunzel's Tangled Adventure Full Episode Marathon 🌸 🖌️ | 90 Minutes! | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 5421,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-14T00:56:33Z"
+    },
+    {
+      "id": "PtMFVqN5k9w",
+      "title": "Hera's Heroes | Star Wars Rebels S3 E5 | Full Episode | @StarWarsKids",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 1329,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-14T00:56:33Z"
+    },
+    {
+      "id": "bGgs9AtB6KQ",
+      "title": "Lightning Mcqueen is Offered to be the New Face of Dinoco?! 🦕😓 | Pixar Cars | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 72,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-14T00:57:11Z"
+    },
+    {
+      "id": "BEApNso2Dw0",
+      "title": "Marinette’s Dad Gets a Business Course Sales Pitch! 😰👨‍🍳 | Miraculous Ladybug | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 54,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-14T00:57:11Z"
+    },
+    {
+      "id": "5USid12glmI",
+      "title": "Funniest Pets and Wildlife 🤣 | AFV: Animal Edition Full Episode | Nat Geo Kids",
+      "channel_id": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channel_title": "Nat Geo Kids",
+      "duration_seconds": 2651,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted Nat Geo Kids compilation of funny animal clips with some animal fact segments such as bite strength and fastest animal; family-friendly with no scary or crude content, though it is mostly entertainment with only incidental learning.",
+      "educational_score": 6,
+      "topics": [
+        "animals",
+        "wildlife",
+        "funny pets",
+        "animal facts"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-14T00:57:14Z"
+    },
+    {
+      "id": "6KucaOSt2CQ",
+      "title": "1 Hour of Every Time Someone CRIED on SpongeBob & The Loud House 😭 | Nicktoons",
+      "channel_id": "UC74bcC7aGRNz4KoRpJsJNEw",
+      "channel_title": "Nicktoons",
+      "duration_seconds": 3716,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a 62-minute compilation of crying moments from SpongeBob and The Loud House, with no transcript and no clear content beyond emotional meltdowns; it is a fun-channel video but the crying clips and uncertain compilation content are too thin to verify as safe and enjoyable for this child, so I reject it to be cautious.",
+      "educational_score": 1,
+      "topics": [
+        "cartoons"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-14T00:57:28Z"
+    },
+    {
+      "id": "k-HbJhgSU2A",
+      "title": "Where Do Wild Animals Live? 🦁 12 Animal Habitats for Kids | Learn with Chekky Chick",
+      "channel_id": "UC6__gJlg3qqInWyX6p0eOzQ",
+      "channel_title": "Soft Bloom Academy",
+      "duration_seconds": 398,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by YouTube search from an unvetted channel; the description is a generic list of animals with no transcript, so it is too thin to confirm real teaching about habitats. It targets toddlers and seems to offer only light, surface-level learning, so I'm rejecting it as a precaution.",
+      "educational_score": 5,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-14T00:57:46Z"
     }
   ]
 }
