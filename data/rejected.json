@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:57:52Z",
+  "updated": "2026-12-15T06:42:27Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -33964,6 +33964,90 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-14T00:57:46Z"
+    },
+    {
+      "id": "srg7b4qmINE",
+      "title": "The PAW Patrol Pups Take on a Slippery Rescue 🧊 + Help a Porcupine 🌳 | NEW Full Episodes | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 1333,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-15T06:41:17Z"
+    },
+    {
+      "id": "yjQcAIFHQ4o",
+      "title": "🎄 JINGLE BELLS | A MUST-SING CHRISTMAS CAROL | Educational Videos for Children | @HappyLearningEN",
+      "channel_id": "UC8eJxPzmvTb12v7LlZUJcLQ",
+      "channel_title": "Happy Learning English",
+      "duration_seconds": 90,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-15T06:42:00Z"
+    },
+    {
+      "id": "FPIyBxeuoGc",
+      "title": "Symbie Helps Santa Save His Sleigh! 🎅🛷 | Marvel's Spidey and His Amazing Friends | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 128,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-15T06:42:00Z"
+    },
+    {
+      "id": "Y8LCYsJJfBM",
+      "title": "AD | The Frozen Holiday Castle 🏰 | Elsa and Anna",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 89,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-15T06:42:00Z"
+    },
+    {
+      "id": "NdR3zM-4baA",
+      "title": "Rapunzel Makes a Deal with Flynn Rider ✨🤝 | Disney’s Tangled",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 179,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 3.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-15T06:42:00Z"
+    },
+    {
+      "id": "jc1YW3uLCLM",
+      "title": "PAW Patrol Special: Everest and the Big Chill | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 92,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-15T06:42:00Z"
+    },
+    {
+      "id": "unquFMg4WIY",
+      "title": "Top 15 GENIUS KIDS - who invented amazing things",
+      "channel_id": "UCbAlVnKhbGLK78GsSemQXxw",
+      "channel_title": "Top Fives",
+      "duration_seconds": 948,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by YouTube search from an unvetted channel, with a generic countdown-style description and no transcript to confirm calm narration or content. The topic (kid inventors) loosely touches science and machines, but the thin information makes it impossible to verify it is calm, clearly narrated, and genuinely educational rather than hook-driven, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-15T06:42:27Z"
     }
   ]
 }
