@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:42:27Z",
+  "updated": "2026-12-16T04:22:12Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -34048,6 +34048,109 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-15T06:42:27Z"
+    },
+    {
+      "id": "7mDgbeMCAeA",
+      "title": "Star Wars Rebels Full Episode Marathon ⚔️🌟 | 3 Full Episodes | @StarWarsKids",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 4049,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-16T04:21:02Z"
+    },
+    {
+      "id": "BYqpnkQPETw",
+      "title": "Christmas & Hanukkah Holiday Songs | Science for Kids | The Magic School Bus",
+      "channel_id": "UCi7STzPDqcOvmjm7-bEsvDg",
+      "channel_title": "The Magic School Bus",
+      "duration_seconds": 169,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.8 min; the minimum is 3 min.",
+      "screened_at": "2026-12-16T04:21:44Z"
+    },
+    {
+      "id": "ycDLCh9JsTA",
+      "title": "How to Draw Bluey ✏️ 💙 | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 116,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-16T04:21:44Z"
+    },
+    {
+      "id": "ciG3aXnwUBs",
+      "title": "AD | Anna and Elsa's Magical Holiday Sleepover! | Frozen",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 72,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-16T04:21:44Z"
+    },
+    {
+      "id": "63CnIzfZQvs",
+      "title": "Who will become the Ultimate Marvel Challenger | Marvel Challengers",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 46,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-16T04:21:44Z"
+    },
+    {
+      "id": "ZTKNtVzQFUs",
+      "title": "Clone Addison Sees a Scary Movie! 🎃🍿 | ZOMBIES: The Re-Animated Series Season 2 | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 103,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-16T04:21:44Z"
+    },
+    {
+      "id": "v0kPGXpDIvc",
+      "title": "⚙️ Mega Machines | Army Tank | Vehicles For Children | Learning Cars, Trucks, Excavators | ⚙️",
+      "channel_id": "UCLuFEG9LksqChZNF8Fw7ehQ",
+      "channel_title": "WildBrain Speedway",
+      "duration_seconds": 927,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search and the description is mostly promotional boilerplate pushing many other channels and toy/product content, with tags including 'car crashes' and 'kids games' that suggest possible crash or gaming material. Machines education is relevant, but the details are too thin and mixed to confirm it is calm, clearly narrated, and not mainly a sales vehicle.",
+      "educational_score": 5,
+      "topics": [
+        "machines",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T04:22:05Z"
+    },
+    {
+      "id": "R9OHn5ZF4Uo",
+      "title": "How Machines Learn",
+      "channel_id": "UC2C_jShtL725hvbm1arSV9w",
+      "channel_title": "CGP Grey",
+      "duration_seconds": 535,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The video is an explainer on how machine learning algorithms learn, which touches on science, but it is a found-by-search channel the parent has not vetted, the metadata is thin with no transcript, and the adult-oriented AI subject (ChatGPT, algorithms) is not clearly calibrated for a 6-year-old, so it is rejected under the stricter standard.",
+      "educational_score": 6,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T04:22:07Z"
     }
   ]
 }
