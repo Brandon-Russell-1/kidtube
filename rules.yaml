@@ -114,6 +114,7 @@ fun_channels:
   - "@TheSmurfsEnglish"      # The Smurfs
   - "@avatarthelastairbender"  # Avatar: The Last Airbender
   - "@disneychannelanimation"  # Disney Channel Animation: DuckTales (2017), with Darkwing Duck
+  - "@maizenofficial"        # Maizen: JJ and Mikey Minecraft stories (allowed by name in free_text_guidance, since gaming is banned)
 
 # How many of each day's videos (out of daily_lineup_count) can come from the
 # fun channels. They are spread through the lineup. 0 turns fun videos off.
@@ -183,6 +184,9 @@ search_buttons:
   - word: disney
     emoji: "🏰"
     also_match: [mickey, ducktales, darkwing]
+  - word: minecraft
+    emoji: "⛏️"
+    also_match: [jj and mikey, maizen]
   # - word: fun
   #   emoji: "🎉"
 
@@ -192,7 +196,8 @@ search_buttons:
 # Channels you list here always get a button and come first, in your order;
 # the rest of the row is filled as usual. Same formats as trusted_channels.
 # A channel with no approved videos yet stays hidden.
-channel_buttons: []
+channel_buttons:
+  - "@maizenofficial"        # JJ and Mikey
 # channel_buttons:
 #   - "@Nickelodeon"
 #   - "@wbkids"
@@ -279,3 +284,9 @@ free_text_guidance: >
   gags, and cartoon ghosts and monsters played for adventure or laughs. The
   calm-video preference above doesn't apply to them. Still reject an episode
   that is genuinely frightening, gory, or about grown-up themes.
+
+  Gaming is banned with one exception: JJ and Mikey Minecraft videos from the
+  Maizen channel. He loves them, so do not reject them for being gaming or
+  Minecraft videos, and their silly, loud style is fine. Still reject one that
+  is built around horror or scary monsters, or that has crude or grown-up
+  themes.
