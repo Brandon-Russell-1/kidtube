@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:22:12Z",
+  "updated": "2026-12-16T13:31:06Z",
   "channels": {
     "UC0iBxbTB-vIfoSOp6th5l_w": {
       "title": "Miss Linky",
@@ -895,6 +895,11 @@
       "title": "funsciencedemos",
       "icon": "https://yt3.ggpht.com/ytc/AIdro_kff2elXvPb5boUtLfo3i6nl3Ouxj4bK9WGvPuiXjfbTnk=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-15"
+    },
+    "UCJHBJ7F-nAIlMGolm0Hu4vg": {
+      "title": "Maizen",
+      "icon": "https://yt3.ggpht.com/jtaYDxDtMB2WZp9dOXCCcX4xuaJNkl5iEZPlzjMLuiVqkyUM851nBUArs0wDSBGIWvUfny2uYw=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-16"
     }
   }
 }

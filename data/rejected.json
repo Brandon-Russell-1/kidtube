@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:22:12Z",
+  "updated": "2026-12-16T13:31:06Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -34151,6 +34151,300 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:22:07Z"
+    },
+    {
+      "id": "aqv90gYh4kk",
+      "title": "FULL EPISODE: Dora Celebrates Mami Day and Pet Day 💛🐶 | Nick Jr. UK",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 1295,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-16T13:29:16Z"
+    },
+    {
+      "id": "2nxBCespd7c",
+      "title": "JJ IS DEAD : The Movie",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 4704,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-16T13:29:59Z"
+    },
+    {
+      "id": "pcuT89s9sWQ",
+      "title": "Monster in the village | The Smurfs 3D | Cartoon movies",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 656,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Smurfs episode about a monster turning villagers into zombies, which is a scary theme not covered by the named-cartoon allowance, and the video is not clearly appropriate for a 6-year-old. Rejected as frightening content despite the fun-channel status.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:07Z"
+    },
+    {
+      "id": "UPnGTHVTqsQ",
+      "title": "JJ Prank Mikey",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1466,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, but the title and description make it mainly a prank built around a zombie-themed house, and pranks are banned. The exception covers Maizen gaming videos only when they are not built around scary monsters or grown-up themes, so this one is rejected.",
+      "educational_score": 2,
+      "topics": [
+        "gaming",
+        "pranks"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:10Z"
+    },
+    {
+      "id": "rgZvlNc1umc",
+      "title": "ISLAND with Every Giant Horror Mod",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1530,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which is the one allowed gaming exception, but its title and description center on a horror mod with giant dangerous monsters and survival attacks. The guidance rejects Maizen videos built around horror or scary monsters, so it is rejected.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:12Z"
+    },
+    {
+      "id": "3nD819UnTrc",
+      "title": "IF YOU CHOOSE THE WRONG MYSTERIOUS PIT, YOU DIE!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2451,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent allows, but its title promises a deadly pit and the description frames it as a choose-the-right-pit game with a death threat. That suggests the danger and peril-driven hook the parent excludes, and the video's content can't be verified without a transcript, so I'm rejecting it to be safe.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:20Z"
+    },
+    {
+      "id": "AUQWJ_GLUAI",
+      "title": "MIND FLAYER",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1582,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen Minecraft video is built around a terrifying monster that takes over minds, with a deadline to escape a parallel world, which matches the exception's rejection rule for videos built around horror or scary monsters.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:26Z"
+    },
+    {
+      "id": "XWmq_XG6aXM",
+      "title": "Dinosaur Horror Mod",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1988,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen Minecraft video is built around a zombie T-Rex on a rampage, which is a horror-style theme with scary monsters that the parent's exception for Maizen videos does not allow. Rejecting it.",
+      "educational_score": 1,
+      "topics": [
+        "gaming",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:27Z"
+    },
+    {
+      "id": "UH1HSIN4L20",
+      "title": "Zombie Outbreak",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1710,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen Minecraft video is built around a zombie outbreak with infected threatening the characters, which is the horror and scary-monster theme the parent's exception excludes, so it is rejected.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:33Z"
+    },
+    {
+      "id": "BCIEA_QMWmc",
+      "title": "I BUILT A ZOO FOR EVERY HORROR MOB In Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 3332,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent allows, but the description says it is built around 31 horror mobs and calls them terrifying, which the parent's exception rules out for horror or scary-monster content.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:34Z"
+    },
+    {
+      "id": "ffjpQ_bxyx4",
+      "title": "I Cheated with BRAIN ROT in Minecraft Build Battle",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2135,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent exempts from the gaming ban, but its description says the build is meant to be the 'scariest Brainrot' and it is built around a horror-style theme. The guidance says to reject a Maizen video built around scary monsters or horror, so I am rejecting it.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:38Z"
+    },
+    {
+      "id": "r495aWP7fIY",
+      "title": "PRANKING TEACHER Until She QUITS!!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 676,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen video is built around pranking a teacher until she quits, which is a banned pranks theme and the exception for Maizen Minecraft videos does not cover pranking content meant to upset an adult. Rejecting it despite the trusted-fun-channel allowance.",
+      "educational_score": 1,
+      "topics": [
+        "pranks"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:44Z"
+    },
+    {
+      "id": "babAtLLQznU",
+      "title": "Zombie vs. Security System",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 414,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which is the one allowed gaming exception, but it is built around a zombie swarm and battle, which the parent's rule rejects as horror or scary-monster content. The description gives no clear sign of the silly tone the exception depends on, so it is rejected.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:53Z"
+    },
+    {
+      "id": "nGwX_dXhdg0",
+      "title": "NOOB vs PRO: SAFEST SECURITY TO PROTECT FAMILY FROM FUNGAL OUTBREAK!!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1858,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which is the allowed exception, but its premise is built around a terrifying fungal outbreak that turns people into dangerous monsters, which fits the rule against videos built around horror or scary monsters. Rejected to be safe.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:57Z"
+    },
+    {
+      "id": "z_9s_PL0-q0",
+      "title": "VAMPIRE Speedrunners VS Hunter in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1427,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen JJ Minecraft video, which the parent allows, but its premise is vampire-themed with the hunter, an element built around the scary-monster territory the parent excludes, and the description gives too little detail to confirm it is free of horror-style content. Rejecting under the uncertainty rule.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:58Z"
+    },
+    {
+      "id": "lMuqYKyBB5o",
+      "title": "SURVIVE A MUTANT HEAD APOCALYPSE WITH MIKEY - ROBLOX",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1039,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Roblox video, not the Minecraft exception the parent allowed, and it is built around terrifying flying monsters swarming a city, which is the horror-style monster content the parent excluded for this exception.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:30:59Z"
+    },
+    {
+      "id": "TEmV_KQkWXY",
+      "title": "BUILDING The SAFEST BASE to Survive in Roblox",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1361,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Roblox video, not one of the Maizen JJ and Mikey Minecraft videos the parent exempted, so the gaming ban applies. Its described tower-defense premise is about waves of enemies and a dragon attacking, which is not what the parent allowed.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T13:31:02Z"
     }
   ]
 }
