@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:31:06Z",
+  "updated": "2026-12-16T19:30:13Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -34445,6 +34445,400 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T13:31:02Z"
+    },
+    {
+      "id": "cbeidKrJGZw",
+      "title": "Coffee filter Snowflake : Winter STEM Activity",
+      "channel_id": "UCjxu5mHqZnVlb_8-Zjv-D1A",
+      "channel_title": "GenerationGenius",
+      "duration_seconds": 124,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "4YT4eviMLDU",
+      "title": "Toothpick and Marshmallow Igloo: Winter STEM Activity",
+      "channel_id": "UCjxu5mHqZnVlb_8-Zjv-D1A",
+      "channel_title": "GenerationGenius",
+      "duration_seconds": 162,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "iFyCFPQpsw4",
+      "title": "The Class Builds and Igloo to Warm the Bus | Science for Kids | The Magic School Bus",
+      "channel_id": "UCi7STzPDqcOvmjm7-bEsvDg",
+      "channel_title": "The Magic School Bus",
+      "duration_seconds": 135,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "g5AxAjZ-Oxo",
+      "title": "Bring the magic of Bluey into your kitchen! 💙🍳 | Bluey Cookalongs | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 31,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "a8EKAWT99Ys",
+      "title": "MIKEY IS DEAD : The Movie",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 5212,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "3RR5Sbesx6s",
+      "title": "THE WORLD's STRICTEST TEST: The Movie",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 5542,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "9ZPbk2Unu8A",
+      "title": "THE WORLD's HIGHEST SECURITY PRISON: The Movie",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 5036,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "hRyqA0Yp7pY",
+      "title": "Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 25256,
+      "stage": "hard_filter",
+      "code": "too_long",
+      "reason": "Video is 420.9 min; the maximum is 240 min.",
+      "screened_at": "2026-12-16T19:29:02Z"
+    },
+    {
+      "id": "0JtSMutdesU",
+      "title": "Hank & Santa's Christmas Mission 🎁 A Trash Truck Christmas | Netflix Jr",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 190,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a promotional clip for a Netflix show that is itself mainly a teaser pushing the streaming service, with little educational substance and no clear calm narration or learning content shown. Since it is not a learning video and is essentially an ad for a Netflix title, it is rejected despite the fun-channel allowance.",
+      "educational_score": 2,
+      "topics": [
+        "holidays"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:11Z"
+    },
+    {
+      "id": "RxEEQdWqH10",
+      "title": "Minecraft, But One Person Dies Every Day...",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 3797,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, but its premise is a murder mystery where someone is killed every night, which is built around death and a culprit rather than the silly style the parent allowed. The exception covers videos built around horror or scary monsters, and this one centers on murders, so I'm rejecting it to be safe.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:19Z"
+    },
+    {
+      "id": "hvMewRuugus",
+      "title": "Minecraft NOOB vs PRO: KILLER HOUSE BUILD CHALLENGE",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1743,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen video is built around a 'Murder House' building challenge with spooky houses and traps, which leans into the horror theme and challenge format the parent bans, even though the channel is otherwise allowed.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:26Z"
+    },
+    {
+      "id": "DHjApnmSP80",
+      "title": "We Can't Leave the Red Circle!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1724,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent exempts, but the storyline is built around a zombie swarm, kidnapping by villagers, and survival under attack, which is the horror and scary-monster content the exemption excludes. Rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:27Z"
+    },
+    {
+      "id": "rxZFvD28Ub0",
+      "title": "JJ and Mikey Family Secret Bunker vs Scary Villagers Battle in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 879,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent has allowed by exception, but its description centers on scary, dangerous 'Augmented Villagers' and a battle, which the parent's exception rules out when a video is built around scary monsters. Rejecting it to be safe.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:28Z"
+    },
+    {
+      "id": "BnR5gG7njBc",
+      "title": "JJ Can Shapeshift Into ANIMALS To PRANK Mikey in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1730,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent allows, but its premise is built around scary transformations and scaring Mikey, which is the horror-style content the exception excludes. Rejecting it on that basis.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:31Z"
+    },
+    {
+      "id": "tGFQnHlEDt0",
+      "title": "THE KUNEKUNE",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1756,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent allows, but the description centers on a terrifying monster that makes people dance until they die, which is the horror-and-scary-monster content the exception excludes. Rejected to be safe.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:54Z"
+    },
+    {
+      "id": "iKh8YJQa7Js",
+      "title": "Minecraft, But One Person Dies Every Day... Ep6",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 826,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen episode's title and description center on a daily death premise and a menacing clown storyline, which reads as built around horror and scary characters rather than the silly style the parent allows. Because it is uncertain, it is rejected.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:58Z"
+    },
+    {
+      "id": "6DcpAp_7Leg",
+      "title": "Minecraft, But One Person Dies Every Day... Ep5",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 642,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent allows, but its title and description centre on killings, a creepy clown and a culprit hunt, which is built around scary, murder-themed content. The rules reject Maizen videos built around horror or scary monsters, so it is rejected.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:59Z"
+    },
+    {
+      "id": "GS94285_WSk",
+      "title": "Minecraft, But One Person Dies Every Day... Ep4",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 783,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent allows, but its title and premise are built around people dying each day and a suspenseful murder-style plot. That is too close to frightening or grown-up themes for a 6-year-old, so I'm rejecting it as a precaution.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:03Z"
+    },
+    {
+      "id": "dpxmwv-2Oc0",
+      "title": "Minecraft, But One Person Dies Every Day... Ep3",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 695,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen video is a Minecraft episode about a murder mystery in which a chief's house blows up and a killer must be found, which is the crude, grown-up, violent theme the parent's exception excludes. Rejected despite the channel being approved for Minecraft humor.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:04Z"
+    },
+    {
+      "id": "HzXzZ7QVa6A",
+      "title": "Minecraft, But One Person Dies Every Day... Ep2",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 442,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen video is built around a killer, a trap, and a creepy village, which is the horror/scary-monster style the parent excludes even within the Maizen exception. Rejecting it.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:05Z"
+    },
+    {
+      "id": "Es0NRNnQ2DQ",
+      "title": "Minecraft, But One Person Dies Every Day... Ep1",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 549,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen video is built around a murder mystery in which someone is killed every night and the characters must find the killer, which is the horror-style, grown-up theme the parent's Maizen exception excludes. Rejecting it despite the trusted-channel exception.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:06Z"
+    },
+    {
+      "id": "pX9NPQU5hSg",
+      "title": "HOUSE HEAD vs. Security House Battle - Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1483,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent allows, but its description centers on a spider-like monster that eats people, a horror-style premise the parent excludes for these videos. Rejecting it since the monster-battle framing is built around scary monsters.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:07Z"
+    },
+    {
+      "id": "JpBT6g8fm6E",
+      "title": "JJ Launching Mikey In Human Fall Flat! (Prank)",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 642,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Although from the trusted Maizen fun channel, this video's title is built around a prank, which is a banned topic, and the parent's exception covers only Maizen's Minecraft videos rather than prank-themed content. Rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "pranks"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:08Z"
+    },
+    {
+      "id": "hqU-JIoZoQo",
+      "title": "The Sad Story of JJ !?",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1007,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen Minecraft video is covered by the parent's exception, but the description ('something feels... off about him', 'more to him than meets the eye') suggests a creepy or horror-style plot, and the information is too thin to rule out scary monster content. Rejected to be safe.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:10Z"
+    },
+    {
+      "id": "1XS_BWbafGE",
+      "title": "Minecraft, But JJ Secretly Pranked Mikey!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 5549,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent exempts from the gaming ban, but its title centers on a prank, which the parent bans, and the thin description gives no sure way to confirm it lacks mean-spirited pranking.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:11Z"
     }
   ]
 }

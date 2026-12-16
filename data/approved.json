@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:31:06Z",
+  "updated": "2026-12-16T19:30:13Z",
   "videos": [
     {
       "id": "4VinwOQkHGg",
@@ -1066,8 +1066,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:03:53Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "23ZgofVpGpQ",
@@ -2272,8 +2272,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:06:09Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "iPXxVqqq330",
@@ -3016,8 +3016,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:35:29Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "gio1f14QZwQ",
@@ -3316,8 +3316,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:35:56Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "WrUX6j9MwUY",
@@ -4218,8 +4218,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:37:19Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "9Dq6OxBMD2s",
@@ -7024,8 +7024,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:50:10Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "c0dbpeSUBd8",
@@ -7816,8 +7816,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:51:27Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "0ZS1LSd-IdY",
@@ -8656,8 +8656,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:27:16Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "7SNAEQVbnPM",
@@ -10348,8 +10348,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:29:24Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "Z99bL4RTwNE",
@@ -11125,8 +11125,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:30:22Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "KodI-h7zJnM",
@@ -11312,8 +11312,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:30:37Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "LtJ189waEus",
@@ -11641,8 +11641,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:37:18Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "bWSI5S2LYmk",
@@ -12834,8 +12834,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:38:35Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "74YoTq0D6PU",
@@ -13887,8 +13887,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:39:40Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "O-SmMATvoKE",
@@ -14941,8 +14941,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:49:24Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "7J1OkxuyLD0",
@@ -15782,8 +15782,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:50:28Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "KJAf96HEb4o",
@@ -16298,8 +16298,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:51:03Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "7bw5yiaMwv8",
@@ -17879,8 +17879,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:07:02Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "xHK5-A_ynec",
@@ -17926,8 +17926,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:07:05Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "063xXBMTsXM",
@@ -18368,8 +18368,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:07:32Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "TlorDKTKiIw",
@@ -21024,8 +21024,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:17:18Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "xLaxASe2phM",
@@ -21286,8 +21286,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:17:38Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "4o_maDx1oQs",
@@ -21402,8 +21402,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:17:47Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "ALyoYO37fGE",
@@ -21448,8 +21448,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:17:50Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "Kcsl-B4uNaA",
@@ -22011,8 +22011,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:18:37Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "sMAScaNC_s4",
@@ -25355,8 +25355,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:25:23Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "WjEPC6dkRcA",
@@ -25846,8 +25846,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:25:59Z",
-      "last_shown": "2026-11-27",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "e5xk88JZsr8",
@@ -25987,8 +25987,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:26:08Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "ffnysSB2uIE",
@@ -26853,8 +26853,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:27:13Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "xTXmr7vUBfM",
@@ -29018,8 +29018,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:49:33Z",
-      "last_shown": "2026-11-20",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "-zafIPHcX2g",
@@ -29556,8 +29556,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:50:12Z",
-      "last_shown": "2026-11-19",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "Wa49qmk7clc",
@@ -30073,8 +30073,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:32:20Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "_LpKhNGwau4",
@@ -30610,8 +30610,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:32:55Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "u9YI1H9d2MA",
@@ -30656,8 +30656,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:33:04Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "tfgmifFj29s",
@@ -31804,8 +31804,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:34:22Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "pSc7ZDXWArU",
@@ -31945,8 +31945,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:34:30Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "6Eyz9qUAYRg",
@@ -32626,8 +32626,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:35:16Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "-AwoS3msU6E",
@@ -34964,8 +34964,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:37:55Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "1x4-qfKCpMM",
@@ -35411,8 +35411,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:38:24Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "YljLE15p2I0",
@@ -38137,8 +38137,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:41:30Z",
-      "last_shown": "2026-11-26",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "nTVkqowsWe4",
@@ -39757,8 +39757,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:43:23Z",
-      "last_shown": "2026-11-20",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "UzPnmODCo14",
@@ -40410,8 +40410,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:06:59Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "pAke8ccaK7U",
@@ -41021,8 +41021,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:07:54Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "sDVr9C1g460",
@@ -42895,8 +42895,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:10:16Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "WMWp2dit-Gk",
@@ -43570,8 +43570,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:11:08Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "ka-_U-Wyl8c",
@@ -44135,8 +44135,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:11:51Z",
-      "last_shown": "2026-11-19",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "cxF5WURk-RY",
@@ -46068,8 +46068,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:14:24Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "DkJLbCCI6Zs",
@@ -46589,8 +46589,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:15:04Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "65XsK6MWmWY",
@@ -47129,8 +47129,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:15:50Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "6LPekCze1kw",
@@ -47294,8 +47294,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:16:02Z",
-      "last_shown": "2026-11-27",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "DYayBaSUBSQ",
@@ -47859,8 +47859,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:16:46Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "m1juNRRnU2o",
@@ -48330,8 +48330,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:17:30Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "5XJRBhVda3E",
@@ -48472,8 +48472,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:17:40Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "oIFNyMAXvyc",
@@ -49390,8 +49390,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:18:59Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "leHeSudOyLk",
@@ -50800,8 +50800,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:20:54Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "B3Fv2X8EKfE",
@@ -51130,8 +51130,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:18:57Z",
-      "last_shown": "2026-11-29",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "6lA0eu8UmF8",
@@ -51153,8 +51153,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:18:58Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "zryfJoq_NaY",
@@ -52499,8 +52499,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:41Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "B268_2E0MbY",
@@ -54647,8 +54647,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:22:30Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "mUxl_jlXCIQ",
@@ -55118,8 +55118,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:22:57Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "-pWBtg26mVU",
@@ -56840,8 +56840,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:24:27Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "Yrk2QyVTLGw",
@@ -57043,8 +57043,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:24:38Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "oWnML7XPo_g",
@@ -58806,8 +58806,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:26:07Z",
-      "last_shown": "2026-11-18",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "9SX861T3GsE",
@@ -59985,8 +59985,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:27:11Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "Soec2OpsAzA",
@@ -60482,8 +60482,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:27:40Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 2
+      "last_shown": "2026-12-16",
+      "shown_count": 3
     },
     {
       "id": "Wk72TKBef9U",
@@ -63107,8 +63107,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:21:54Z",
-      "last_shown": "2026-11-19",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "fxXMQmvl01o",
@@ -65412,8 +65412,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:24:59Z",
-      "last_shown": "2026-11-26",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "i9GPee3XbbM",
@@ -65705,8 +65705,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:25:23Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "G9ntjTHt4aM",
@@ -65821,8 +65821,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:25:32Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "3nBtY6LR030",
@@ -65912,8 +65912,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:25:42Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "7_5B_E92fs0",
@@ -66932,8 +66932,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:27:02Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "mcV2oQLgWw8",
@@ -68719,8 +68719,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:28:45Z",
-      "last_shown": "2026-11-29",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "G3odiHYpofc",
@@ -68832,8 +68832,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:28:51Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "2eCa8nBRxQU",
@@ -69896,8 +69896,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:29:51Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "KCcTfhT_fz8",
@@ -69987,8 +69987,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:29:56Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "HmpDA8gm4uA",
@@ -70935,8 +70935,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:30:51Z",
-      "last_shown": "2026-11-29",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "TcOFdNzue34",
@@ -72114,8 +72114,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:51:56Z",
-      "last_shown": "2026-11-20",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "jxC9wUQZYRI",
@@ -73385,8 +73385,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:53:34Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "I_7AsKjvrl0",
@@ -73408,8 +73408,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:53:36Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "x9jWfXVRI_A",
@@ -75168,8 +75168,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:55:45Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "f3lQYZ7OSFA",
@@ -76706,8 +76706,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:57:07Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "KNdUJQ_qd4U",
@@ -77263,8 +77263,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:57:36Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "Oo_lGdKJ6-Y",
@@ -78011,8 +78011,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:58:10Z",
-      "last_shown": "2026-11-26",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "soC_-JcvjQA",
@@ -79862,8 +79862,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:59:49Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "J9IZCZYextM",
@@ -80336,8 +80336,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T18:00:12Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "xsHrjy1Qf80",
@@ -80790,8 +80790,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T18:00:33Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "1ZxTqQSPfGU",
@@ -82265,8 +82265,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:49:49Z",
-      "last_shown": "2026-11-29",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "Yb4AMwr0vNE",
@@ -87274,8 +87274,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:55:44Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "8VTQOsKpzhc",
@@ -88308,8 +88308,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:57:00Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "dN2VDcmuTl4",
@@ -88581,8 +88581,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:57:18Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "Jwl513SoepM",
@@ -88925,8 +88925,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:57:39Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "mIxDla0iWi0",
@@ -89804,8 +89804,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:58:48Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "MHEhJ-EY4u4",
@@ -89939,8 +89939,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:58:56Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "se6YoptEM0o",
@@ -90593,8 +90593,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:59:42Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "F8nPUWRfP5w",
@@ -92059,8 +92059,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:11:51Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "nfxkwxZBQvA",
@@ -94432,8 +94432,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:15:07Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "LmRIrLy7BFk",
@@ -96419,8 +96419,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:17:36Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "qqsTS67BKmA",
@@ -96902,8 +96902,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:18:06Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "d670tkppk0I",
@@ -97439,8 +97439,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:18:42Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "lGGF_3-ZbiE",
@@ -98996,8 +98996,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:20:27Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "_YVzkFpDuOU",
@@ -99722,8 +99722,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:21:14Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "L1GbHwDdgZk",
@@ -100148,8 +100148,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:21:38Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "OesXuLyfDOw",
@@ -101116,8 +101116,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:22:46Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "WwaMeIlJi50",
@@ -102679,8 +102679,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:29:00Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "wFEng2J_A6g",
@@ -103087,8 +103087,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:29:30Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "lUz9Tukbr64",
@@ -103402,8 +103402,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:29:49Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "YuaXDXuMZ8E",
@@ -103424,8 +103424,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:29:51Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "DOnJ5KR_p_E",
@@ -103760,8 +103760,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:30:12Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "aA_mqSzbkM0",
@@ -103941,8 +103941,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:30:26Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "xxS10ED5_SY",
@@ -106605,8 +106605,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:33:18Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "FWsyKw2-en4",
@@ -107152,8 +107152,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:33:57Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "lIz10rzyPTE",
@@ -107428,8 +107428,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:34:11Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "im_Uk_8T2d8",
@@ -109026,8 +109026,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:35:57Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "Ov3eA6pFDxQ",
@@ -112750,8 +112750,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:12:31Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "iydAZTcxQ_o",
@@ -113337,8 +113337,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:13:14Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "_eMgbP_mMBo",
@@ -113406,8 +113406,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:13:18Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "H7fug-Nj1ZE",
@@ -113656,8 +113656,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:13:35Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "TwdvkDjy2E0",
@@ -114771,8 +114771,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:14:53Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "LTC3-RBatw4",
@@ -115175,8 +115175,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:15:21Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "v3XTyAS6KBc",
@@ -118237,8 +118237,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:18:34Z",
-      "last_shown": "2026-11-26",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "W_RdfPfsHpc",
@@ -118329,8 +118329,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:18:39Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "0XJ6ZXnn00I",
@@ -120631,8 +120631,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:21:23Z",
-      "last_shown": "2026-11-26",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "Nu4PaTuu8ZM",
@@ -121105,8 +121105,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:21:52Z",
-      "last_shown": "2026-11-26",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "qdhWvna6CvU",
@@ -123567,8 +123567,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:20:50Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "48hpLNmSeyg",
@@ -125879,8 +125879,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:23:35Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "rs8fssz6ihU",
@@ -126610,8 +126610,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:24:28Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "vmc5bMk8vDc",
@@ -130641,8 +130641,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:29:25Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "pIRx6LlFBic",
@@ -130960,8 +130960,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:29:51Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "I5jRIxP2r3E",
@@ -132474,8 +132474,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:02:46Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "1pmA3ErwRVo",
@@ -132994,8 +132994,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:03:24Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "PpLKh8PKB_Q",
@@ -134002,8 +134002,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:04:34Z",
-      "last_shown": "2026-11-27",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "C47D5Hi7mBI",
@@ -135569,8 +135569,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:06:22Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "HHUAzo8sp74",
@@ -135772,8 +135772,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:06:37Z",
-      "last_shown": "2026-12-02",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "KL_E-Be_L7M",
@@ -136915,8 +136915,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-27T19:01:09Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "l6b3gQ3ChJ8",
@@ -137096,8 +137096,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-27T19:01:23Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "rHGeGcjsUng",
@@ -137118,8 +137118,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-27T19:01:25Z",
-      "last_shown": "2026-11-29",
-      "shown_count": 1
+      "last_shown": "2026-12-16",
+      "shown_count": 2
     },
     {
       "id": "003OEg57VTE",
@@ -143606,8 +143606,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-06T17:55:09Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "Ae4MadKPJC0",
@@ -143766,8 +143766,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-07T22:54:42Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "ts_vj6v3Oek",
@@ -144399,8 +144399,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-08T21:24:58Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "1FBzxLFY9Zo",
@@ -144935,8 +144935,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-10T00:09:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "8Y3D5DABgCE",
@@ -145362,8 +145362,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-11T02:40:18Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "K5eLMovhOKQ",
@@ -146129,8 +146129,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-12T02:31:45Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "PM2HOSKi7Qo",
@@ -146924,8 +146924,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-12T02:32:36Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "xF-vKX2wE7s",
@@ -147085,8 +147085,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-12T02:32:48Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "FOqUj1m6Yp8",
@@ -147487,8 +147487,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-13T01:13:03Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "kzACeo_PHM0",
@@ -148773,8 +148773,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:21:54Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "1dXvZ0_GHkI",
@@ -148861,8 +148861,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:21:58Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "NTKzmiwnfyQ",
@@ -149927,8 +149927,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T13:31:04Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-16",
+      "shown_count": 1
     },
     {
       "id": "jXiB2M0bZX8",
@@ -149949,6 +149949,845 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T13:31:05Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "QAAoZOmkFQQ",
+      "title": "2 HOURS 💙 🎶 | Bluey Turns Into a Statue! 🗿 | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 6757,
+      "published_at": "2026-12-16T16:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/QAAoZOmkFQQ/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is an official Bluey compilation of gentle, family-friendly cartoon episodes from a channel the parent picked for fun, with no violence, banned topics, or advertising focus. It is entertainment with little educational content, but it is appropriate for a 6-year-old.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:05Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "V7-wNjm5u_4",
+      "title": "Help Save the Christmas Tree! 🎄 | PAW Patrol: Squad Missions | Interactive Video for Kids",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 200,
+      "published_at": "2026-12-16T14:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/V7-wNjm5u_4/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is an official PAW Patrol interactive video from a fun channel the parent chose, with calm, kid-friendly rescue content and no violence or banned topics. It has little educational value, but it is appropriate entertainment for a fun pick.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:07Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "nx14DgFcjgI",
+      "title": "Scrooge McDuck Surprises Mickey on Christmas! 🎁🎄| Mickey’s A Christmas Carol",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 189,
+      "published_at": "2026-12-16T16:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/nx14DgFcjgI/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A short, gentle holiday clip from Disney's Mickey's A Christmas Carol with a kind, heartwarming ending and no violence, frightening content, or sales pitch. It is from a fun channel the parent chose, so approval rests on being suitable entertainment, though it has little learning value.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:09Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "q-cFJI3pwvk",
+      "title": "Cloak and Dagger | Marvel's Spider-Man S2 E18 | Full Episode",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 1329,
+      "published_at": "2026-12-16T14:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/q-cFJI3pwvk/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "Fun-channel episode of Marvel's Spider-Man, a superhero cartoon with standard villain and battle action that fits the parent's allowance for superhero cartoons, and it is not an advertisement. Its educational value is low, but the parent accepts fun videos from this channel.",
+      "educational_score": 2,
+      "topics": [
+        "animation",
+        "superheroes"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:10Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "hn4evGqTnxI",
+      "title": "Garfield Takes a Trip Down Memory Lane 🐱🎄 w/ Nermal | Nicktoons",
+      "channel_id": "UC74bcC7aGRNz4KoRpJsJNEw",
+      "channel_title": "Nicktoons",
+      "duration_seconds": 222,
+      "published_at": "2026-12-16T14:59:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/hn4evGqTnxI/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A short, gentle Garfield clip from the trusted Nicktoons channel, a fun-channel pick where educational value is not required; it is a kid-friendly holiday story about a cat and a lesson about habits, with no violence, scary content, or advertising focus beyond standard channel boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:13Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "ZX05KFKvkhg",
+      "title": "PAW Patrol Stops Sweetie the Royal Pup! 👑 | 90 Minutes | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 5391,
+      "published_at": "2026-12-16T14:59:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZX05KFKvkhg/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A 90-minute PAW Patrol compilation from the fun channel Nick Jr., with cartoon rescues and mild villain antics that fit the parent's allowance for cartoon action; it has little learning value but is not a banned topic and the description is mostly boilerplate links rather than a sales pitch.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:15Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "3yDRChcJfao",
+      "title": "The 3D Animation Movie - Helping A Lost Baby Penguin",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 681,
+      "published_at": "2026-02-05T11:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/3yDRChcJfao/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a Maizen channel video, one of the Minecraft exceptions the parent explicitly allowed, about a lost baby penguin in a gentle storyline with no frightening or crude content. The description only carries normal merchandise boilerplate, so it is not an advertisement, and it is approved as fun entertainment with little educational value.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:16Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "KRb_8KBRatY",
+      "title": "State Fair Training🥇🐷 🐵 Full Episodes | Curious George",
+      "channel_id": "UCu7IDy0y-ZA0qaG51wrQY6w",
+      "channel_title": "Curious George Official",
+      "duration_seconds": 1373,
+      "published_at": "2026-12-16T15:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/KRb_8KBRatY/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A full episode of Curious George from a trusted channel, a gentle show that introduces simple science, engineering and math concepts with calm, kind storytelling about animals. Nothing frightening, violent, or commercial in the description beyond normal channel boilerplate.",
+      "educational_score": 7,
+      "topics": [
+        "science",
+        "animals",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:17Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "4MZbHzo0O5s",
+      "title": "Puppy Love | Goof Troop S1 E20 | Full Episode",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 1365,
+      "published_at": "2026-12-16T14:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/4MZbHzo0O5s/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "Goof Troop episode from a fun channel the parent picked; it is a cartoon about a boy's crush with gentle, age-appropriate content and no banned topics or advertising focus, though it teaches little. Topic tag animals is a loose fit since Goof Troop is an animated show about anthropomorphic characters.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:18Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "n5lwtRSwTqY",
+      "title": "The Roulette of OP ITEM in Hide and Seek!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 858,
+      "published_at": "2026-05-29T07:42:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/n5lwtRSwTqY/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft video, the parent's one allowed exception to the gaming ban, and it is a silly, friendly hide-and-seek game with no scary or crude content. It is entertainment with little to learn, and approved since it is from a fun channel.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:20Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "m-eW0HpIFp0",
+      "title": "NOOB vs PRO: WATER HOUSE BUILD CHALLENGE in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2291,
+      "published_at": "2026-05-26T05:54:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/m-eW0HpIFp0/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent specifically exempts from the gaming ban. It is silly, loud, and not horror or crude, so it is approved as fun entertainment; the title's 'challenge' wording is a building competition, not a dangerous challenge.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:21Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "G0WIo8d6jaQ",
+      "title": "OVERPOWERED IRONMAN Speedrunner VS Hunter in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1141,
+      "published_at": "2026-05-23T01:41:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/G0WIo8d6jaQ/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video from the parent's approved exception, with silly superhero-style play and no horror, crude, or grown-up content. It is entertainment with little to learn, which is acceptable for a fun channel.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:22Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "gu_xiQyFWhs",
+      "title": "NOOB vs PRO: SAFEST SUBMARINE HOUSE TO PROTECT FAMILY!!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2386,
+      "published_at": "2026-05-17T03:07:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/gu_xiQyFWhs/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, the one allowed exception to the gaming ban, and its silly, loud style is fine. It is entertainment with little to learn, but it has no scary, crude, or grown-up content in the description, so it is approved for this fun channel.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:23Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "sbn-vC02XcE",
+      "title": "500 Million Year Button",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 915,
+      "published_at": "2026-05-16T03:25:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/sbn-vC02XcE/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, the parent's named gaming exception, and its silly premise about a button trapping them in another dimension is not horror or crude. It is a fun-channel video with little learning value, so it is approved on entertainment grounds.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:24Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "5bH1T7ZwmjA",
+      "title": "MUTANT Speedrunners VS Hunter in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 956,
+      "published_at": "2026-05-13T03:45:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/5bH1T7ZwmjA/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video from the parent's approved exception, with silly, non-horror play and no crude content. It is entertainment with little to learn, so the low score is honest, but it fits the fun-channel rules.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:25Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "DXEpq5DxtL0",
+      "title": "Minecraft, But My Family Is A Block...",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 731,
+      "published_at": "2026-05-07T06:16:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/DXEpq5DxtL0/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, an approved exception to the gaming ban, with a silly, harmless storyline about pets and houses. It has little educational value, but it is fun-channel content with no frightening, crude, or commercial focus beyond the usual shop link.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:30Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "YO4RIqgFXW0",
+      "title": "JJ's RICH vs Mikey's POOR Secret Underground Base Batte in Minecraft!!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1518,
+      "published_at": "2026-05-03T00:39:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/YO4RIqgFXW0/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent specifically allowed despite the gaming ban. It is a silly base-building and treasure-stealing competition with no horror, crude, or grown-up content, and the merchandise link is ordinary channel boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:31Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "Iq8JpsRaDTU",
+      "title": "Secretly Using CREATIVE MODE in Minecraft Ep6",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 576,
+      "published_at": "2026-04-30T13:51:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/Iq8JpsRaDTU/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent explicitly allows as a fun-channel exception despite the gaming ban. The silly race storyline has no horror, crude, or grown-up content, and the merchandise link is ordinary channel boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:33Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "YAY8upKJKQQ",
+      "title": "Secretly Using CREATIVE MODE in Minecraft Ep5",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 737,
+      "published_at": "2026-04-25T23:06:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/YAY8upKJKQQ/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent explicitly exempted from the gaming ban; its silly, loud style and a mild prank premise are acceptable, with no horror, crude, or grown-up content described. It is entertainment with little educational value, but the channel is a trusted fun pick.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:34Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "8H_NAc75pas",
+      "title": "NOOB vs PRO Doomsday Bunker Survival Battle on a Volcanic Island in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2286,
+      "published_at": "2026-04-25T06:58:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/8H_NAc75pas/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent explicitly exempts from the gaming ban; it is a silly survival-building game with lava and no horror or crude content, and the merch link is ordinary boilerplate.",
+      "educational_score": 3,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:35Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "EFwWnC1xbx4",
+      "title": "Secretly Using CREATIVE MODE in Minecraft Ep4",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 640,
+      "published_at": "2026-04-20T22:46:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/EFwWnC1xbx4/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, the parent's one allowed gaming exception; its silly shipwreck treasure storyline is fine for the child, though it offers little learning and the shop link is ordinary channel boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:36Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "zdvwklqyAeU",
+      "title": "JJ and Mikey WENT INSIDE Friends’ Bodies and SAW EVERYTHING in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2121,
+      "published_at": "2026-04-18T02:07:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/zdvwklqyAeU/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent specifically exempts from the gaming ban and allows for its silly, loud style. The description shows nothing frightening, crude, or grown-up, and the merchandise link is ordinary boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:37Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "FgtvasYvdTg",
+      "title": "Secretly Using CREATIVE MODE in Minecraft Ep3",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 749,
+      "published_at": "2026-04-15T10:07:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/FgtvasYvdTg/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent explicitly allows despite the gaming ban. It is silly, has no horror or crude content, and the shop link is ordinary channel boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:37Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "rhNeUpzi-10",
+      "title": "Secretly Using CREATIVE MODE in Minecraft Ep2",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 826,
+      "published_at": "2026-04-13T10:45:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/rhNeUpzi-10/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent has specifically exempted from the gaming ban; it is silly and not built around horror or crude themes. It has little educational value, but as a fun-channel video it is good-quality, non-frightening entertainment.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:38Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "P9dHV-PXtss",
+      "title": "Secretly Using CREATIVE MODE in Minecraft Ep1",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 842,
+      "published_at": "2026-04-10T23:39:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/P9dHV-PXtss/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, the parent's named exception to the gaming ban, with a silly, non-frightening premise and no crude or horror content. It is entertainment with little learning value, but the parent picked this channel for fun.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:39Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "wTH7nrFpDsk",
+      "title": "Players Simulate Civilization in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 3095,
+      "published_at": "2026-04-03T23:58:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/wTH7nrFpDsk/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent specifically exempted from the gaming ban, and its silly competition-style content has no violence, horror, or crude themes. It is entertainment with little to learn, approved as a fun-channel video.",
+      "educational_score": 3,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:40Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "qNxpi1pNuUw",
+      "title": "Crafting the STRONGEST Sword Ever!【MINECRAFT PART 24】",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 807,
+      "published_at": "2026-03-28T11:30:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/qNxpi1pNuUw/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft video, one of the parent's named exceptions to the gaming ban, about crafting a Netherite sword in a silly, upbeat style with no horror, crude content, or sales pitch beyond routine shop boilerplate. It is fun-channel entertainment with little educational value, but it meets the approval conditions.",
+      "educational_score": 3,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:42Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "lIHc-PW8Z9Q",
+      "title": "This Secret Hidden Door Was TOO Funny lol【MINECRAFT PART 23】",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 841,
+      "published_at": "2026-03-28T11:15:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/lIHc-PW8Z9Q/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft video, which the parent explicitly exempts from the gaming ban; it is silly and playful with a zombie-cure storyline but no horror, crude humor, or grown-up themes, so it is approved as fun entertainment.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:43Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "mhQURd00e5Q",
+      "title": "We Got Trapped in the Snow.【MINECRAFT PART 22】",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 833,
+      "published_at": "2026-03-28T11:00:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/mhQURd00e5Q/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft video, one of the parent-approved exceptions to the gaming ban, and it is silly, calm gameplay about building an igloo base with no scary, crude, or grown-up content. Its educational value is low, but it is a fun-channel video that is good-quality entertainment for the child.",
+      "educational_score": 3,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:44Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "biC-OtFcKxA",
+      "title": "Getting TONS of Treasure With This Method!【MINECRAFT PART 21】",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1059,
+      "published_at": "2026-03-28T01:38:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/biC-OtFcKxA/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft video, one of the parent's named exceptions to the gaming ban, and it is silly, loud, and not built around horror or crude themes. It is a fun-channel video with little educational content, but it is good-quality entertainment and not mainly an advertisement.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:45Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "Qt9yu9y6NJw",
+      "title": "Crying Over a Family Farewell...【MINECRAFT PART 20】",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 672,
+      "published_at": "2026-03-28T01:35:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qt9yu9y6NJw/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent explicitly allows despite the gaming ban. The description shows a silly treehouse-building story with only standard shop boilerplate, so it is approved as fun entertainment with low educational value.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:47Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "UtssAozXzZ8",
+      "title": "Building the World's Biggest Jungle Treehouse Part 19【MINECRAFT PART 19】",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 800,
+      "published_at": "2026-03-28T01:31:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/UtssAozXzZ8/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft video, the one allowed exception to the gaming ban, and it is a silly building adventure with nothing frightening or crude described. It is entertainment with little to learn, and the shop link is just channel boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:48Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "0xI7rm9HJtQ",
+      "title": "We Kicked Out of the Planet",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1970,
+      "published_at": "2026-03-21T05:43:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/0xI7rm9HJtQ/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft video, the one allowed exception to the gaming ban, and its silly storyline about being framed and exiled to the moon contains no scary, crude, or grown-up material. It has little educational value, but it is fine entertainment for a fun channel the parent chose.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:49Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "6Ct0b3PT3AQ",
+      "title": "Mikey POOR vs JJ RICH POLICE STATION Build Battle in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2875,
+      "published_at": "2026-03-14T13:09:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/6Ct0b3PT3AQ/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft build battle from the Maizen channel, which the parent specifically exempted from the gaming ban; it is silly, not horror-based, and has no crude content. It has little educational value, but as a fun-channel video it is acceptable.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:50Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "uezarwaTOhk",
+      "title": "PARKOUR CIVILIZATION",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 4763,
+      "published_at": "2026-03-07T08:01:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/uezarwaTOhk/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Minecraft video from the Maizen channel, which the parent explicitly exempts from the gaming ban. It is a silly parkour challenge with no horror, crude, or grown-up content, so it is approved as fun entertainment with little educational value.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:53Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "pznPnWdMK0Y",
+      "title": "Pillager vs Security Inside Bed!!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1570,
+      "published_at": "2026-03-02T11:01:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/pznPnWdMK0Y/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent explicitly allows despite the gaming ban; its silly survival-adventure style with Pillagers is acceptable and the merchandise link is only boilerplate.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:55Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "94rHafoeHms",
+      "title": "100 Days, But Plane Crash!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 3860,
+      "published_at": "2026-02-23T11:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/94rHafoeHms/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a Maizen Minecraft survival video, the one allowed exception to the gaming ban, with a silly style the parent accepts. The mention of 'we might not be alone' is mild and not horror-focused, and the shop link is normal channel boilerplate, so it is approved as fun-channel entertainment with little educational value.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:29:56Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "gr9_Hutt2Rg",
+      "title": "JJ Pranked Mikey In Human Fall Flat!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 616,
+      "published_at": "2026-02-02T06:17:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/gr9_Hutt2Rg/maxresdefault.jpg",
+      "made_for_kids": false,
+      "kind": "fun",
+      "reason": "This is a JJ and Mikey Maizen video, one of the parent's named exceptions to the gaming ban, and it is silly, playful Human Fall Flat gameplay with no horror, crude, or grown-up content. It has little educational value, but it is fine as fun-channel entertainment.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-16T19:30:12Z",
       "last_shown": null,
       "shown_count": 0
     }
