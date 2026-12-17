@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:30:13Z",
+  "updated": "2026-12-17T15:52:02Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -34839,6 +34839,334 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T19:30:11Z"
+    },
+    {
+      "id": "mYlZ5aDZxFs",
+      "title": "Celebrate the Winter Holidays with Pentatonix! ❄️🎵 Listen to their Favorite PBS KIDS Holiday Music!",
+      "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+      "channel_title": "PBS KIDS",
+      "duration_seconds": 24,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-17T15:50:20Z"
+    },
+    {
+      "id": "5aeVs66amsE",
+      "title": "Phineas and Ferb, The Fashion Gurus that Personifies Summer! 👗☀️  | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 161,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-17T15:50:20Z"
+    },
+    {
+      "id": "tmaLt5DqGXY",
+      "title": "Christmas Parade GONE WRONG 🎄👹 | Scooby-Doo! Haunted Holidays | @wbkids",
+      "channel_id": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channel_title": "WB Kids",
+      "duration_seconds": 306,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Scooby-Doo clip built around an evil snowman and a haunted, spooky holiday theme, which reads as scary monster content the parent did not name as acceptable. It also has little educational value, so I am rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "cartoons"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:50:38Z"
+    },
+    {
+      "id": "cD-YsXco7Mk",
+      "title": "JJ Steal From Mikey",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 637,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen Minecraft video is built around a prank, which the parent banned, and the exception for Maizen videos does not cover prank-centered content. Rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "pranks"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:50:41Z"
+    },
+    {
+      "id": "eK2uxHnhgOw",
+      "title": "DINOSAURS SECURITY HOUSE BUILD CHALLENGE – SAFEST BASE TO PROTECT THE FAMILY",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2099,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen Minecraft video is built around a rampaging-dinosaur escape scenario with a 'challenge' title, which the parent bans, and its premise is frightening and threatening rather than the silly, lighthearted style the parent allows. Rejecting it since the description frames it as a dangerous attack, not a fun build.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:50:58Z"
+    },
+    {
+      "id": "regYKSFjGqk",
+      "title": "DEATH LOOP...",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 928,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent exempts from the gaming ban, but this one is built around a home-invasion threat where someone breaks in to 'take him and Mikey out,' a scary premise that conflicts with the exemption's requirement to reject horror-style or scary-monster content.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:00Z"
+    },
+    {
+      "id": "oaSNBz4qMQY",
+      "title": "We Found A Scary Hidden Paintings in Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 785,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent exempts from the gaming ban, but its description centers on a terrible monster sealed in a cursed painting and a dark secret, which is built around scary monster content the parent excludes. Rejecting it given the frightening framing.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:06Z"
+    },
+    {
+      "id": "O5AMfwYXN4s",
+      "title": "Dark JJ vs. Security House Battle - Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1349,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which is the allowed exception to the gaming ban, but its premise is a villain battle against Dark JJ, a prison escapee, and the description gives too little detail to confirm it avoids the scary or dark-villain content the parent excluded, so I'm rejecting it as a precaution.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:15Z"
+    },
+    {
+      "id": "MmFDpI-DZ8g",
+      "title": "Best of Roblox 2025",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 8403,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a 140-minute Roblox gaming compilation, and gaming is banned by the parent except for the Maizen JJ and Mikey Minecraft videos, which this is not. The Minecraft tag does not change that the title and description are about Roblox.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:18Z"
+    },
+    {
+      "id": "ZNvlOFxNk4U",
+      "title": "NOOB VS PRO: DEER CULT HOUSE BUILD CHALLENGE in Minecraft 99 Nights in a Forest!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1296,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen video is set in '99 Nights in a Forest' and the title mentions a 'Deer Cult', which suggests a horror survival theme with scary monsters. The Maizen exception does not cover videos built around horror or scary monsters, and the information is too thin to confirm otherwise.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:27Z"
+    },
+    {
+      "id": "DHbQk9GM1k4",
+      "title": "INFECTED OCEAN...",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1193,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent allows, but its premise is a monstrous 'Infected Ocean' that withers anything touching it, which leans toward the horror and scary-monster content the parent excludes for these videos. With no transcript or further detail to confirm it is silly rather than frightening, I reject it.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:32Z"
+    },
+    {
+      "id": "Zi7_j7uCtHE",
+      "title": "BACKROOMS...",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 3576,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Maizen Minecraft video is built around the Backrooms horror game Apeirophobia and is described as creepy and watched-feeling, so it is a horror-themed video the parent's exception does not cover. Rejected.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:33Z"
+    },
+    {
+      "id": "AkyOS1_wWU4",
+      "title": "LONGEST DUSTY ROAD in Roblox!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 770,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Roblox video, and the parent's exception covers only the Maizen Minecraft videos, so gaming is banned here. The Roblox setting also doesn't match the exception the parent described.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:38Z"
+    },
+    {
+      "id": "Ecto6YCyKRc",
+      "title": "WEEPING VILLAGER...",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1143,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent exempts from the gaming ban, but its title and description center on a cursed statue that turns things to stone, a horror-style monster premise the parent's guidance says to reject. Because the content is unclear from the thin details and the premise leans scary, I am rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:41Z"
+    },
+    {
+      "id": "UuVrRk2mCWI",
+      "title": "it lurks...",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1572,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen video, but its title and description show it is built around a spooky, scary game with horror-style suspense, which the parent's exception for Maizen videos does not cover. Rejected as built around scary content.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:42Z"
+    },
+    {
+      "id": "Q9P02z8c3Zg",
+      "title": "LOCKED on SKYBLOCK As VAMPIRE BABY",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1455,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen Minecraft video, which the parent allows, but its premise of playing as baby vampires with a 'Locked' theme leans toward horror-style content that the parent's exception excludes, and the description is too thin to confirm it stays silly rather than scary.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:43Z"
+    },
+    {
+      "id": "OCOpGzep8hI",
+      "title": "Surviving 100 DAYS in The Roblox Forest!",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1557,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Roblox video, not one of the Maizen JJ and Mikey Minecraft videos the parent exempted, and gaming is banned. It also centers on a mysterious monster lurking in a forest, which is the kind of scary content the parent rules out.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:47Z"
+    },
+    {
+      "id": "nuII-eeGZEM",
+      "title": "The House Where a Dangerously Insane Person Lives Is Terrifying【MINECRAFT PART 9】",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1170,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Although this is from the Maizen channel, the title and framing center on a 'dangerously insane person' and 'terrifying' content, which is horror-style material the parent's guidance excludes for Maizen videos. The description gives no sign of a calmer, lighter video, so I'm rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:55Z"
+    },
+    {
+      "id": "kF03foHWHr0",
+      "title": "Scary Myths Only Mobs know vs. Security House Battle - Minecraft",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 1049,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Although this is a Maizen Minecraft video, which the parent allows, the title and description center on scary myths and a strange, eerie mystery involving mobs. That makes it built around horror or scary monsters, which the exception does not cover, so it is rejected.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-17T15:51:58Z"
     }
   ]
 }
