@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:52:02Z",
+  "updated": "2026-12-18T15:48:33Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -35167,6 +35167,148 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-17T15:51:58Z"
+    },
+    {
+      "id": "I4zsk_RWI8o",
+      "title": "\"Favorite Christmas Feeling\" Music Video | Mickey's Home Alone Special! 🎄🎵 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 53,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-18T15:47:52Z"
+    },
+    {
+      "id": "dmPnyF86-UU",
+      "title": "🤩 Heroes United | Disney Jr. Africa",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 45,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-18T15:47:52Z"
+    },
+    {
+      "id": "UeHKy0fNwm4",
+      "title": "🐾 Pawesome New Episodes | Superkitties | Disney Jr. Africa",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 30,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-18T15:47:52Z"
+    },
+    {
+      "id": "TqTATmmxZ40",
+      "title": "AD | The Magical Arendelle Snowflake ❄️ | Anna, Elsa, Olaf, & Others! | Frozen",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 89,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-18T15:47:52Z"
+    },
+    {
+      "id": "6qSeiuxn-Tc",
+      "title": "Doctor Doom's Backstory Explained 🏰👑🧙‍♂️ | Marvel’s Doctor Doom vs. The Avengers",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 50,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-18T15:47:52Z"
+    },
+    {
+      "id": "OFbb_SErVdw",
+      "title": "Ahsoka Takes on the Darksaber! ⚔️ | Star Wars: The Clone Wars",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 122,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-18T15:47:52Z"
+    },
+    {
+      "id": "_4JRI7CW_wk",
+      "title": "🎶 CHRISTMAS CAROLS | Learn, Sing & Have Fun! | Educational Videos for Children | @HappyLearningEN",
+      "channel_id": "UC8eJxPzmvTb12v7LlZUJcLQ",
+      "channel_title": "Happy Learning English",
+      "duration_seconds": 1120,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted educational channel's Christmas carol singalong that teaches the meaning of Christmas symbols and traditions and English through songs, with calm, child-friendly content and no banned material. It is more music and holiday fun than core science or math, so the score is moderate.",
+      "educational_score": 6,
+      "topics": [
+        "music",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-18T15:48:20Z"
+    },
+    {
+      "id": "F2zvng0fjdQ",
+      "title": "Construction Engineer | Educational Videos | Cartoons for Kids | Sheriff Labrador",
+      "channel_id": "UCXIvAXVdbUDzIFhVwB9RR-g",
+      "channel_title": "Sheriff Labrador - Kids Cartoon",
+      "duration_seconds": 403,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search and a generic cartoon with a 'scary monster' in a crumbling house; the safety-talk framing is thin and the value of the content is unclear. It is not one of the named shows, so the cartoon-action allowance does not apply and it falls short of the educational threshold.",
+      "educational_score": 4,
+      "topics": [
+        "science",
+        "safety"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-18T15:48:28Z"
+    },
+    {
+      "id": "y3jDcj6wkFM",
+      "title": "Pneumatic Machine - Engineer a DIY Air Pressure Powered STEM Project for Kids",
+      "channel_id": "UC8l_UPHzp27NZuEF6CHyaZA",
+      "channel_title": "STEM Inventions",
+      "duration_seconds": 275,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A found-by-search DIY air-pressure STEM build with real science content, but the description is heavy with affiliate shopping links for syringes, tubing and wheels, and the channel is unvetted, so it reads as partly a product pitch and the parent's bar requires rejecting when unsure.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-18T15:48:29Z"
+    },
+    {
+      "id": "aNcEvJ-BYhA",
+      "title": "\"Best STEM Toys for Kids 7-10 | Educational Science, Technology, Engineering & Math Toys\"",
+      "channel_id": "UCL3MoxdBUw84VhPDUQ2ISIw",
+      "channel_title": "Living With Eve",
+      "duration_seconds": 449,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel, this is a showcase of named products with affiliate and shop links throughout, so it reads as mainly a product sales pitch aimed at ages 7-10 rather than a calm, clearly narrated lesson for a 6-year-old. Its educational value is thin, so it is rejected.",
+      "educational_score": 3,
+      "topics": [
+        "toy unboxing",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-18T15:48:30Z"
     }
   ]
 }
