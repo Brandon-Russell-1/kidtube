@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:48:33Z",
+  "updated": "2026-12-19T15:02:03Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -35309,6 +35309,262 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-18T15:48:30Z"
+    },
+    {
+      "id": "X6Me2xLmrKw",
+      "title": "LEGO Marvel Avengers: Code Red | Full Episode | @MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 2619,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-19T14:59:53Z"
+    },
+    {
+      "id": "1TR6vgyhyR8",
+      "title": "Winter Solstice  DIY Activity",
+      "channel_id": "UCjxu5mHqZnVlb_8-Zjv-D1A",
+      "channel_title": "GenerationGenius",
+      "duration_seconds": 178,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 3.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-19T15:00:45Z"
+    },
+    {
+      "id": "iORqqWa3jVA",
+      "title": "Meet Beef Roger Crummchuk 💚 | Hexed",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 119,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-19T15:00:45Z"
+    },
+    {
+      "id": "VO4FtU8XTGI",
+      "title": "Decorate a Holiday Tree! 🎄 Gabby's Dollhouse: Makers and Bakers Holiday | Netflix Playground",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 137,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.3 min; the minimum is 3 min.",
+      "screened_at": "2026-12-19T15:00:45Z"
+    },
+    {
+      "id": "jmJ_P45METY",
+      "title": "Nickelodeon Orange Carpet All Access: Angry Birds 3 | Nickelodeon",
+      "channel_id": "UC5M_h2S8Ldoc9M6f7B-_m6A",
+      "channel_title": "Nickelodeon",
+      "duration_seconds": 151,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-19T15:00:45Z"
+    },
+    {
+      "id": "w0FNie0cNvc",
+      "title": "The Thundermans: Undercover's GROSSEST Moments 🤢 | 45 Minutes | Nickelodeon",
+      "channel_id": "UC5M_h2S8Ldoc9M6f7B-_m6A",
+      "channel_title": "Nickelodeon",
+      "duration_seconds": 2721,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a fun-channel compilation of gross-out moments from The Thundermans, and the parent's guidance rejects gross-out humor. It is also a Nickelodeon promo-heavy upload with thin substance and no educational value for this child.",
+      "educational_score": 1,
+      "topics": [
+        "gross-out humor"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:05Z"
+    },
+    {
+      "id": "I08O3YsHey0",
+      "title": "Teeny Turtles SAVE the City! 🐢🚨 | Teeny Mutant Ninja Turtles | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 2002,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Teeny Mutant Ninja Turtles is not on the parent's approved cartoon list, and this is a compilation of action and chaos with a large amount of app and product promotion in the description. A fun-channel video can be approved if it is good entertainment and not mainly an advertisement, but this one is built around ad-style promotion, so I reject it.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:08Z"
+    },
+    {
+      "id": "bl75XL4pH-A",
+      "title": "Ninja Turtles Fighting Together as a FAMILY! 💞 4 Hours | TMNT 2012",
+      "channel_id": "UCTsgmnXbWotzbR36vU0YPrA",
+      "channel_title": "Teenage Mutant Ninja Turtles",
+      "duration_seconds": 9988,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a 166-minute compilation of Teenage Mutant Ninja Turtles battle clips from the official channel, which is a fun-channel pick, but the title and description emphasize fighting and the content is mostly unverified action with no transcript to confirm it stays within the cartoon-action guidance. With no way to check the episodes for gore or frightening material and an unusually long runtime, I cannot confidently approve it.",
+      "educational_score": 1,
+      "topics": [],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:09Z"
+    },
+    {
+      "id": "AV6YJVgGmps",
+      "title": "Shop Till You Drop! 🤑🛍️ | Teen Titans Go! | #KidsCartoons @dckids",
+      "channel_id": "UCyu8StPfZWapR6rfW_JgqcA",
+      "channel_title": "DC Kids",
+      "duration_seconds": 2145,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This Teen Titans Go! episode is built around shopping hauls and bargain-hunting, which reads as a product showcase rather than a named cartoon's adventure content, and it offers little educational value. The channel is a fun pick, but the video is mainly a shopping-focused sales-style piece, so I reject it.",
+      "educational_score": 1,
+      "topics": [
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:12Z"
+    },
+    {
+      "id": "57go7yzxjds",
+      "title": "What is a Solar System | Planets for Kids",
+      "channel_id": "UCfNE0mi5DnyXkxGexOej9rQ",
+      "channel_title": "Toy Time Town",
+      "duration_seconds": 538,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A kids' space video covering the solar system, planets, and dwarf planets, which fits the parent's science and space interests, though it is a cartoon-style production with a catchy song and no transcript to confirm calm narration. Found by search from an unvetted channel, it is approved on a moderate educational score since the description shows no scary, banned, or sales-pitch content.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "space"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:41Z"
+    },
+    {
+      "id": "dO8TNGX5Ug4",
+      "title": "Solar System for Kids 🌍 Color and Discover Planets",
+      "channel_id": "UCltN1illHSguno1gokRShxA",
+      "channel_title": "Leo’s Playtime",
+      "duration_seconds": 602,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm coloring video that names the planets and shares basic facts about the solar system, which fits the parent's science and art interests. It comes from an unvetted channel, but nothing in the listing suggests scary, violent, or commercial content, and the educational value is modest, so it scores 6.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:44Z"
+    },
+    {
+      "id": "NDvsdrTGVFM",
+      "title": "Solar System Adventure 🌍🪐 Planets, Space and Fun Facts for Kids",
+      "channel_id": "UC9ldJzDyA_k1uDqKD6saAjA",
+      "channel_title": "ChupiChapa",
+      "duration_seconds": 740,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The description is a generic space overview that could be educational, but the tags are mostly unrelated alphabet, toy and playhouse terms, and the channel is unvetted and found by search. The content is too thin and inconsistent to confirm it is substantive space teaching, so I'm rejecting it.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:45Z"
+    },
+    {
+      "id": "J_PAtyb7tEg",
+      "title": "Learn about the planets in our solar system for Kids with Ryan!",
+      "channel_id": "UChGJGhZ9SOOHvBB0Y4DOO_w",
+      "channel_title": "Ryan's World",
+      "duration_seconds": 513,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The title suggests a planets lesson, but this unvetted search result has a thin description, no transcript, and tags pointing to toy reviews and a planets song, so I cannot confirm it is calm, clearly narrated, and free of product showcasing or loud, frantic editing.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:51Z"
+    },
+    {
+      "id": "i7Jz9mAeXTQ",
+      "title": "Learn the 8 Planets 🪐 of the Solar System | Educational Kids Video with Play Doh",
+      "channel_id": "UCwAHsMcRD0O0K59HUP5KRfQ",
+      "channel_title": "AlphaColor Kids - Kids Learning Videos",
+      "duration_seconds": 820,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Space content matches the parent's science priority and the play-doh crafting is gentle, but the channel is unvetted and found by search, and the description says it covers 'fun facts' with little detail about the real footage, so it's too thin to confirm it's calm, clearly narrated and substantive enough to meet the 7+ bar for learning videos.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:01:54Z"
+    },
+    {
+      "id": "Rvp58MvOsMo",
+      "title": "discover Solar System and Fun Facts with Activity Puzzle for Toddlers | Planets Video for Kids",
+      "channel_id": "UC9ldJzDyA_k1uDqKD6saAjA",
+      "channel_title": "ChupiChapa",
+      "duration_seconds": 617,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The video covers the solar system and planet names, a wanted science topic, but it is from an unvetted YouTube search channel and its description and tags are heavy with subscribe prompts and generic toddler keywords, so the content is thin and unclear. Given the uncertainty about its style and substance, I am rejecting it.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:02:00Z"
+    },
+    {
+      "id": "wxYhaQb6kq0",
+      "title": "Planets and Moon for Kids | Solar System for Kids",
+      "channel_id": "UCfNE0mi5DnyXkxGexOej9rQ",
+      "channel_title": "Toy Time Town",
+      "duration_seconds": 332,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm-ish educational space video about planet sizes and how each would look in our sky, with cartoon planets and no violence or scary content. Found by search from an unvetted channel, so the score is held to 6 and the topic is set to science, though its talking-cartoon style is somewhat busy and the content is fairly light on substance.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-19T15:02:02Z"
     }
   ]
 }
