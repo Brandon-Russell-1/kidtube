@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:02:03Z",
+  "updated": "2026-12-20T15:17:08Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -35565,6 +35565,86 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-19T15:02:02Z"
+    },
+    {
+      "id": "YZMXaBbRCUU",
+      "title": "AD | Fizzing, Foaming Fun with the Nat Geo Amazing Reactions Chemistry Set! 🧪 | Nat Geo Kids",
+      "channel_id": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channel_title": "Nat Geo Kids",
+      "duration_seconds": 164,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-20T15:16:35Z"
+    },
+    {
+      "id": "-mERwGGzA8o",
+      "title": "Lightning McQueen and Sally Share a Moment and Drive off Together 🌄❤️ | Pixar Cars | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 76,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.3 min; the minimum is 3 min.",
+      "screened_at": "2026-12-20T15:16:35Z"
+    },
+    {
+      "id": "ZVoa2489SfY",
+      "title": "The Miraculers Gather for Chrysalis! 👀📚 | Miraculous Ladybug | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 73,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-20T15:16:35Z"
+    },
+    {
+      "id": "YqA1Mw5aB5c",
+      "title": "What Do Astronauts Do All Day in Space?",
+      "channel_id": "UCrX7ZZOWiInansz-3Mf73oQ",
+      "channel_title": "Kids Sports Network",
+      "duration_seconds": 397,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-20T15:16:35Z"
+    },
+    {
+      "id": "dZS_UvmyeOw",
+      "title": "Blippi and Meekah Become NASA Astronauts! | Educational Videos for Kids | Blippi and Meekah Kids TV",
+      "channel_id": "UCx3RchaoRFpDpB60x7xRREw",
+      "channel_title": "Meekah - Educational Videos for Kids",
+      "duration_seconds": 1112,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found via search from an unvetted channel; the description and tags are heavily promotional (shop, subscription and merchandise links) and the content is a generic Blippi-style visit with little verifiable substance, and no transcript was available to confirm calm, clear narration. Rejecting under the stricter standard for unvetted channels.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-20T15:17:05Z"
+    },
+    {
+      "id": "3JuKR7jf46o",
+      "title": "The History of Space Exploration: a Timeline",
+      "channel_id": "UCfgmQcgu8qUp8r8Yma-6iVw",
+      "channel_title": "Space Junkies",
+      "duration_seconds": 964,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel; the description mentions a 'heart-breaking tragedy' and canine astronauts, and the sparse details (no transcript, no clear narration style) leave it unclear whether it is calm and age-appropriate for a 6-year-old. Space history is a wanted topic, but the uncertainty means rejecting it.",
+      "educational_score": 6,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-20T15:17:06Z"
     }
   ]
 }
