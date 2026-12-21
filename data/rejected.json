@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:17:08Z",
+  "updated": "2026-12-21T19:00:16Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -35645,6 +35645,89 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-20T15:17:06Z"
+    },
+    {
+      "id": "EI4rjI9IHTQ",
+      "title": "🎄🎶 WE WISH YOU A MERRY CHRISTMAS | Celebrate CHRISTMAS singing | @HappyLearningEN",
+      "channel_id": "UC8eJxPzmvTb12v7LlZUJcLQ",
+      "channel_title": "Happy Learning English",
+      "duration_seconds": 140,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.3 min; the minimum is 3 min.",
+      "screened_at": "2026-12-21T18:59:51Z"
+    },
+    {
+      "id": "pEbcHFKLQ-o",
+      "title": "🎄 3 Amazing Christmas Facts You Didn’t Know! | Educational Videos for Children | @HappyLearningEN",
+      "channel_id": "UC8eJxPzmvTb12v7LlZUJcLQ",
+      "channel_title": "Happy Learning English",
+      "duration_seconds": 0,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-21T18:59:51Z"
+    },
+    {
+      "id": "Cu6WKECp1Uw",
+      "title": "\"Twelve Pies of Christmas\" Song from Mickey Mouse Clubhouse+! 🥧🥰 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 58,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-21T18:59:51Z"
+    },
+    {
+      "id": "aszP8sUNfrk",
+      "title": "\"Party In the Gazebo\" Song from Mickey Mouse Clubhouse+! 🎉🐾 |  Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 122,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-21T18:59:51Z"
+    },
+    {
+      "id": "xx_HB37TXTE",
+      "title": "Carnivore vs Herbivore Dinosaurs | Let's Draw & Color 8 Dinosaurs and Learn Fun Dinosaur Facts!",
+      "channel_id": "UC3sqc3mJRBJVYUKD240K8ig",
+      "channel_title": "Hello Everything!",
+      "duration_seconds": 448,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by open search from an unvetted channel, with thin information: no transcript or tags and a description that is mostly shop, sticker, and link boilerplate. It is a drawing video about dinosaurs with some incidental facts, which has modest educational value, and the available details are too thin to confirm it is calm and well narrated, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "animals",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-21T19:00:13Z"
+    },
+    {
+      "id": "CUrbYtBKnS4",
+      "title": "What’s That Dinosaur? 🦖🦕 Learn Dinosaur Names & Sounds for Toddlers (First Words, ESL)",
+      "channel_id": "UCIGBDRaeA9GJUHItC71iXOg",
+      "channel_title": "Ms. B Early Education ",
+      "duration_seconds": 537,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm, clearly narrated toddler video teaching dinosaur names and sounds and building vocabulary, which fits the parent's interest in dinosaurs and early reading. It is aimed at ages 1-4, so it is somewhat young for a 6-year-old and scores moderately for learning, but it has no violence, scary content, or sales pitch.",
+      "educational_score": 6,
+      "topics": [
+        "dinosaurs",
+        "reading",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-21T19:00:14Z"
     }
   ]
 }
