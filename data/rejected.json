@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:00:16Z",
+  "updated": "2026-12-22T16:49:32Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -35728,6 +35728,145 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-21T19:00:14Z"
+    },
+    {
+      "id": "42O2Kr_FUaM",
+      "title": "Kids React to the Cutest Winter Animals! | Nat Geo Kids",
+      "channel_id": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channel_title": "Nat Geo Kids",
+      "duration_seconds": 85,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.4 min; the minimum is 3 min.",
+      "screened_at": "2026-12-22T16:49:06Z"
+    },
+    {
+      "id": "uw2WE9-G2AM",
+      "title": "AD | The Holiday Frozen Gift Challenge!",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 89,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-22T16:49:06Z"
+    },
+    {
+      "id": "pCZz3vDrYO0",
+      "title": "Zed & Addison vs. a Cursed Karaoke Machine! 😱🎤 | ZOMBIES: The Re-Animated Series S2 | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 78,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.3 min; the minimum is 3 min.",
+      "screened_at": "2026-12-22T16:49:06Z"
+    },
+    {
+      "id": "H8bP29MGi14",
+      "title": "Sea Animals With Miss Katie | Toddler Learning + Kids Songs & Ocean ABC Phonics Song",
+      "channel_id": "UCI3dKg_6NBxzy9VrhyaoduQ",
+      "channel_title": "Miss Katie's Class- Toddler Learning Videos",
+      "duration_seconds": 768,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-22T16:49:06Z"
+    },
+    {
+      "id": "QP0i6zAb5Tg",
+      "title": "Top Winter Holiday Moments COMPILATION ☃️❄️ Part 1 | Sesame Street, Super Why & More! | PBS KIDS",
+      "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+      "channel_title": "PBS KIDS",
+      "duration_seconds": 2600,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted PBS KIDS compilation of calm, educational clips from shows like Sid the Science Kid, Super Why, and Dinosaur Train, covering winter and holiday themes with no scary, violent, or banned content. It is mostly incidental learning rather than focused teaching, so the score is moderate.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "reading",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-22T16:49:13Z"
+    },
+    {
+      "id": "9_QIjt-9JLg",
+      "title": "Water Table Play with Sea Animals Toys and Learn Different Types of Sea Animal Names and Videos.",
+      "channel_id": "UCRaC_9WVNkT7D4XJrK713Mw",
+      "channel_title": "Kiddos World TV",
+      "duration_seconds": 546,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This unvetted search result is a toy play video with sea animal figures in a water table, which is an allowed-but-little topic. Its description is thin and offers little beyond naming toys, so there is not enough substance to confirm real educational value for a 6-year-old.",
+      "educational_score": 4,
+      "topics": [
+        "animals",
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-22T16:49:27Z"
+    },
+    {
+      "id": "NMRoFw6Ih5s",
+      "title": "Guess 100 Sea Animals in 3 Seconds 🐬🦑 | Easy, Medium, Hard, Impossible",
+      "channel_id": "UCUBSTJf4MSrnohk1Ghc4Pcg",
+      "channel_title": "Quiz Blitz",
+      "duration_seconds": 835,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a timed guessing-challenge quiz from an unvetted channel found by search, built around a challenge format the parent bans, with a description that is mostly a list of links to other quizzes. It has only thin incidental animal-name learning, so I am rejecting it.",
+      "educational_score": 4,
+      "topics": [
+        "animals",
+        "challenge"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-22T16:49:29Z"
+    },
+    {
+      "id": "gVeO940dpmo",
+      "title": "What's That Animal? 🌊🐋 Learn Ocean Animals Names & Sounds for Toddlers (First Words, ESL)",
+      "channel_id": "UCIGBDRaeA9GJUHItC71iXOg",
+      "channel_title": "Ms. B Early Education ",
+      "duration_seconds": 756,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a toddler-level ocean animal names and sounds video from an unvetted search result, aimed at much younger children than this six-year-old and offering little substance for him. Its educational value is limited to basic vocabulary, so it scores low and is rejected as too thin and not at the child's level.",
+      "educational_score": 5,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-22T16:49:30Z"
+    },
+    {
+      "id": "k4s2QNAXMdk",
+      "title": "Surprise Egg Ocean Animals! 🐠 Unboxing 3 Mystery Sea Creature Eggs for Kids 🥚",
+      "channel_id": "UCwlSCPl0s37ztpYZH6E6qrA",
+      "channel_title": "Megan's World",
+      "duration_seconds": 654,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a toy unboxing video from an unvetted YouTube search channel, showing mystery toy eggs with little substantive teaching beyond naming toy sea creatures. The parent wants little unboxing and the content is closer to a product showcase with no clear narration, so it is rejected.",
+      "educational_score": 3,
+      "topics": [
+        "toy unboxing",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-22T16:49:31Z"
     }
   ]
 }
