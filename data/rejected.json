@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:49:32Z",
+  "updated": "2026-12-23T16:41:05Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -35867,6 +35867,120 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-22T16:49:31Z"
+    },
+    {
+      "id": "PvPsmnUpzjI",
+      "title": "Christmas Beach 🏖️ ⛄️ | BRAND NEW Christmas Bluey 💙 | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 0,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-23T16:40:36Z"
+    },
+    {
+      "id": "uCTOmdItQ64",
+      "title": "GUESS THE CHARACTER’S CATCHPHRASE PART 2 | PAW Patrol | Interactive Video for Kids | Quizzes",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 146,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.4 min; the minimum is 3 min.",
+      "screened_at": "2026-12-23T16:40:36Z"
+    },
+    {
+      "id": "kOHUiR2k99s",
+      "title": "Where is Beef? 🔍 Level: HARD | Hexed",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 73,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-23T16:40:36Z"
+    },
+    {
+      "id": "8bGgXvLI0co",
+      "title": "Where is Beef? 🔍 Level: MEDIUM | Hexed",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 73,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-23T16:40:36Z"
+    },
+    {
+      "id": "VYA3Vt90m5g",
+      "title": "Where is Beef? 🔍 Level: EASY | Hexed",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 73,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-23T16:40:36Z"
+    },
+    {
+      "id": "3pIw20ArFzg",
+      "title": "Anakin and the Bad Batch Ride Dragons! 🐉 | Star Wars: The Clone Wars",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 115,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-23T16:40:36Z"
+    },
+    {
+      "id": "kzZPmkdMhik",
+      "title": "\"He's A Bad Guy\" Song from Chibiverse! 🎄🎶 | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 47,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-23T16:40:36Z"
+    },
+    {
+      "id": "_CncVTonNY4",
+      "title": "The Secret Life of Dog Toys 🐕🦴 Funny Books for Kids | Dog Read Aloud",
+      "channel_id": "UCEPsNDUhUm-7yZhUjQQNqwQ",
+      "channel_title": "KidTimeStoryTime",
+      "duration_seconds": 690,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted read-aloud channel reading a gentle, funny picture book about dog toys who let their dog escape; it encourages reading and is about animals with no violence or banned content, though the description has promotional links, which are standard boilerplate here.",
+      "educational_score": 6,
+      "topics": [
+        "reading",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-23T16:40:38Z"
+    },
+    {
+      "id": "wTU-g_EYHR0",
+      "title": "Rapunzel's Tangled Adventure MARATHON 👱‍♀️ 🌸 🖌️ 2 Hours of Disney Princess Full Episodes",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 6772,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a two-hour compilation of Tangled: The Series episodes, a princess show not on the parent's approved cartoon list and with no clear educational content. Its tags and episode list are a loose mix of princess and preschool material, and the fun-channel exception does not make it a good fit for this child's viewing.",
+      "educational_score": 2,
+      "topics": [
+        "animation"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-23T16:40:45Z"
     }
   ]
 }
