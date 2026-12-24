@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:41:05Z",
+  "updated": "2026-12-24T16:32:36Z",
   "channels": {
     "UC0iBxbTB-vIfoSOp6th5l_w": {
       "title": "Miss Linky",
@@ -474,7 +474,7 @@
     "UCoSAitETqcEeWnWBMO31xzA": {
       "title": "Art Hub Plus",
       "icon": "https://yt3.ggpht.com/B7WgMTz9vw1MaJSeTd_Mm1vwGn0UDvHK6mHT3tZ55g_npO8wYz-LrqNN_vjY6q5Crky_lD8uQQ=s88-c-k-c0x00ffffff-no-rj",
-      "checked": "2026-11-23"
+      "checked": "2026-12-24"
     },
     "UC4cLof1UCKeDMFmRCLNNT-A": {
       "title": "Curious World",
@@ -965,6 +965,16 @@
       "title": "Yaki Tale",
       "icon": "https://yt3.ggpht.com/2YPdfunRawOmmCDHD2UPcNsHWYzZBXgGhZXFFAauQGT-_SephCat0dD-8uUP1M8JekizWy4E8Q=s88-c-k-c0x00ffffff-no-rj",
       "checked": "2026-12-23"
+    },
+    "UCDummp96hqu7KAUbs5k_zOw": {
+      "title": "Nemours KidsHealth",
+      "icon": "https://yt3.ggpht.com/JIYGNj2Xl7X-aA0TphGlZ_ZF0clLJMTBvj4AgFZE-RyYyh7ugLUU4Q1ovq2OTTGeD2zeslCJ3pU=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-24"
+    },
+    "UCx1xhxQyzR4TT6PmXO0khbQ": {
+      "title": "STEVE AND MAGGIE",
+      "icon": "https://yt3.ggpht.com/_V7MBiY7cq_1JsZ3GeG5b8p81YS8zrDp_JiZ7XVDpBwmiP_CyigCxw_bbTKVfxJIywBkTiX-5Q=s88-c-k-c0x00ffffff-no-rj",
+      "checked": "2026-12-24"
     }
   }
 }

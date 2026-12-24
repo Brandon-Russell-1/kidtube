@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:41:05Z",
+  "updated": "2026-12-24T16:32:36Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -35981,6 +35981,93 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-23T16:40:45Z"
+    },
+    {
+      "id": "3HvJ5j3Jy-A",
+      "title": "Moving and Shaking (and a bit of Lava)! Compilation | Scratch Garden Compilation",
+      "channel_id": "UC8NFs-VWUsyuq4zaYVVMgCQ",
+      "channel_title": "Scratch Garden",
+      "duration_seconds": 0,
+      "stage": "hard_filter",
+      "code": "livestream",
+      "reason": "Video is a live stream or a recording of one.",
+      "screened_at": "2026-12-24T16:32:04Z"
+    },
+    {
+      "id": "sGwtrFbNGLU",
+      "title": "Christmas Eve Is Here! 🎄 | PAW Patrol Holiday Music Video | Songs for Kids",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 52,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-24T16:32:04Z"
+    },
+    {
+      "id": "KW1mbFG-fD4",
+      "title": "A Whole Army of Dr. Doof's Clones! 😱🥼 | Phineas and Ferb Throwback | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 121,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-24T16:32:04Z"
+    },
+    {
+      "id": "SAURcxSrKAE",
+      "title": "Spin the SLIME Wheel of Nick Jr. Rescues! 🎡 ft. PAW Patrol, Teeny Turtles, and Star Trek: Scouts",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 1881,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Nick Jr. promotional video built around a slime wheel game and app or product links with an explicit advertisement marker, making it mainly a sales vehicle with little educational substance. The title also mentions Star Trek Scouts and Teenage Mutant Ninja Turtles content that is not clearly described, so it is too thin to approve safely.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-24T16:32:20Z"
+    },
+    {
+      "id": "RV9H3fB8Bjw",
+      "title": "🧠 Can You Pass This Human Body Quiz? 🧍💪🧬 General Knowledge Quiz",
+      "channel_id": "UCUBSTJf4MSrnohk1Ghc4Pcg",
+      "channel_title": "Quiz Blitz",
+      "duration_seconds": 572,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a found-by-search channel the parent has not vetted, and the video is a challenge-style quiz with a 'pass this quiz' framing and a description full of links to other quiz videos that suggest an engagement-hooking format with little depth. The body-quiz content is only lightly educational and the format leans toward the challenge style the parent wants to avoid, so it is rejected.",
+      "educational_score": 4,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-24T16:32:33Z"
+    },
+    {
+      "id": "jDP_cW_JAS4",
+      "title": "What’s Under Our Skin? Discover the Inside of Your Body! | Fun Anatomy Body Structure Jigsaw Puzzle!",
+      "channel_id": "UClqyG0R--AbtjnELW1oBz4A",
+      "channel_title": "Preschool Genius - Educational Videos For Kids",
+      "duration_seconds": 417,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search and the description is thin, mostly generic hype about a jigsaw puzzle with no clear narration or detail of what is taught. Anatomy is a science topic, but without evidence of calm, substantive teaching the video cannot be confirmed as worth approving, so it is rejected.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-24T16:32:35Z"
     }
   ]
 }
