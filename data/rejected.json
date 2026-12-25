@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:32:36Z",
+  "updated": "2026-12-25T16:38:10Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36068,6 +36068,148 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-24T16:32:35Z"
+    },
+    {
+      "id": "9-5lK6tMpgk",
+      "title": "Holiday Heroes! ❄️❤️ | Justice League ⭐️ FULL EPISODE ⭐️ | @dckids",
+      "channel_id": "UCyu8StPfZWapR6rfW_JgqcA",
+      "channel_title": "DC Kids",
+      "duration_seconds": 1396,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-25T16:37:07Z"
+    },
+    {
+      "id": "sAxfqqI0qH4",
+      "title": "Can You Believe It’s Finally Christmas MUSIC VIDEO! 🎄🎶 PAW Patrol | Holiday Songs for Kids",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 150,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-25T16:37:40Z"
+    },
+    {
+      "id": "7ZUpksAYRSE",
+      "title": "Team Spidey Stops a GIANT SNOWMAN ☃️🕷️ | Spidey and His Amazing Friends",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 173,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-25T16:37:40Z"
+    },
+    {
+      "id": "MJt-vS10wso",
+      "title": "The Origin Story of the Snowman! ⛄ | Who Created first Snowman? | Snowmen History | Dr. Binocs Show",
+      "channel_id": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channel_title": "Peekaboo Kidz",
+      "duration_seconds": 382,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: Found by a trusted channel, this calm kids' explainer about the history and origin of snowmen is safe and clearly narrated. It offers some incidental learning about winter traditions and facts, though it is more light trivia than structured teaching.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-25T16:37:43Z"
+    },
+    {
+      "id": "-eKlqcnJu7Q",
+      "title": "Ninja Turtles MESSIEST Moments from TMNT (2012) 💩 | 30 Minutes | TMNT",
+      "channel_id": "UC74bcC7aGRNz4KoRpJsJNEw",
+      "channel_title": "Nicktoons",
+      "duration_seconds": 1868,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a 30-minute compilation of 'messiest moments' from the 2012 TMNT series, built around gross-out, potty-style humor (the title uses a poop emoji), which the parent rejects. Found by search from a fun channel, the content is thin and the gross-out focus is not something the parent wants shown to the child.",
+      "educational_score": 1,
+      "topics": [
+        "animation"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-25T16:37:54Z"
+    },
+    {
+      "id": "S9vOQCQL9WY",
+      "title": "Teeny Turtles' Best Ninja Battles! 🥷 | Teeny Mutant Ninja Turtles | 30 Minutes | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 1778,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Nick Jr. compilation of Teeny Mutant Ninja Turtles battle clips with heavy promotional boilerplate, including a flagged advertisement and app/product links, and it is not a Parent-named cartoon. Its action-compilation framing and commercial nature with little educational substance make it a poor fit, so I reject it.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-25T16:37:55Z"
+    },
+    {
+      "id": "5YWCa6jLa8o",
+      "title": "ZOMBIES: The Re-Animated Series Full Episode! 💚🎬 Skullberries, Evil Karaoke & More | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 1423,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is an episode of ZOMBIES: The Re-Animated Series, a fun-channel pick, but it is built around horror-style material: a carnivorous plant monster, a cursed karaoke machine, demon judges, and a horrifying mega-cricket, which the parent's rules on scary content and the child's calm-video preference do not allow for an unvetted-style show.",
+      "educational_score": 2,
+      "topics": [
+        "animated series"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-25T16:38:00Z"
+    },
+    {
+      "id": "ZdRzq5npaIo",
+      "title": "Learn countries with Chris and Mom | Kids adventures",
+      "channel_id": "UCvlE5gTbOvjiolFlEm-c_Ow",
+      "channel_title": "Vlad and Niki",
+      "duration_seconds": 1150,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found through unvetted YouTube search, with a vague description and tags that lean on toys and fun rather than clearly narrated learning content. The chapter list (countries, alphabet, numbers) is too thin to confirm calm, substantive teaching, and the channel is known for loud, toy-centered videos, so I cannot confirm it meets the parent's standards.",
+      "educational_score": 4,
+      "topics": [
+        "toy unboxing"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-25T16:38:08Z"
+    },
+    {
+      "id": "Ni-6GCcr01U",
+      "title": "Guess The Asian Countries On The Map | Geography Quiz Challenge",
+      "channel_id": "UCFU1IubzLAHnoPA8uRt-SMA",
+      "channel_title": "Kiddopedia",
+      "duration_seconds": 728,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a quiz-style geography video from an unvetted search result, with a challenge format the parent did not want, and little substance beyond guessing countries on a map. The topic is loosely geography, which is not one of the parent's named topics, and the description offers only brief facts per country, so it is not clearly worth the child's time.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-25T16:38:09Z"
     }
   ]
 }
