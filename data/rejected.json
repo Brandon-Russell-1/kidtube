@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:38:10Z",
+  "updated": "2026-12-26T15:44:15Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36210,6 +36210,68 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-25T16:38:09Z"
+    },
+    {
+      "id": "7UPJFfBtUwQ",
+      "title": "This Super-Jupiter Can be Found In The Constellation Taurus | KLT",
+      "channel_id": "UC7EFWpvc1wYuUwrtZ_BLi9A",
+      "channel_title": "KLT",
+      "duration_seconds": 129,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:43:45Z"
+    },
+    {
+      "id": "CeSXLro4WdY",
+      "title": "Spidey and Team Work Together Against Zola! 🤖 | Marvel's Spidey and his Amazing Friends | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 127,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.1 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:43:45Z"
+    },
+    {
+      "id": "JKXb74jEkRY",
+      "title": "Magicampers \"Circle Time Song\"! ⭕️🎵 | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 97,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.6 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:43:45Z"
+    },
+    {
+      "id": "eBSCGMrrDuM",
+      "title": "Star vs. the Forces of Evil: Nacho Mountain! ⛰️🌮 | Chibi Tiny Tales | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 71,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-26T15:43:45Z"
+    },
+    {
+      "id": "Z2AJuAZd33M",
+      "title": "PAW Patrol Best MARSHALL Moments! #2 ❤️🐾 | 3 Hour Compilation | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 10853,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a three-hour PAW Patrol compilation from a fun channel, with no educational content and a description padded with app and store links that make it read as promotional. Its length, sound-effect-heavy cartoon style, and product-driven description make it a weak fit for a calm-video preference, so I'm rejecting it.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-26T15:44:01Z"
     }
   ]
 }
