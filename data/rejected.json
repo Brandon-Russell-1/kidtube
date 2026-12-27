@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:44:15Z",
+  "updated": "2026-12-27T16:13:45Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36272,6 +36272,71 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-26T15:44:01Z"
+    },
+    {
+      "id": "axTExbAsVPI",
+      "title": "Aqua Bug and Aqua Noir Face Glaciator Extreme! 🍧💥 | Miraculous Ladybug | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 98,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.6 min; the minimum is 3 min.",
+      "screened_at": "2026-12-27T16:13:06Z"
+    },
+    {
+      "id": "G71wXIj89GM",
+      "title": "Star Wars Vintage: Droids Full Episode MARATHON 🌌🤖 | 3 Full Episodes!",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 4196,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Star Wars Vintage droid cartoon marathon, not a named show on the parent's list, and its episode titles and description promise 'heart-stopping perils' and terror-themed episodes like 'Escape Into Terror' and 'The White Witch'. That frightening framing and the lack of educational content make it unsuitable for a 6-year-old even from a fun channel.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-27T16:13:21Z"
+    },
+    {
+      "id": "GyGGvy9ZY2Y",
+      "title": "SpongeBob Trying to Be an Adult at Kamp Koral ⛺ | 30 Minutes | Nicktoons",
+      "channel_id": "UC74bcC7aGRNz4KoRpJsJNEw",
+      "channel_title": "Nicktoons",
+      "duration_seconds": 2081,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a fun-channel SpongeBob compilation about camp counselors and campers running wild, which is not among the parent's named shows and, from its description, is a chaotic comedy with no clear educational value. Because it comes from a search-free fun channel the parent chose, I can't verify its content beyond the description, so I'm rejecting it as too thin to confirm it's calm and age-appropriate.",
+      "educational_score": 1,
+      "topics": [
+        "cartoons"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-27T16:13:26Z"
+    },
+    {
+      "id": "LnqeFMbMNbI",
+      "title": "Multiplication Table Quiz for Grade 2 | Math Quiz for Grade 2 | Can You Finish?",
+      "channel_id": "UCyJhKHLxQ4DSpVLUL82tmQQ",
+      "channel_title": "Quizzy Jam",
+      "duration_seconds": 775,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a timed multiplication quiz from an unvetted channel found by search, with a high-pressure 'Impossible' challenge format and a description that is mostly promotional playlist links. It has some math practice value but the information is thin and the format is a challenge-style video, so I am rejecting it to be safe.",
+      "educational_score": 6,
+      "topics": [
+        "math"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-27T16:13:40Z"
     }
   ]
 }
