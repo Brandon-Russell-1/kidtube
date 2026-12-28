@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:13:45Z",
+  "updated": "2026-12-28T20:03:19Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36337,6 +36337,132 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-27T16:13:40Z"
+    },
+    {
+      "id": "yipnK1wcFXQ",
+      "title": "Family Bands Together | Pixar's Coco | LEGO Pixar: BrickToons S1 E5 | Full Episode | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 441,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-28T20:02:12Z"
+    },
+    {
+      "id": "HMZp__7NH64",
+      "title": "Lilo & Stitch: The Series Full Episode Marathon 🏄📺 | 90 Minutes Of Episodes! | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 5442,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-28T20:02:12Z"
+    },
+    {
+      "id": "OtnRcbkwCYw",
+      "title": "The Last Battle | Star Wars Rebels S3 E6 | Full Episode | @StarWarsKids",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 1329,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2026-12-28T20:02:12Z"
+    },
+    {
+      "id": "AKTn232rqwc",
+      "title": "👑 Why Did the THREE WISE MEN Bring GOLD, FRANKINCENSE and MYRRH? | @HappyLearningEN",
+      "channel_id": "UC8eJxPzmvTb12v7LlZUJcLQ",
+      "channel_title": "Happy Learning English",
+      "duration_seconds": 171,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.9 min; the minimum is 3 min.",
+      "screened_at": "2026-12-28T20:02:52Z"
+    },
+    {
+      "id": "j2CfjWd1qIY",
+      "title": "\"Hot Dog Day\" Song from Mickey Mouse Clubhouse+! 🌭🎶 |  Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 81,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.4 min; the minimum is 3 min.",
+      "screened_at": "2026-12-28T20:02:52Z"
+    },
+    {
+      "id": "K383UIDHaqw",
+      "title": "Jack-Jack Gets a Brand New Super Suit from Edna Mode! 🦸🏼‍♂️ | Pixar’s The Incredibles 2",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 132,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2026-12-28T20:02:52Z"
+    },
+    {
+      "id": "bGT9IXiFiUI",
+      "title": "Wolverine Goes Ninja Mode 🥷 | Wolverine and the X-Men",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 101,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.7 min; the minimum is 3 min.",
+      "screened_at": "2026-12-28T20:02:52Z"
+    },
+    {
+      "id": "g4_u3bRP5iw",
+      "title": "Sabine Wren’s Battle To Unite Mandalore 💪 | Star Wars Rebels",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 118,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-28T20:02:52Z"
+    },
+    {
+      "id": "scxOOOC1-hs",
+      "title": "Top Winter Holiday Moments COMPILATION ☃️❄️ Part 2 | Arthur, Wild Kratts, & More! | PBS KIDS",
+      "channel_id": "UCrNnk0wFBnCS1awGjq_ijGQ",
+      "channel_title": "PBS KIDS",
+      "duration_seconds": 3515,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted PBS KIDS compilation of calm, age-appropriate episodes from Arthur, Wild Kratts, Cyberchase and others, covering holiday traditions and nature with light educational value. It is a showcase of shows rather than an advertisement, so it is approved.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "animals",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-28T20:02:59Z"
+    },
+    {
+      "id": "UIUhTZpN8Os",
+      "title": "Frozen Read Along Storybook in HD",
+      "channel_id": "UCXLley7jYwUS_262ghShLbg",
+      "channel_title": "Young Readers",
+      "duration_seconds": 645,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by search from an unvetted channel; it is a Frozen read-along storybook with a thin description and no transcript to confirm the narration, so the reading value and content can't be verified. It also mentions a 'thrilling' sound-effects style and promotes a book purchase, so I reject it under the uncertainty rule.",
+      "educational_score": 5,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-28T20:03:12Z"
     }
   ]
 }
