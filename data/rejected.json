@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:03:19Z",
+  "updated": "2026-12-29T17:18:07Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36463,6 +36463,101 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-28T20:03:12Z"
+    },
+    {
+      "id": "0xRz-nzh1LY",
+      "title": "Mr. Fantastic Becomes a Bouncy Ball! Spidey to the Rescue 🕷️⚽ | Spidey and His Amazing Friends",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 156,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.6 min; the minimum is 3 min.",
+      "screened_at": "2026-12-29T17:17:42Z"
+    },
+    {
+      "id": "l4r8qRXiYVM",
+      "title": "Zeb and Kallus Escape the Giant Ice Cave Creatures! 🥶 | Star Wars Rebels",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 122,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.0 min; the minimum is 3 min.",
+      "screened_at": "2026-12-29T17:17:42Z"
+    },
+    {
+      "id": "UYdIfi8x2ew",
+      "title": "Best Learning Videos of 2026 | Hornet Sting, Vecna, Tongue-eating Louse & More | Dr. Binocs Show",
+      "channel_id": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channel_title": "Peekaboo Kidz",
+      "duration_seconds": 2099,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The episode list includes a Vecna segment (a horror villain from Stranger Things), gross-out parasite content (a tongue-eating louse), and realistic animal-bite and sting scenarios that fall outside the parent's calm, non-scary, non-gross-out guidance. Although the channel is trusted and partly educational, the mix of frightening and gross material makes this unsuitable for this child.",
+      "educational_score": 5,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:58Z"
+    },
+    {
+      "id": "db1dd9S1_kY",
+      "title": "How To Draw A Funny Cheeseburger",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 315,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm step-by-step drawing tutorial from a trusted art channel, teaching basic cartooning with gentle, kind humor. Its links and social accounts are normal channel boilerplate, not an advertisement.",
+      "educational_score": 6,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:00Z"
+    },
+    {
+      "id": "xEROfbsXEOY",
+      "title": "How To Draw A Gingerbread House",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 496,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A step-by-step drawing tutorial from a trusted art channel, calm and appropriate for a child, with no banned content. It teaches a basic drawing skill, though the lesson is simple and the description is mostly channel boilerplate.",
+      "educational_score": 6,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:01Z"
+    },
+    {
+      "id": "cd4fYncwbj4",
+      "title": "How To Draw Sonic From Sonic The Hedgehog Movie",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 781,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The video is a sponsored lesson promoting the Sonic The Hedgehog home release for Paramount, which makes it partly a product promotion rather than purely an art lesson. Although it is a drawing tutorial from a trusted channel, the sponsorship tilts it toward advertisement, so I am rejecting it to be safe.",
+      "educational_score": 5,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:06Z"
     }
   ]
 }

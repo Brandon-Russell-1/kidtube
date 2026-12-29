@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:03:19Z",
+  "updated": "2026-12-29T17:18:07Z",
   "videos": [
     {
       "id": "4VinwOQkHGg",
@@ -479,8 +479,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:02:41Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "7-SNaUdrXCY",
@@ -1134,8 +1134,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:04:01Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "arsQrYl48Lg",
@@ -1589,8 +1589,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:04:56Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "voPoWkJ2y3k",
@@ -1839,8 +1839,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:05:21Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "KRK3BmXvIR8",
@@ -1862,8 +1862,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:05:22Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "KADOIya8r4s",
@@ -2969,8 +2969,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:35:26Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "0YYqb2ZUyQo",
@@ -3154,8 +3154,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:35:43Z",
-      "last_shown": "2026-12-06",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "fNQMUtPRspc",
@@ -3363,8 +3363,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:36:01Z",
-      "last_shown": "2026-12-04",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "8WS8SHWqooo",
@@ -4922,8 +4922,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:38:26Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "rQva7iOnkkM",
@@ -7651,8 +7651,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T11:51:15Z",
-      "last_shown": "2026-12-05",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "5-fGpjJd0wc",
@@ -8469,8 +8469,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:27:03Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "5xGg_wSOmvk",
@@ -9736,8 +9736,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:28:34Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "Eg34lMPpAfk",
@@ -9809,8 +9809,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:28:39Z",
-      "last_shown": "2026-12-06",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "BHAmt8d0yRI",
@@ -9975,8 +9975,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:28:52Z",
-      "last_shown": "2026-12-04",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "JncyzA1ZfrU",
@@ -11079,8 +11079,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:30:18Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "2trpMnBYbHo",
@@ -11358,8 +11358,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:30:40Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "Wb_t1Lgky1I",
@@ -12741,8 +12741,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:38:29Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "05cqSSwJEgE",
@@ -12765,8 +12765,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:38:31Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "3GMJmd4wCtY",
@@ -15876,8 +15876,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:50:34Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "okraTNro0tg",
@@ -16275,8 +16275,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:51:00Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "_4eYN1U_ksQ",
@@ -16368,8 +16368,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:51:07Z",
-      "last_shown": "2026-12-04",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "WmjoAYtsGFk",
@@ -16437,8 +16437,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:51:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "_N9OdaewDbE",
@@ -17194,8 +17194,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:52:05Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "fb2XsYU0o8M",
@@ -17240,8 +17240,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T18:52:08Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "DXFrpbFns6M",
@@ -17689,8 +17689,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:06:51Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "XaE3L0wBYmI",
@@ -17761,8 +17761,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:06:55Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "bh0SAXwHajY",
@@ -19611,8 +19611,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:08:55Z",
-      "last_shown": "2026-12-09",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "Fb5B6-gAY6E",
@@ -19823,8 +19823,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:09:11Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "8W8a5vSWVUQ",
@@ -19892,8 +19892,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:09:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "G59TqTjtuhg",
@@ -22484,8 +22484,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:19:10Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "2FBgRUPhmQM",
@@ -23306,8 +23306,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:20:09Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "otGrl5cYGnY",
@@ -23704,8 +23704,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:20:38Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "IEciKjkoaQw",
@@ -23939,8 +23939,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:23:30Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "gReciwVEAxI",
@@ -24741,8 +24741,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:24:41Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "jamGWbo7AlI",
@@ -25000,8 +25000,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:24:58Z",
-      "last_shown": "2026-11-19",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "1ERtNCWFcRE",
@@ -25023,8 +25023,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:24:59Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "k5adq9hVrI8",
@@ -25094,8 +25094,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:25:03Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "l8OGrTea3mQ",
@@ -26737,8 +26737,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:27:03Z",
-      "last_shown": "2026-11-19",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "NmaIRkz_EPY",
@@ -27304,8 +27304,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:47:27Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "-zUmvpkhvW8",
@@ -27401,8 +27401,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:47:33Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "aAVJioFrM1w",
@@ -27846,8 +27846,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:48:08Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "n1NmYMQxBW0",
@@ -28385,8 +28385,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:48:48Z",
-      "last_shown": "2026-11-17",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "RdkYiMTOW1U",
@@ -29161,8 +29161,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T19:49:45Z",
-      "last_shown": "2026-12-12",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "IEtixsTzUA0",
@@ -35248,8 +35248,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:38:17Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "PhbIPE0zrWk",
@@ -36493,8 +36493,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:39:41Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "D_IezdUiZzU",
@@ -36988,8 +36988,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:40:18Z",
-      "last_shown": "2026-12-12",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "rwmBsgGQc6Y",
@@ -37626,8 +37626,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:40:57Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "fxCXHQBUidU",
@@ -37673,8 +37673,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:41:00Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "IEsyM93iKNM",
@@ -39521,8 +39521,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-17T23:43:11Z",
-      "last_shown": "2026-11-29",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "bjENuyKqq0A",
@@ -40506,8 +40506,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:07:11Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "eZL45lI3WJM",
@@ -40647,8 +40647,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:07:22Z",
-      "last_shown": "2026-11-27",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "5kwIccQGcr0",
@@ -41161,8 +41161,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:08:09Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "4PW3_LErVZk",
@@ -42003,8 +42003,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:09:10Z",
-      "last_shown": "2026-12-06",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "DPijSpLKXus",
@@ -42942,8 +42942,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:10:22Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "l3BVRZAwzAc",
@@ -43548,8 +43548,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:11:10Z",
-      "last_shown": "2026-12-09",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "7NvcOXP2MbI",
@@ -45185,8 +45185,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:13:19Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "MaVgBjVh4b8",
@@ -45717,8 +45717,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:14:01Z",
-      "last_shown": "2026-11-29",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "PHupWcE7CEo",
@@ -45999,8 +45999,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:14:22Z",
-      "last_shown": "2026-12-12",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "aY6ScPew7lQ",
@@ -46379,8 +46379,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:14:52Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "6s7aSNUCkiM",
@@ -49059,8 +49059,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T18:18:35Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "L0Ree4W_-pM",
@@ -51014,8 +51014,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:18:52Z",
-      "last_shown": "2026-12-09",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "nNOzikzvjeQ",
@@ -51359,8 +51359,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:19:18Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "pZXWPM8VAXw",
@@ -51949,8 +51949,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:06Z",
-      "last_shown": "2026-12-12",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "1DvFLiBmdTQ",
@@ -52362,8 +52362,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:36Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "TzUS7UHXsd8",
@@ -52721,8 +52721,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:20:54Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "GeNAm3JmlUE",
@@ -52833,8 +52833,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:21:02Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "bm80J-LXZ4Y",
@@ -57809,8 +57809,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:25:20Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "O_E5nuzXLS8",
@@ -57855,8 +57855,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:25:22Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "dIW6ArhGqag",
@@ -58622,8 +58622,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:26:01Z",
-      "last_shown": "2026-12-03",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "utUZQIWME-o",
@@ -59617,8 +59617,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:26:54Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "fm7qGINQ5oI",
@@ -60870,8 +60870,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-18T23:28:01Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "_u-AY3bXszo",
@@ -61439,8 +61439,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:19:51Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "YO3XWIVn-Jk",
@@ -62242,8 +62242,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:20:54Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "SZxqFZRE22k",
@@ -63763,8 +63763,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:22:52Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "22T2mLqAnBs",
@@ -63943,8 +63943,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:23:04Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "NwYgv1ghdYQ",
@@ -64256,8 +64256,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:23:28Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "PmCfakz5Ebw",
@@ -64322,8 +64322,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:23:34Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "1pFfPkg9YPM",
@@ -64391,8 +64391,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:23:39Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "rUIwYUqrDPE",
@@ -65477,8 +65477,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:25:09Z",
-      "last_shown": "2026-12-06",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "M6t26J-Bbkg",
@@ -66070,8 +66070,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:25:59Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "gv3bxyRhGrU",
@@ -66518,8 +66518,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:26:35Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "dxcx35x5L9Y",
@@ -66795,8 +66795,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:26:58Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "qDc_-GTipBk",
@@ -67790,8 +67790,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:27:53Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "Rq0V-E2C3-8",
@@ -68110,8 +68110,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:28:10Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "QtuOvvNRTwE",
@@ -68468,8 +68468,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:28:35Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "MufdODXKaLo",
@@ -70732,8 +70732,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-19T18:30:45Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "WNZNfqOzQkU",
@@ -72138,8 +72138,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:52:02Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "yfypXKHGecs",
@@ -73997,8 +73997,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:54:23Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "Eui4JeDSuQI",
@@ -74425,8 +74425,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:54:52Z",
-      "last_shown": "2026-11-22",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "6xq3bsuYtlU",
@@ -74697,8 +74697,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:55:10Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "9kTVtML08CE",
@@ -75419,8 +75419,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:56:09Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "o6OgRZYBvus",
@@ -76749,8 +76749,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:57:13Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "6X2LUMqbo8U",
@@ -77015,8 +77015,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:57:26Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "Ca2ew_GxE_0",
@@ -77104,8 +77104,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:57:32Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "51rdY8554SU",
@@ -78688,8 +78688,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:58:49Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "a4FXl4zb3E4",
@@ -78936,8 +78936,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:59:01Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "2_zN3rMX5tU",
@@ -79363,8 +79363,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T17:59:27Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "QqbjollUgNE",
@@ -80632,8 +80632,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-20T18:00:29Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "H61SRlWxGz4",
@@ -81708,8 +81708,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:49:14Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "eDzISc6o_Xs",
@@ -83792,8 +83792,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:51:34Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "l_f21HS0n54",
@@ -84493,8 +84493,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:52:24Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "wxxEV19sgjQ",
@@ -84562,8 +84562,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:52:30Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "72S80X4C0N4",
@@ -86013,8 +86013,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:54:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "pTUGqmzUXyk",
@@ -86307,8 +86307,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:54:39Z",
-      "last_shown": "2026-12-09",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "OnC1Okxg90Q",
@@ -86598,8 +86598,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:55:03Z",
-      "last_shown": "2026-11-21",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "JdfmHs3Y2-E",
@@ -86666,8 +86666,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:55:07Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "oSOU76wZm28",
@@ -88286,8 +88286,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:57:05Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "LI__gButvcY",
@@ -89803,8 +89803,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:58:53Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "wPLrZS-hz2Y",
@@ -90230,8 +90230,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:59:24Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "1YdWiVKPsZ4",
@@ -90457,8 +90457,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-21T16:59:39Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "riVYQA1gnGs",
@@ -91945,8 +91945,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:11:50Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "SjBgjF_Nv84",
@@ -92856,8 +92856,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:13:07Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "WocJ9MaE9kA",
@@ -92924,8 +92924,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:13:13Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "cscnncR4wuA",
@@ -92970,8 +92970,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:13:16Z",
-      "last_shown": "2026-11-24",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "qQaj4CI-Clg",
@@ -94409,8 +94409,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:15:13Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "N_9IA10MXvs",
@@ -94523,8 +94523,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:15:20Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "OEBf6whyztY",
@@ -95154,8 +95154,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:16:09Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "M7gYaFAyR5M",
@@ -95675,8 +95675,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:16:49Z",
-      "last_shown": "2026-12-12",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "2miX9TyvA1Y",
@@ -95857,8 +95857,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:16:59Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "10J_UtzSkz4",
@@ -96147,8 +96147,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:17:20Z",
-      "last_shown": "2026-12-05",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "AlQ0RZ57jTg",
@@ -96536,8 +96536,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:17:47Z",
-      "last_shown": "2026-12-08",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "CSO0D8OrlyI",
@@ -96604,8 +96604,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:17:51Z",
-      "last_shown": "2026-12-04",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "hAh3mU7R2Kk",
@@ -97671,8 +97671,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:19:04Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "FDrNWh9nYeM",
@@ -98115,8 +98115,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:19:38Z",
-      "last_shown": "2026-11-23",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "pkVIk-RGPpw",
@@ -98366,8 +98366,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:19:54Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "uJfbGqKicuw",
@@ -99109,8 +99109,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:20:40Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "kjN4yciuIYo",
@@ -99739,8 +99739,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:21:21Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "S3IEeCyUWWA",
@@ -99871,8 +99871,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:21:28Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "5MeMwzqjyDk",
@@ -100397,8 +100397,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:22:00Z",
-      "last_shown": "2026-12-12",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "1rDN4AqBoGs",
@@ -100688,8 +100688,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:22:19Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "JUDybXk34FE",
@@ -100890,8 +100890,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-22T17:22:36Z",
-      "last_shown": "2026-12-09",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "e-x74MFiWkg",
@@ -102046,8 +102046,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:28:18Z",
-      "last_shown": "2026-12-09",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "oPZmIBapX4s",
@@ -102345,8 +102345,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:28:40Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "zXRxEKg5xz4",
@@ -102860,8 +102860,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:29:22Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "nvGaNLF9qiM",
@@ -106015,8 +106015,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:32:45Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "D2LTOYbgbR8",
@@ -107015,8 +107015,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:33:54Z",
-      "last_shown": "2026-12-03",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "_cPlUCVA5cU",
@@ -107537,8 +107537,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:34:27Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "NekDp-RWcK0",
@@ -109298,8 +109298,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:36:18Z",
-      "last_shown": "2026-12-04",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "-TvG_V5J4Tw",
@@ -110202,8 +110202,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:37:23Z",
-      "last_shown": "2026-12-05",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "P2_fB5w3-9o",
@@ -110292,8 +110292,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:37:28Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "_iGF1bQ-Pj4",
@@ -110636,8 +110636,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:37:47Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "5JgVEBAUZnE",
@@ -111341,8 +111341,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:38:37Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "p7WLSB6Ztfk",
@@ -111521,8 +111521,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:38:49Z",
-      "last_shown": "2026-12-12",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "0Bsi_uPEYm8",
@@ -111701,8 +111701,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-23T21:39:04Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "tu7ja2M3Mm4",
@@ -112225,8 +112225,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:11:55Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "R9b3-R_lDl0",
@@ -112636,8 +112636,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:12:29Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "nhBw19l1e8I",
@@ -113542,8 +113542,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:13:34Z",
-      "last_shown": "2026-12-06",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "WuJ9dNFxj0Q",
@@ -115381,8 +115381,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:15:37Z",
-      "last_shown": "2026-11-25",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "JSbI8o76qP0",
@@ -115805,8 +115805,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:16:03Z",
-      "last_shown": "2026-11-26",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "v4aR91xEsc4",
@@ -117422,8 +117422,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:17:43Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "shA-r37jjEE",
@@ -118351,8 +118351,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:18:49Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "1GddRkUIEMk",
@@ -119704,8 +119704,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:20:23Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "YnCwpixtzhs",
@@ -119818,8 +119818,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:20:31Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "2tbwIg2dXaY",
@@ -120111,8 +120111,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:20:52Z",
-      "last_shown": "2026-12-09",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "WLebW_S5kJg",
@@ -120358,8 +120358,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:21:10Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "k1qdEaNcxq4",
@@ -120448,8 +120448,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:21:16Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "-MlFaotVS7s",
@@ -121829,8 +121829,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-24T20:22:42Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "C0SzhSTUGwM",
@@ -123046,8 +123046,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:20:15Z",
-      "last_shown": "2026-12-10",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "AFwdCxauGRY",
@@ -123229,8 +123229,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:20:33Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "_2IpuB3EYkA",
@@ -125222,8 +125222,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:22:56Z",
-      "last_shown": "2026-12-03",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "-bousCMykRo",
@@ -126520,8 +126520,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:24:29Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "dIizyp1FdZ0",
@@ -128928,8 +128928,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:27:26Z",
-      "last_shown": "2026-12-04",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "5PxBRvdQwhQ",
@@ -129534,8 +129534,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-25T19:28:12Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "11WJiJcn1SI",
@@ -132564,8 +132564,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:03:01Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "CA6Mofzh7jo",
@@ -133753,8 +133753,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:04:25Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "MzxmuAfh_qw",
@@ -135056,8 +135056,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:05:55Z",
-      "last_shown": "2026-11-28",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "_nIbcNqaAUU",
@@ -135147,8 +135147,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:06:01Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "Sgt6sWrzC9M",
@@ -135347,8 +135347,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:06:15Z",
-      "last_shown": "2026-12-13",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "RstPEYFMee4",
@@ -135771,8 +135771,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-26T19:06:44Z",
-      "last_shown": "2026-11-30",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "cqSKfrcG_CY",
@@ -137872,8 +137872,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-28T17:35:47Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "PMvrvaN8YRM",
@@ -139261,8 +139261,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:44Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "nBE8JrByOf0",
@@ -139284,8 +139284,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:46Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "DiJIvoHvGk4",
@@ -139307,8 +139307,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:49Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "btGYcizV0iI",
@@ -139331,8 +139331,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:53Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "WcD8ii2ftAw",
@@ -139354,8 +139354,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-11-30T22:39:56Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 2
+      "last_shown": "2026-12-29",
+      "shown_count": 3
     },
     {
       "id": "Q-cngszNqKk",
@@ -140829,8 +140829,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-03T11:40:17Z",
-      "last_shown": "2026-12-04",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "dktnOPfE7Dc",
@@ -141802,8 +141802,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-04T18:02:16Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "zIrdXMYIPqY",
@@ -142216,8 +142216,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-05T18:01:57Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "Zct2H5wGJMA",
@@ -142504,8 +142504,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-05T18:02:19Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "w9xbgNc9SiU",
@@ -142797,8 +142797,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-05T18:02:41Z",
-      "last_shown": "2026-12-07",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "YZ9y_APJNZc",
@@ -145879,8 +145879,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-11T02:41:01Z",
-      "last_shown": "2026-12-11",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "WLoPNgIp6go",
@@ -147463,8 +147463,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-13T01:13:08Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "qDaBMSYJqFA",
@@ -148548,8 +148548,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-15T06:42:25Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "39RpbBvlMxo",
@@ -148771,8 +148771,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:21:59Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "DHvozO_n_b0",
@@ -148885,8 +148885,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:22:04Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "n7dUtwejenQ",
@@ -148908,8 +148908,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:22:06Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "No5Df2231YA",
@@ -148930,8 +148930,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:22:08Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "5c4J_PW9wsg",
@@ -148953,8 +148953,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:22:09Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "vYoWCn5r3rQ",
@@ -148976,8 +148976,8 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T04:22:11Z",
-      "last_shown": "2026-12-15",
-      "shown_count": 1
+      "last_shown": "2026-12-29",
+      "shown_count": 2
     },
     {
       "id": "CAh9fn423hI",
@@ -149374,8 +149374,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-16T13:30:31Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "hZONbRYdn5Y",
@@ -151998,8 +151998,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-18T15:48:11Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "mJQTXaOTivU",
@@ -152065,8 +152065,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-18T15:48:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "eR2OR3coiX4",
@@ -152853,8 +152853,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-19T15:01:36Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "VrMEGhEJGHo",
@@ -154669,8 +154669,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-24T16:32:19Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "wI5J9dty2sg",
@@ -155809,8 +155809,8 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-27T16:13:12Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "mSbQYd3jJ24",
@@ -155854,8 +155854,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-27T16:13:15Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "JndZ3JrrOnM",
@@ -155964,8 +155964,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-27T16:13:22Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "5qc5HU0Rs-M",
@@ -156008,8 +156008,8 @@
       "source": "fun",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-27T16:13:27Z",
-      "last_shown": null,
-      "shown_count": 0
+      "last_shown": "2026-12-29",
+      "shown_count": 1
     },
     {
       "id": "q5H_5uBK3ZA",
@@ -156568,6 +156568,364 @@
       "screened_at": "2026-12-28T20:03:18Z",
       "last_shown": "2026-12-28",
       "shown_count": 1
+    },
+    {
+      "id": "BZndQQMAFOc",
+      "title": "The World of Bugs for Kids 🐝🕷️",
+      "channel_id": "UCxoDMG0tvaYO5Xobvtqw5nw",
+      "channel_title": "Smile and Learn - English",
+      "duration_seconds": 1614,
+      "published_at": "2026-12-29T16:30:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/BZndQQMAFOc/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A trusted educational channel's calm science video covering invertebrates, pollination, butterfly metamorphosis, and bacteria at a level suited to a 6-year-old, with no violence, scary content, or sales pitch. It is mainly about science and animals, both wanted topics.'",
+      "educational_score": 8,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:44Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "qUdFEfTPnJE",
+      "title": "Bluey, Mum, and Dad Help Bingo Escape the Fairy Spell! 🪄 🌟 | 2 HOURS 💙 | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 7384,
+      "published_at": "2026-12-29T16:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/qUdFEfTPnJE/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "Official Bluey compilation from a fun channel the parent picked; gentle, family-focused episodes with no violence or scary content. Mild fairy mischief and dancing are harmless and fit the parent's love of Bluey, though it offers little to learn.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:45Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "u2NHPiM_xHI",
+      "title": "Skye Saves Humdinger's Giant Hum-Ball! 🚁🫎 | Compilation | PAW Patrol",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 3568,
+      "published_at": "2026-12-29T13:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/u2NHPiM_xHI/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a PAW Patrol compilation from the parent-picked fun channel, with mild cartoon rescue action that the parent's guidance allows for named shows. It has little educational value, but it is entertainment without banned content or a product-pitch focus.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:47Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "xnSCc9juyLo",
+      "title": "Megan and Cupcake Shorts Compilation! 🧁🎬 | Games, Sing Along, & More! | Disney Jr.",
+      "channel_id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "channel_title": "Disney Jr. ",
+      "duration_seconds": 814,
+      "published_at": "2026-12-29T12:45:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/xnSCc9juyLo/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A Disney Jr. preschool compilation from a fun channel the parent picked; it has calm sing-alongs, color identification and I Spy games, with no banned content or frightening material. It is mostly entertainment with some incidental learning, and the Wonderbox segments are brief, not a product pitch.",
+      "educational_score": 5,
+      "topics": [
+        "reading",
+        "math",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:49Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "PNjb7ywOkAU",
+      "title": "Woody Rescues Buzz From Sid 🤠⛑️ | Pixar's Toy Story | @disneykids",
+      "channel_id": "UC7Gf2tZ8coTX2ckTPgn62iQ",
+      "channel_title": "Disney Kids",
+      "duration_seconds": 200,
+      "published_at": "2026-12-29T14:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/PNjb7ywOkAU/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a short Toy Story clip from a trusted fun channel showing Woody rescuing Buzz from Sid's rocket; it is mild cartoon action with no frightening or crude content, though it has little educational value. The topics field lists animals only as a fallback guess, and the clip is mostly about toy-world adventure rather than a wanted topic.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:50Z",
+      "last_shown": "2026-12-29",
+      "shown_count": 1
+    },
+    {
+      "id": "evcstF5xzrQ",
+      "title": "Everest Rescues Baby Penguins! 🐧 | PAW Patrol | Nick Jr.",
+      "channel_id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "channel_title": "Nick Jr.",
+      "duration_seconds": 612,
+      "published_at": "2026-12-29T11:59:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/evcstF5xzrQ/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A PAW Patrol episode from the Nick Jr. channel the parent picked for fun, about rescuing baby penguins with gentle, kid-friendly cartoon action and no scary or crude content. It is mostly a show episode with only boilerplate app and store links, not a sales pitch, so it is approved as fun entertainment.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:51Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "DdQ6gT-zSZc",
+      "title": "A Looney New Year Party! 🎉🥳  | Looney Tunes | @wbkids",
+      "channel_id": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channel_title": "WB Kids",
+      "duration_seconds": 2057,
+      "published_at": "2026-12-29T12:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/DdQ6gT-zSZc/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "A 34-minute compilation of classic Looney Tunes-style cartoon clips from WB Kids, a fun channel the parent picked; the slapstick and gags fit the parent's allowed cartoon list, and it is not an advertisement. Educational value is low, but it is acceptable entertainment for this child.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:52Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "5xWtefclMAs",
+      "title": "Happy New Year, Titans! 🥳🎆 | Teen Titans Go! FULL EPISODE Cutdown | @dckids",
+      "channel_id": "UCyu8StPfZWapR6rfW_JgqcA",
+      "channel_title": "DC Kids",
+      "duration_seconds": 483,
+      "published_at": "2026-12-29T12:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/5xWtefclMAs/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a fun-channel episode cutdown of Teen Titans Go!, a cartoon in the superhero style the parent allows, with silly time-loop humor and no banned or frightening content. Educational value is low, but it is acceptable entertainment for a fun channel.",
+      "educational_score": 2,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:54Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "eUKSPHhoQiw",
+      "title": "The Smurfs – Season 1 | Christmas Compilation! | The Smurfs 3D | Christmas Cartoons for Kids",
+      "channel_id": "UCeY4C8Sbx8B4bIyREPSvORQ",
+      "channel_title": "The Smurfs • Official Channel!",
+      "duration_seconds": 4620,
+      "published_at": "2026-12-29T09:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/eUKSPHhoQiw/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "fun",
+      "reason": "This is a fun-channel compilation of The Smurfs, a named approved cartoon, with mild cartoon adventure against the villain Gargamel and no shown frightening or crude content. It has little educational value, so its score is low, but it fits the parent's fun-channel allowance.",
+      "educational_score": 3,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:55Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "GBPrVhWdORg",
+      "title": "How To Draw A Snowman",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 557,
+      "published_at": "2016-12-13T11:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/GBPrVhWdORg/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A step-by-step drawing tutorial from a trusted art channel, mainly about art with no banned content. Its description is mostly channel boilerplate and links, not an advertisement.",
+      "educational_score": 7,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:55Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "3Zsr5KwOPtA",
+      "title": "Can George Make A Good Estimate?🙉 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+      "channel_id": "UCu7IDy0y-ZA0qaG51wrQY6w",
+      "channel_title": "Curious George Official",
+      "duration_seconds": 2906,
+      "published_at": "2026-12-29T15:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/3Zsr5KwOPtA/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "Official Curious George episode from a trusted channel about estimating how many balls fill a rocket, teaching estimation and math concepts in a gentle, age-appropriate way. The description is standard channel boilerplate and nothing suggests scary, violent, or commercial content.",
+      "educational_score": 8,
+      "topics": [
+        "math",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:17:59Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "5Za4VXhsdUE",
+      "title": "How To Draw A Red Panda Drinking Boba",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 397,
+      "published_at": "2024-05-22T14:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/5Za4VXhsdUE/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm step-by-step drawing lesson from a trusted art channel teaching how to draw a red panda, which fits the parent's art and animals interests. The shop and membership links are routine boilerplate and nothing in the video is frightening or a sales pitch.",
+      "educational_score": 7,
+      "topics": [
+        "art",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:00Z",
+      "last_shown": "2026-12-29",
+      "shown_count": 1
+    },
+    {
+      "id": "Td_BpE4DDXA",
+      "title": "How To Draw A Minion",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 982,
+      "published_at": "2015-07-29T13:32:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/Td_BpE4DDXA/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm drawing tutorial from a trusted channel teaching step-by-step how to draw a minion, fitting the parent's art priority. Links and social boilerplate are normal, and the minion character is a light, non-frightening cartoon subject.",
+      "educational_score": 7,
+      "topics": [
+        "art",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:02Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "iPJeemfinZ8",
+      "title": "How To Draw Yoshi From Mario",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 496,
+      "published_at": "2021-09-20T13:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/iPJeemfinZ8/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, step-by-step drawing lesson from a trusted channel teaching how to draw Yoshi from Mario, with the description mostly boilerplate links and no banned or frightening content. Approved as a clear art lesson that suits this child.",
+      "educational_score": 7,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:03Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "FeYJAGqmNs4",
+      "title": "How To Draw A Snowglobe",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 627,
+      "published_at": "2017-12-20T11:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/FeYJAGqmNs4/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm, step-by-step drawing tutorial from a trusted kids' art channel, with no banned content and a fitting art lesson for a 6-year-old. The description's links are ordinary channel boilerplate rather than a sales pitch.",
+      "educational_score": 7,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:04Z",
+      "last_shown": null,
+      "shown_count": 0
+    },
+    {
+      "id": "lIOjk00njxM",
+      "title": "How To Draw A Waterfall Landscape - #CampYouTube Draw #WithMe",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 654,
+      "published_at": "2020-06-18T12:52:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/lIOjk00njxM/maxresdefault.jpg",
+      "made_for_kids": true,
+      "kind": "learning",
+      "reason": "A calm step-by-step drawing lesson for kids from a trusted channel that matches the parent's art interest. Description is mostly channel boilerplate links, not an advertisement, so it is approved.",
+      "educational_score": 7,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-29T17:18:05Z",
+      "last_shown": null,
+      "shown_count": 0
     }
   ]
 }
