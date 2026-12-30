@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:18:07Z",
+  "updated": "2026-12-30T20:03:37Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36558,6 +36558,89 @@
       "source": "trusted",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-29T17:18:06Z"
+    },
+    {
+      "id": "ewjfS7n4eVc",
+      "title": "Bluey's Year in Review - One Last Look at 2026! 💙 | Bluey",
+      "channel_id": "UCVzLLZkDuFGAE2BGdBuBNBg",
+      "channel_title": "Bluey - Official Channel",
+      "duration_seconds": 48,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2026-12-30T20:03:09Z"
+    },
+    {
+      "id": "eLmW7f_Tzug",
+      "title": "SQUID GAME Red Light Green Light Challenge",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 3121,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Despite the Maizen channel exception for Minecraft videos, this one is built around the Squid Game horror premise, with a terrifying killer girl and threats of death, which is frightening and grown-up content the parent's exception does not cover.",
+      "educational_score": 1,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-30T20:03:23Z"
+    },
+    {
+      "id": "hGwG--GZEfw",
+      "title": "Walking Water Science Experiments for Kids!!!",
+      "channel_id": "UChGJGhZ9SOOHvBB0Y4DOO_w",
+      "channel_title": "Ryan's World",
+      "duration_seconds": 292,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "A walking-water science experiment about capillary action is a legitimate science topic, but it comes from an unvetted channel found by search, the description is thin and promotional (ToysReview branding, keyword-stuffed tags), and there is no transcript to confirm calm, clear narration, so it is rejected under the stricter standard for unvetted sources.",
+      "educational_score": 6,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-30T20:03:30Z"
+    },
+    {
+      "id": "y8E61LsJOrI",
+      "title": "Insanely Fun DIY Science Experiments at Home with Physics Girl",
+      "channel_id": "UC7DdEm33SyaTDtWYGO2CwdA",
+      "channel_title": "Physics Girl",
+      "duration_seconds": 541,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Physics Girl is a science channel with real physics content, but the parent has not vetted it and this is a search-found video. The description mentions a 'HOME CHALLENGE' companion video, and the details are too thin to confirm the content stays calm and free of challenge-style material, so I am rejecting it under the stricter standard for unvetted channels.",
+      "educational_score": 7,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-30T20:03:33Z"
+    },
+    {
+      "id": "zDPKq23EE0Y",
+      "title": "How to Make Lightning In a Bottle DIY Science Experiments for kids!",
+      "channel_id": "UChGJGhZ9SOOHvBB0Y4DOO_w",
+      "channel_title": "Ryan's World",
+      "duration_seconds": 680,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a science experiment video, which fits the parent's wanted topic, but it comes from an unvetted channel found by search and has no transcript or detail on how it is narrated or edited, so I cannot confirm it is calm and free of shouting or frantic editing. Its tags also lean on the Ryan ToysReview brand, which suggests possible product promotion, so I am rejecting it to be safe.",
+      "educational_score": 5,
+      "topics": [
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-30T20:03:35Z"
     }
   ]
 }
