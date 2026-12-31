@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:03:37Z",
+  "updated": "2026-12-31T17:15:33Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36641,6 +36641,137 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-30T20:03:35Z"
+    },
+    {
+      "id": "22tM1y7FGzA",
+      "title": "Llama Llama's New Year's Dance Party! 🎉🎶 Llama Llama | Netflix Jr",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 154,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.6 min; the minimum is 3 min.",
+      "screened_at": "2026-12-31T17:14:51Z"
+    },
+    {
+      "id": "J9XXhSbvbBY",
+      "title": "Candace and Vanessa Sing The Busted Song! 🎤🎵 | Phineas and Ferb | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 153,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.5 min; the minimum is 3 min.",
+      "screened_at": "2026-12-31T17:14:51Z"
+    },
+    {
+      "id": "wTGTcLB1odM",
+      "title": "Top 10 Drawing Lessons of 2026! 🎨 Art For Kids Hub",
+      "channel_id": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channel_title": "Art for Kids Hub",
+      "duration_seconds": 5211,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A trusted channel's calm, kid-friendly drawing compilation that teaches step-by-step art, with no banned content; it is mainly art, though the description leans on shop and membership links and the video has little narrated instruction for the score to go higher.",
+      "educational_score": 6,
+      "topics": [
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "trusted",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-31T17:14:59Z"
+    },
+    {
+      "id": "6pVbx2PUVYo",
+      "title": "Children's Books Read Aloud | 😺Don't Trust Cats | Lessons From A Dog🐶",
+      "channel_id": "UCgnAeJvjVzZHM_ZVGjekrKg",
+      "channel_title": "Storytime With Faye",
+      "duration_seconds": 268,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm read-aloud of a picture book with a gentle, funny life-lesson story about a dog, with no violence or frightening content. It is a reading-focused video, though it was found by search from an unvetted channel and the description is largely promotional boilerplate, so the educational value is moderate rather than strong.",
+      "educational_score": 6,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-31T17:15:14Z"
+    },
+    {
+      "id": "lFRnIjEVmXk",
+      "title": "🔥This Book is on FIRE!! 🔥(kids books read aloud) This Book is Perfect",
+      "channel_id": "UCUoyp4uaOPKb2aWybd7XKiw",
+      "channel_title": "Toadstools and Fairy Dust",
+      "duration_seconds": 432,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Found by unvetted YouTube search with a thin description and no transcript; it is a generic read-aloud storytime with a shop-heavy description, and the tags include 'the scariest story', so I cannot confirm it is calm and free of frightening content, so I reject it.",
+      "educational_score": 4,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-31T17:15:24Z"
+    },
+    {
+      "id": "jrVyCYX8UkA",
+      "title": "Something's Wrong!: A Bear, a Hare, and Some Underwear - Animated Read Aloud Book",
+      "channel_id": "UC0MXCIEspd1cBXivnaeVRTQ",
+      "channel_title": "Reading is",
+      "duration_seconds": 720,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm animated read-aloud of a gentle picture book about a bear having a bad day and friends supporting him, with no violence or frightening content. It promotes reading and is a fitting, if modest, learning choice, though it is from an unvetted search channel and scores only moderately for teaching.",
+      "educational_score": 6,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-31T17:15:25Z"
+    },
+    {
+      "id": "ZoKTjdAJFxo",
+      "title": "💨 Kids Read Aloud: THE MOST SERIOUS FART A Seriously Funny Book by Mike Bender and Chuck Dillon",
+      "channel_id": "UCbqmj1hzxuAXsjk08k-KP6w",
+      "channel_title": "StoryTime at Awnie's House",
+      "duration_seconds": 419,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A read-aloud of a silly picture book about a fart with a serious mission, found through search from an unvetted channel; it is calm storytelling with no violence, crude content, or sales pitch beyond routine links, and it supports early reading, though the fart humor and unvetted source keep the score moderate.",
+      "educational_score": 6,
+      "topics": [
+        "reading"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-31T17:15:29Z"
+    },
+    {
+      "id": "clPMQDx4JIo",
+      "title": "The Day The Crayons Quit – 🖍️ Hilarious read aloud children's book by Drew Daywalt",
+      "channel_id": "UCzZiparM1drXqoWp7bhIpZw",
+      "channel_title": "Buddy Son Storytime",
+      "duration_seconds": 513,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm read-aloud of a gentle, funny picture book about crayons, found by search from an unvetted channel but with no violence, banned content, or sales pitch beyond normal boilerplate links. It builds reading and color awareness, though it is mostly entertainment with some incidental learning.",
+      "educational_score": 6,
+      "topics": [
+        "reading",
+        "art"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2026-12-31T17:15:30Z"
     }
   ]
 }
