@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:15:33Z",
+  "updated": "2027-01-01T17:28:17Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36772,6 +36772,142 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2026-12-31T17:15:30Z"
+    },
+    {
+      "id": "0M-Emo4DKGQ",
+      "title": "Ultimate Spider-Man S1 Eps 19-22 | Full Episodes | ‪‪‪‪@MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 5299,
+      "stage": "hard_filter",
+      "code": "not_public",
+      "reason": "Removed after approval: Video is not public.",
+      "screened_at": "2027-01-01T17:27:05Z"
+    },
+    {
+      "id": "hoFFDRjrics",
+      "title": "Marvel's Avengers Assemble S3 Eps 7-9 | Full Episodes | ‪‪@MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 3977,
+      "stage": "hard_filter",
+      "code": "not_public",
+      "reason": "Removed after approval: Video is not public.",
+      "screened_at": "2027-01-01T17:27:05Z"
+    },
+    {
+      "id": "GtWULm_5iCA",
+      "title": "The Spider-Verse 🕷️ Ultimate Spider-Man S3 Eps 12-15 | Full Episodes | ‪‪‪@MarvelHQ",
+      "channel_id": "UCxwitsUVNzwS5XBSC5UQV8Q",
+      "channel_title": "Marvel HQ",
+      "duration_seconds": 5300,
+      "stage": "hard_filter",
+      "code": "not_public",
+      "reason": "Removed after approval: Video is not public.",
+      "screened_at": "2027-01-01T17:27:05Z"
+    },
+    {
+      "id": "-LePtfyoALE",
+      "title": "Merpup Lullaby  🧜‍♀️🎶 | Official PAW Patrol Music Video | Songs for Kids",
+      "channel_id": "UCSVSJ1OCSv5ClFgKFTHIDew",
+      "channel_title": "PAW Patrol Official & Friends",
+      "duration_seconds": 34,
+      "stage": "hard_filter",
+      "code": "short",
+      "reason": "Video is a YouTube Short.",
+      "screened_at": "2027-01-01T17:27:43Z"
+    },
+    {
+      "id": "tlcekBrkU0c",
+      "title": "Virus Outbreak",
+      "channel_id": "UCJHBJ7F-nAIlMGolm0Hu4vg",
+      "channel_title": "Maizen",
+      "duration_seconds": 2024,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a Maizen JJ and Mikey Minecraft video, which the parent allows, but its premise is a zombie apocalypse, so it is built around scary monsters and horror, which the parent's exception excludes.",
+      "educational_score": 2,
+      "topics": [
+        "gaming"
+      ],
+      "used_transcript": false,
+      "source": "fun",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2027-01-01T17:28:06Z"
+    },
+    {
+      "id": "S9mjGXv3PCs",
+      "title": "Do Animals live Longer than Humans? + more videos | #aumsum #kids #science #education #children",
+      "channel_id": "UCobgOt3poNKlml3Y5TnVU8Q",
+      "channel_title": "It's AumSum Time",
+      "duration_seconds": 416,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "The video is an animated science explainer on animal lifespans, which fits the parent's science and animals interests, but it is from an unvetted channel found by search, and its description is dense, text-heavy, and aimed at secondary school students rather than a 6-year-old, with no clear evidence of calm, clear narration for this child. Given the stricter standard for search-found channels, I reject it as uncertain fit and educational depth.",
+      "educational_score": 6,
+      "topics": [
+        "science",
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2027-01-01T17:28:09Z"
+    },
+    {
+      "id": "GqSwlxq8oXc",
+      "title": "Zoo Adventure with Ella! 🦁🦒 | Learn 12 Zoo Animals for Kids | Fun Animal Facts",
+      "channel_id": "UCGk0adAKKUgXSEk4vFHOQZw",
+      "channel_title": "Ella's World kids",
+      "duration_seconds": 898,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 6 is below the minimum of 7. AI said: A calm, preschool-level zoo video naming 12 animals with facts and a quiz, with no banned content, found via search so held to a stricter standard. It teaches animal names and vocabulary at a basic level, which is incidental learning rather than deep teaching, but it fits the animals topic and the parent's guidance.",
+      "educational_score": 6,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2027-01-01T17:28:12Z"
+    },
+    {
+      "id": "mHN2eNigz3o",
+      "title": "FOR KIDS: Baby animals on the farm, with their natural sounds - cute foals, chicks, calfs, piglets",
+      "channel_id": "UCCi_yf4nkVmWaE0IoNweTlw",
+      "channel_title": "Robert Höck",
+      "duration_seconds": 698,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "Educational score 5 is below the minimum of 7. AI said: A calm, music-free video of baby farm animals with their natural sounds and no scary or crude content, from an unvetted search result but clearly about animals. It offers some incidental learning about farm animal breeds, though it is a fairly passive watch, so the score is moderate and it is approved on its animal focus and gentle style.",
+      "educational_score": 5,
+      "topics": [
+        "animals"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2027-01-01T17:28:13Z"
+    },
+    {
+      "id": "ilS71d4EncU",
+      "title": "Animals That Live in Trees | Tree-Dwelling Animals for Kids | Cambridge UKG Awareness Lesson",
+      "channel_id": "UC1k-MXHhFOa6VAxEZK76jLA",
+      "channel_title": "Tiny Tutors TV",
+      "duration_seconds": 262,
+      "stage": "ai",
+      "code": "ai_rejected",
+      "reason": "This is a short, unvetted search result about animals that live in trees, which fits the parent's animals and science interests. However, the description is generic and keyword-heavy with no transcript to confirm substance or narration style, so the educational value can't be verified well enough to reach the approval threshold.",
+      "educational_score": 6,
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "used_transcript": false,
+      "source": "search",
+      "model": "claude-haiku-5-5",
+      "screened_at": "2027-01-01T17:28:16Z"
     }
   ]
 }
