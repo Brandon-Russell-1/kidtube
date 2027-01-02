@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:28:17Z",
+  "updated": "2027-01-02T16:18:36Z",
   "videos": [
     {
       "id": "GJuO4MzYrtI",
@@ -36908,6 +36908,39 @@
       "source": "search",
       "model": "claude-haiku-5-5",
       "screened_at": "2027-01-01T17:28:16Z"
+    },
+    {
+      "id": "IOTars5TPIw",
+      "title": "LEGO Star Wars: Holiday Special | Full Episode | @StarWarsKids",
+      "channel_id": "UCDe7m0POuwkL1gwnQ-FVhMw",
+      "channel_title": "Star Wars Kids",
+      "duration_seconds": 2703,
+      "stage": "hard_filter",
+      "code": "unavailable",
+      "reason": "Removed after approval: Video was deleted or made private.",
+      "screened_at": "2027-01-02T16:17:30Z"
+    },
+    {
+      "id": "Vv6Mk0IAr_I",
+      "title": "Dobie's Mermaid Chase! 🧜‍♀️ Sheriff Labrador | Netflix Jr",
+      "channel_id": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "channel_title": "Netflix Jr.",
+      "duration_seconds": 133,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 2.2 min; the minimum is 3 min.",
+      "screened_at": "2027-01-02T16:18:11Z"
+    },
+    {
+      "id": "feD-3TLphjc",
+      "title": "Star vs. the Forces of Evil: Laser Puppy Dog Park! 🐶🐾 | Chibi Tiny Tales | Disney Channel",
+      "channel_id": "UCw7SNYrYei7F5ttQO3o-rpA",
+      "channel_title": "Disney Channel Animation",
+      "duration_seconds": 86,
+      "stage": "hard_filter",
+      "code": "too_short",
+      "reason": "Video is 1.4 min; the minimum is 3 min.",
+      "screened_at": "2027-01-02T16:18:11Z"
     }
   ]
 }
